@@ -20,10 +20,16 @@
       "sep": false,
       "utc": "2027-01-27T19:00:00.0000000+00:00",
       "local": "Thu 28 Jan, 6:00AM"
+    },
+    "outlook": {
+      "updated": "2026-11-29",
+      "meeting": "2026-12-09",
+      "text": "Secondary sources: ~91-99% odds of a 0.25 hike (unverified)",
+      "source": "CME FedWatch via blogs/aggregators (no Reuters/CNBC found)"
     }
   },
-  "generated": "2026-11-29T07:21:48.6551083+00:00",
-  "eventsUpdated": "2026-11-27",
+  "generated": "2026-11-29T08:13:47.3826430+00:00",
+  "eventsUpdated": "2026-11-29",
   "weeks": [
     "2026-12-07",
     "2026-12-14",
@@ -60,6 +66,16 @@
       "local": "Wed 12:30AM",
       "ny": "8:30AM ET",
       "sort": 1797341400
+    },
+    {
+      "day": "2026-12-16",
+      "title": "Retail Sales (Nov)",
+      "impact": "High",
+      "status": "verify",
+      "source": "Census usual mid-month schedule; not checked against census.gov",
+      "local": "Thu 12:30AM",
+      "ny": "8:30AM ET",
+      "sort": 1797427800
     },
     {
       "day": "2026-12-23",
