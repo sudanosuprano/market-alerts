@@ -1,6 +1,6 @@
 # Market data pack: weekly
 Week of Mon 30 Nov 2026 (NY time)
-Generated Mon 30 Nov 8:55AM local (Australia/Sydney). Local times first, NY time in brackets.
+Generated Mon 30 Nov 9:55AM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
 - Mon 30 Nov 12:05PM (Sun 8:05PM ET) **JPY** BOJ Gov Ueda Speaks
@@ -39,4 +39,4 @@ Next ES/NQ roll date: Thu 10 Dec 2026
 None in this window.
 
 ## Warnings
-None. All sources loaded.
+- FF_CACHE: live feed failed (Response status code does not indicate success: 429 (Too Many Requests).); using cached copy from 11/29/2026 22:55:35.
