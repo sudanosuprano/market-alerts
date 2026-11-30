@@ -142,3 +142,8 @@
 2026-12-01 03:45:07 NEW 25 headlines
 2026-12-01 03:45:21 NOTE [7] Treasuries fall as traders bet the Fed raises rates at least 25bp next week | https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting | pub=2026-11-30T16:01:11Z
 2026-12-01 03:45:21 NOTE [7] Anthropic delays next model; Amodei urges US power to temporarily halt advanced AI work | https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development | pub=2026-11-30T15:09:19Z
+2026-12-01 04:50:16 NEW 23 headlines
+2026-12-01 04:50:28 NOTE [7] Strategist says Fed Chair Warsh sends mixed policy messages to markets | https://www.bloomberg.com/news/videos/2026-11-30/warsh-keeps-sending-mixed-messages-piegza-says-video | pub=2026-11-30T16:40:57Z
+2026-12-01 04:50:28 NOTE [7] OIL: Saudi says OPEC not breaking up after report Iraq considering leaving | https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html | pub=2026-11-30T16:50:21Z
+2026-12-01 04:50:28 NOTE [7] EU lobbies US Trade Rep Greer against bill curbing ASML chip exports to China | https://www.bloomberg.com/news/articles/2026-11-30/eu-warns-greer-that-bill-to-curb-asml-exports-would-hurt-economy | pub=2026-11-30T16:50:00Z
+2026-12-01 04:50:28 ALERT [8] Treasuries fall as traders bet Fed raises rates next week; jobs data due | https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting | pub=2026-11-30T16:01:11Z
