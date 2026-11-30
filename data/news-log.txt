@@ -137,3 +137,5 @@
 2026-12-01 01:40:01 NEW 37 headlines
 2026-12-01 01:40:17 NOTE [7] Yields rise as markets price a Fed rate hike in two weeks, ahead of labor data | https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main | pub=2026-11-30T14:17:00Z
 2026-12-01 01:40:17 NOTE [7] Iran's rial falls to record low past 3mn per dollar as US blockade deepens | https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1 | pub=2026-11-30T13:19:59Z
+2026-12-01 02:45:54 NEW 25 headlines
+2026-12-01 02:46:04 NOTE [7] Anthropic delays next model; Amodei urges govt power to halt advanced AI development | https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development | pub=2026-11-30T15:09:19Z
