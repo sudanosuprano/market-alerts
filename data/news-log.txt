@@ -126,3 +126,6 @@
 2026-11-30 20:36:27 NOTE [7] GOLD: Gold set for >5% monthly loss as dollar firms on Fed December hike bets | https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6?mod=rss_markets_main | pub=2026-11-30T09:26:00Z
 2026-11-30 21:53:45 NEW 31 headlines
 2026-11-30 21:53:54 ALERT [8] US closes chip export loophole; new curbs on China AI chips and model distillation | https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html | pub=2026-11-30T09:51:29Z
+2026-11-30 22:56:37 NEW 30 headlines
+2026-11-30 22:56:51 NOTE [7] WSJ: board ties complicate a potential SpaceX-Tesla merger | https://www.wsj.com/articles/xi-jinpings-tightening-grip-immobilizes-chinas-government-207d68fa?mod=rss_markets_main | pub=2026-11-30T10:54:00Z
+2026-11-30 22:56:51 ALERT [8] Trump tells Israel to hold off on fresh Iran strikes until its new government is set | https://www.bloomberg.com/news/articles/2026-11-30/trump-warns-israel-to-hold-off-on-fresh-iran-strikes-axios-says | pub=2026-11-30T11:36:08Z
