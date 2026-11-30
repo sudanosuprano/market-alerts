@@ -1,13 +1,13 @@
 # Market data pack: weekly
 Week of Mon 30 Nov 2026 (NY time)
-Generated Tue 1 Dec 6:17AM local (Australia/Sydney). Local times first, NY time in brackets.
+Generated Tue 1 Dec 7:14AM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
 - Mon 30 Nov 12:05PM (Sun 8:05PM ET) **JPY** BOJ Gov Ueda Speaks
 - Tue 1 Dec 12:30AM (Mon 8:30AM ET) **CAD** GDP m/m | fcst -0.1% | prev 0.0%
 - Tue 1 Dec 7:15PM (Tue 3:15AM ET) **AUD** RBA Gov Bullock Speaks
 - Wed 2 Dec 11:30AM (Tue 7:30PM ET) **AUD** GDP q/q | fcst 0.5% | prev 0.4%
-- Wed 2 Dec 6:30PM (Wed 2:30AM ET) **CHF** CPI m/m | fcst -0.3% | prev 0.2%
+- Wed 2 Dec 6:30PM (Wed 2:30AM ET) **CHF** CPI m/m | fcst -0.2% | prev 0.2%
 - Sat 5 Dec 12:30AM (Fri 8:30AM ET) **CAD** Employment Change | fcst 20.3K | prev -4.7K
 - Sat 5 Dec 12:30AM (Fri 8:30AM ET) **CAD** Unemployment Rate | fcst 6.7% | prev 6.7%
 - Sat 5 Dec 12:30AM (Fri 8:30AM ET) **USD** Average Hourly Earnings m/m | fcst 0.3% | prev 0.4%
