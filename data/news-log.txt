@@ -149,3 +149,4 @@
 2026-12-01 04:50:28 ALERT [8] Treasuries fall as traders bet Fed raises rates next week; jobs data due | https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting | pub=2026-11-30T16:01:11Z
 2026-12-01 05:50:47 NEW 13 headlines
 2026-12-01 07:00:44 NEW 22 headlines
+2026-12-01 07:55:10 NEW 15 headlines
