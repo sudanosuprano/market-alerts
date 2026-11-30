@@ -108,3 +108,5 @@
 2026-11-30 10:10:27 NEW 1 headlines
 2026-11-30 11:05:46 NEW 10 headlines
 2026-11-30 11:05:53 NOTE [7] US tightens chip access, curbs model distillation; China-US AI gap may widen to 2027 | https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html | pub=2026-11-29T23:03:44Z
+2026-11-30 12:23:30 NEW 16 headlines
+2026-11-30 12:23:41 NOTE [7] Markets nearly fully price a December Fed quarter-point hike; 50bp now the key question | https://www.bloomberg.com/news/videos/2026-11-30/half-point-fed-hike-priced-in-ubp-s-casanova-video | pub=2026-11-30T00:56:26Z
