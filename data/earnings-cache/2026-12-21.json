@@ -5,7 +5,7 @@
     "time": "time-not-supplied",
     "symbol": "VALU",
     "name": "Value Line, Inc.",
-    "marketCap": "$355,675,328",
+    "marketCap": "$363,181,024",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -16,10 +16,10 @@
     "time": "time-not-supplied",
     "symbol": "CSBR",
     "name": "Champions Oncology, Inc.",
-    "marketCap": "$65,695,648",
+    "marketCap": "$62,633,560",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "N/A"
   },
   {
     "lastYearRptDt": "12/15/2025",
@@ -27,7 +27,7 @@
     "time": "time-not-supplied",
     "symbol": "HYFT",
     "name": "MindWalk Holdings Corp.",
-    "marketCap": "$33,192,736",
+    "marketCap": "$34,653,276",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.05)",
     "noOfEsts": "1"
@@ -38,7 +38,7 @@
     "time": "time-not-supplied",
     "symbol": "ARKR",
     "name": "Ark Restaurants Corp.",
-    "marketCap": "$16,408,014",
+    "marketCap": "$16,858,784",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -49,7 +49,7 @@
     "time": "time-not-supplied",
     "symbol": "NCPL",
     "name": "Netcapital Inc.",
-    "marketCap": "$14,994,460",
+    "marketCap": "$16,277,409",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -60,7 +60,7 @@
     "time": "time-not-supplied",
     "symbol": "IHT",
     "name": "InnSuites Hospitality Trust",
-    "marketCap": "$11,785,797",
+    "marketCap": "$11,673,552",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -71,7 +71,7 @@
     "time": "time-not-supplied",
     "symbol": "HSCS",
     "name": "HeartSciences Inc.",
-    "marketCap": "$10,543,445",
+    "marketCap": "$10,713,501",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.74)",
     "noOfEsts": "2"
@@ -82,10 +82,10 @@
     "time": "time-not-supplied",
     "symbol": "INHD",
     "name": "Inno Holdings Inc.",
-    "marketCap": "$5,184,650",
+    "marketCap": "$5,401,971",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "N/A"
   },
   {
     "lastYearRptDt": "12/15/2025",
@@ -93,7 +93,7 @@
     "time": "time-not-supplied",
     "symbol": "OPTT",
     "name": "Ocean Power Technologies, Inc.",
-    "marketCap": "$2,075,640",
+    "marketCap": "$1,842,969",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"

@@ -5,7 +5,7 @@
     "time": "time-not-supplied",
     "symbol": "JBL",
     "name": "Jabil Inc.",
-    "marketCap": "$23,492,595,700",
+    "marketCap": "$24,292,706,300",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$3.64",
     "noOfEsts": "4"
@@ -16,7 +16,7 @@
     "time": "time-pre-market",
     "symbol": "TTC",
     "name": "Toro Company (The)",
-    "marketCap": "$10,026,744,800",
+    "marketCap": "$10,072,183,800",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.97",
     "noOfEsts": "4"
@@ -27,7 +27,7 @@
     "time": "time-not-supplied",
     "symbol": "ABM",
     "name": "ABM Industries Incorporated",
-    "marketCap": "$3,232,008,700",
+    "marketCap": "$3,241,387,010",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$1.24",
     "noOfEsts": "3"
@@ -38,7 +38,7 @@
     "time": "time-not-supplied",
     "symbol": "EPAC",
     "name": "Enerpac Tool Group Corp.",
-    "marketCap": "$1,957,311,870",
+    "marketCap": "$2,017,339,520",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.34",
     "noOfEsts": "3"
@@ -49,7 +49,7 @@
     "time": "time-not-supplied",
     "symbol": "WS",
     "name": "Worthington Steel, Inc.",
-    "marketCap": "$1,882,233,340",
+    "marketCap": "$1,987,228,670",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.99",
     "noOfEsts": "2"
@@ -60,7 +60,7 @@
     "time": "time-after-hours",
     "symbol": "MLKN",
     "name": "MillerKnoll, Inc.",
-    "marketCap": "$1,433,787,780",
+    "marketCap": "$1,425,531,780",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.45",
     "noOfEsts": "3"
@@ -71,7 +71,7 @@
     "time": "time-not-supplied",
     "symbol": "OPXS",
     "name": "Optex Systems Holdings, Inc.",
-    "marketCap": "$53,730,220",
+    "marketCap": "$51,642,256",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "$0.25",
     "noOfEsts": "1"
@@ -82,10 +82,10 @@
     "time": "time-not-supplied",
     "symbol": "VERU",
     "name": "Veru Inc.",
-    "marketCap": "$36,658,188",
+    "marketCap": "$35,805,672",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.34)",
-    "noOfEsts": "1"
+    "noOfEsts": "4"
   },
   {
     "lastYearRptDt": "N/A",
@@ -93,10 +93,10 @@
     "time": "time-not-supplied",
     "symbol": "YI",
     "name": "111, Inc.",
-    "marketCap": "$21,640,532",
+    "marketCap": "$24,015,712",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "1"
+    "noOfEsts": "4"
   },
   {
     "lastYearRptDt": "N/A",
@@ -104,9 +104,9 @@
     "time": "time-not-supplied",
     "symbol": "JOB",
     "name": "GEE Group Inc.",
-    "marketCap": "$20,142,958",
+    "marketCap": "$21,498,030",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "1"
+    "noOfEsts": "4"
   }
 ]

@@ -5,7 +5,7 @@
     "time": "time-after-hours",
     "symbol": "COST",
     "name": "Costco Wholesale Corporation",
-    "marketCap": "$481,597,424,000",
+    "marketCap": "$486,471,827,000",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$4.89",
     "noOfEsts": "11"
@@ -16,7 +16,7 @@
     "time": "time-pre-market",
     "symbol": "CIEN",
     "name": "Ciena Corporation",
-    "marketCap": "$34,429,690,000",
+    "marketCap": "$36,385,231,000",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$1.77",
     "noOfEsts": "8"
@@ -27,7 +27,7 @@
     "time": "time-pre-market",
     "symbol": "BIRK",
     "name": "Birkenstock Holding plc",
-    "marketCap": "$5,899,959,300",
+    "marketCap": "$5,995,732,500",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "$0.51",
     "noOfEsts": "9"
@@ -38,7 +38,7 @@
     "time": "time-after-hours",
     "symbol": "PL",
     "name": "Planet Labs PBC",
-    "marketCap": "$3,860,427,260",
+    "marketCap": "$4,075,097,600",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.08)",
     "noOfEsts": "3"
@@ -49,7 +49,7 @@
     "time": "time-not-supplied",
     "symbol": "FIZZ",
     "name": "National Beverage Corp.",
-    "marketCap": "$3,487,170,050",
+    "marketCap": "$3,511,510,020",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -60,7 +60,7 @@
     "time": "time-not-supplied",
     "symbol": "RH",
     "name": "RH",
-    "marketCap": "$2,128,465,790",
+    "marketCap": "$2,103,473,920",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.67",
     "noOfEsts": "8"
@@ -71,7 +71,7 @@
     "time": "time-not-supplied",
     "symbol": "KMTS",
     "name": "Kestra Medical Technologies, Ltd.",
-    "marketCap": "$1,567,666,430",
+    "marketCap": "$1,621,272,060",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.61)",
     "noOfEsts": "5"
@@ -82,7 +82,7 @@
     "time": "time-not-supplied",
     "symbol": "VZLA",
     "name": "Vizsla Silver Corp.",
-    "marketCap": "$1,036,826,050",
+    "marketCap": "$1,107,064,830",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -93,7 +93,7 @@
     "time": "time-not-supplied",
     "symbol": "NX",
     "name": "Quanex Building Products Corporation",
-    "marketCap": "$889,028,420",
+    "marketCap": "$907,817,150",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.79",
     "noOfEsts": "1"
@@ -104,7 +104,7 @@
     "time": "time-not-supplied",
     "symbol": "UROY",
     "name": "Uranium Royalty Corp.",
-    "marketCap": "$856,268,100",
+    "marketCap": "$871,356,540",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.01)",
     "noOfEsts": "1"
@@ -115,7 +115,7 @@
     "time": "time-after-hours",
     "symbol": "MITK",
     "name": "Mitek Systems, Inc.",
-    "marketCap": "$761,665,660",
+    "marketCap": "$819,873,540",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "$0.11",
     "noOfEsts": "3"
@@ -126,7 +126,7 @@
     "time": "time-not-supplied",
     "symbol": "FEIM",
     "name": "Frequency Electronics, Inc.",
-    "marketCap": "$615,183,300",
+    "marketCap": "$659,825,470",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -137,7 +137,7 @@
     "time": "time-after-hours",
     "symbol": "SFIX",
     "name": "Stitch Fix, Inc.",
-    "marketCap": "$324,992,736",
+    "marketCap": "$331,315,552",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.07)",
     "noOfEsts": "4"
@@ -148,7 +148,7 @@
     "time": "time-not-supplied",
     "symbol": "FWDI",
     "name": "Forward Industries, Inc.",
-    "marketCap": "$279,337,120",
+    "marketCap": "$289,924,224",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "$0.02",
     "noOfEsts": "N/A"
@@ -159,7 +159,7 @@
     "time": "time-pre-market",
     "symbol": "LOVE",
     "name": "The Lovesac Company",
-    "marketCap": "$202,216,528",
+    "marketCap": "$204,956,976",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.69)",
     "noOfEsts": "2"
@@ -170,7 +170,7 @@
     "time": "time-not-supplied",
     "symbol": "IMPP",
     "name": "Imperial Petroleum Inc.",
-    "marketCap": "$177,689,680",
+    "marketCap": "$180,854,624",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -181,7 +181,7 @@
     "time": "time-pre-market",
     "symbol": "VRA",
     "name": "Vera Bradley, Inc.",
-    "marketCap": "$157,213,872",
+    "marketCap": "$168,976,224",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.20)",
     "noOfEsts": "1"
@@ -189,10 +189,10 @@
   {
     "lastYearRptDt": "12/11/2025",
     "lastYearEPS": "$0.39",
-    "time": "time-not-supplied",
+    "time": "time-pre-market",
     "symbol": "HOFT",
     "name": "Hooker Furnishings Corporation",
-    "marketCap": "$146,269,248",
+    "marketCap": "$151,615,360",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.15",
     "noOfEsts": "2"
@@ -203,7 +203,7 @@
     "time": "time-pre-market",
     "symbol": "DLTH",
     "name": "Duluth Holdings Inc.",
-    "marketCap": "$143,658,912",
+    "marketCap": "$147,839,456",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.32)",
     "noOfEsts": "1"
@@ -214,7 +214,7 @@
     "time": "time-after-hours",
     "symbol": "LAKE",
     "name": "Lakeland Industries, Inc.",
-    "marketCap": "$83,323,992",
+    "marketCap": "$84,019,184",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.09",
     "noOfEsts": "1"
@@ -236,7 +236,7 @@
     "time": "time-pre-market",
     "symbol": "RENT",
     "name": "Rent the Runway, Inc.",
-    "marketCap": "$71,819,000",
+    "marketCap": "$73,718,976",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -247,7 +247,7 @@
     "time": "time-not-supplied",
     "symbol": "RFL",
     "name": "Rafael Holdings, Inc.",
-    "marketCap": "$41,224,664",
+    "marketCap": "$42,471,684",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -258,7 +258,7 @@
     "time": "time-not-supplied",
     "symbol": "BCTX",
     "name": "BriaCell Therapeutics Corp.",
-    "marketCap": "$30,158,688",
+    "marketCap": "$33,223,672",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -269,7 +269,7 @@
     "time": "time-not-supplied",
     "symbol": "CMTL",
     "name": "Comtech Telecommunications Corp.",
-    "marketCap": "$30,137,266",
+    "marketCap": "$28,455,608",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.27)",
     "noOfEsts": "1"
@@ -280,7 +280,7 @@
     "time": "time-not-supplied",
     "symbol": "LIVE",
     "name": "Live Ventures Incorporated",
-    "marketCap": "$22,269,506",
+    "marketCap": "$21,501,592",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -291,7 +291,7 @@
     "time": "time-not-supplied",
     "symbol": "CIIT",
     "name": "Tianci International, Inc.",
-    "marketCap": "$1,349,804",
+    "marketCap": "$1,468,208",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"

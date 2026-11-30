@@ -5,7 +5,7 @@
     "time": "time-not-supplied",
     "symbol": "LEN",
     "name": "Lennar Corporation",
-    "marketCap": "$20,647,362,600",
+    "marketCap": "$20,480,831,500",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.44",
     "noOfEsts": "7"
@@ -16,10 +16,10 @@
     "time": "time-not-supplied",
     "symbol": "LEN.B",
     "name": "Lennar Corporation",
-    "marketCap": "$20,647,362,600",
+    "marketCap": "$20,480,831,500",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "N/A"
   },
   {
     "lastYearRptDt": "12/10/2025",
@@ -27,7 +27,7 @@
     "time": "time-after-hours",
     "symbol": "NDSN",
     "name": "Nordson Corporation",
-    "marketCap": "$17,880,610,800",
+    "marketCap": "$18,056,063,000",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$3.46",
     "noOfEsts": "4"
@@ -38,7 +38,7 @@
     "time": "time-after-hours",
     "symbol": "WOR",
     "name": "Worthington Enterprises, Inc.",
-    "marketCap": "$2,858,048,260",
+    "marketCap": "$2,910,756,350",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.70",
     "noOfEsts": "2"
@@ -49,7 +49,7 @@
     "time": "time-not-supplied",
     "symbol": "OGI",
     "name": "Organigram Global Inc.",
-    "marketCap": "$89,151,264",
+    "marketCap": "$87,998,544",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "$0.02",
     "noOfEsts": "2"
@@ -60,7 +60,7 @@
     "time": "time-not-supplied",
     "symbol": "CSPI",
     "name": "CSP Inc.",
-    "marketCap": "$79,737,904",
+    "marketCap": "$80,544,352",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -71,7 +71,7 @@
     "time": "time-after-hours",
     "symbol": "GNSS",
     "name": "Genasys Inc.",
-    "marketCap": "$61,026,292",
+    "marketCap": "$61,937,132",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "$0",
     "noOfEsts": "2"
@@ -82,7 +82,7 @@
     "time": "time-not-supplied",
     "symbol": "NMTC",
     "name": "NeuroOne Medical Technologies Corporation",
-    "marketCap": "$6,646,296",
+    "marketCap": "$6,637,191",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
