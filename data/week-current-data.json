@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T15:16:44.0772154+00:00",
+  "generated": "2026-11-30T16:21:55.8063215+00:00",
   "mode": "weekly",
   "title": "Week of Mon 30 Nov 2026 (NY time)",
   "days": [
@@ -196,7 +196,7 @@
       "day": "2026-12-01",
       "symbol": "BHP",
       "name": "BHP Group Limited",
-      "capB": 179.0,
+      "capB": 186.0,
       "time": "TBC",
       "tag": ""
     },
@@ -204,7 +204,7 @@
       "day": "2026-12-01",
       "symbol": "MRVL",
       "name": "Marvell Technology, Inc.",
-      "capB": 115.0,
+      "capB": 123.0,
       "time": "AMC",
       "tag": "NQ"
     },
@@ -212,7 +212,7 @@
       "day": "2026-12-02",
       "symbol": "CRM",
       "name": "Salesforce, Inc.",
-      "capB": 162.0,
+      "capB": 163.0,
       "time": "AMC",
       "tag": "NQ"
     },
@@ -220,7 +220,7 @@
       "day": "2026-12-02",
       "symbol": "BMO",
       "name": "Bank Of Montreal",
-      "capB": 111.0,
+      "capB": 110.0,
       "time": "BMO",
       "tag": ""
     },
@@ -236,7 +236,7 @@
       "day": "2026-12-02",
       "symbol": "SNOW",
       "name": "Snowflake Inc.",
-      "capB": 94.0,
+      "capB": 97.0,
       "time": "AMC",
       "tag": ""
     },
@@ -244,7 +244,7 @@
       "day": "2026-12-03",
       "symbol": "RY",
       "name": "Royal Bank Of Canada",
-      "capB": 261.0,
+      "capB": 260.0,
       "time": "BMO",
       "tag": ""
     },
@@ -260,7 +260,7 @@
       "day": "2026-12-03",
       "symbol": "CM",
       "name": "Canadian Imperial Bank of Commerce",
-      "capB": 95.0,
+      "capB": 94.0,
       "time": "BMO",
       "tag": ""
     }
