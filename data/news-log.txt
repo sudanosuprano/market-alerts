@@ -129,3 +129,8 @@
 2026-11-30 22:56:37 NEW 30 headlines
 2026-11-30 22:56:51 NOTE [7] WSJ: board ties complicate a potential SpaceX-Tesla merger | https://www.wsj.com/articles/xi-jinpings-tightening-grip-immobilizes-chinas-government-207d68fa?mod=rss_markets_main | pub=2026-11-30T10:54:00Z
 2026-11-30 22:56:51 ALERT [8] Trump tells Israel to hold off on fresh Iran strikes until its new government is set | https://www.bloomberg.com/news/articles/2026-11-30/trump-warns-israel-to-hold-off-on-fresh-iran-strikes-axios-says | pub=2026-11-30T11:36:08Z
+2026-12-01 00:11:24 NEW 34 headlines
+2026-12-01 00:11:38 NOTE [7] OIL: OPEC+ cohesion tested after fumbled deal; Iraq output ambitions, looming glut | https://www.bloomberg.com/news/newsletters/2026-11-30/opec-s-survival-faces-two-tests-after-fumbled-deal | pub=2026-11-30T13:02:17Z
+2026-12-01 00:11:38 NOTE [7] ASML 2028 sales may fall ~10% under proposed MATCH Act chip-equipment curbs on China | https://www.bloomberg.com/news/articles/2026-11-30/asml-s-2028-sales-face-10-cut-under-match-act-jpmorgan-says | pub=2026-11-30T11:01:22Z
+2026-12-01 00:11:38 NOTE [7] Dollar rises as tech recovers; markets bet on a December Fed rate hike | https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main | pub=2026-11-30T12:11:00Z
+2026-12-01 00:11:38 ALERT [8] SpaceX and Tesla close in on merger | https://www.wsj.com/risk-compliance-journal/the-white-collar-worker-pipeline-is-being-choked-off-in-the-immigration-crackdown-ee8781d6?mod=rss_markets_main | pub=2026-11-30T12:45:00Z
