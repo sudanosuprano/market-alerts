@@ -159,3 +159,5 @@
 2026-12-01 14:43:13 NEW 20 headlines
 2026-12-01 16:55:29 NEW 29 headlines
 2026-12-01 16:55:41 ALERT [8] OIL: Houthi cruise missiles fired toward Riyadh as Gulf fighting escalates | https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html | pub=2026-12-01T04:06:48Z
+2026-12-01 19:21:22 NEW 36 headlines
+2026-12-01 19:21:37 NOTE [7] OIL: Oil rises as fresh attacks hit Saudi energy infrastructure, Hormuz threats persist | https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main | pub=2026-12-01T07:05:00Z
