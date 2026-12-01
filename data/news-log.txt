@@ -161,3 +161,6 @@
 2026-12-01 16:55:41 ALERT [8] OIL: Houthi cruise missiles fired toward Riyadh as Gulf fighting escalates | https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html | pub=2026-12-01T04:06:48Z
 2026-12-01 19:21:22 NEW 36 headlines
 2026-12-01 19:21:37 NOTE [7] OIL: Oil rises as fresh attacks hit Saudi energy infrastructure, Hormuz threats persist | https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main | pub=2026-12-01T07:05:00Z
+2026-12-01 22:00:28 NEW 48 headlines
+2026-12-01 22:00:43 NOTE [7] Trump floats US government equity stake in Nvidia, a year after Intel stake | https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake | pub=2026-12-01T10:21:39Z
+2026-12-01 22:00:43 NOTE [7] US and China launch new tit-for-tat measures (robot curbs) before trade truce talks | https://www.bloomberg.com/news/articles/2026-12-01/xi-s-robot-curbs-show-trump-that-china-has-more-cards-to-play | pub=2026-12-01T09:54:08Z
