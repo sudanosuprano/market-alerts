@@ -1,64 +1,68 @@
 {
-  "generated": "2026-11-30T21:46:39.6750067+00:00",
+  "generated": "2026-12-01T22:32:35.2788471+00:00",
   "mode": "daily",
-  "title": "Trading day Tue 1 Dec (NY): Tue 1 Dec 10:00AM to Wed 2 Dec 9:00AM Sydney time",
+  "title": "Trading day Wed 2 Dec (NY): Wed 2 Dec 10:00AM to Thu 3 Dec 9:00AM Sydney time",
   "days": [
-    "2026-12-01"
+    "2026-12-02"
   ],
   "events": [
     {
-      "day": "2026-12-01",
+      "day": "2026-12-02",
       "impact": "High",
       "country": "AUD",
-      "title": "RBA Gov Bullock Speaks",
-      "forecast": "",
-      "previous": "",
-      "session": "London",
-      "local": "Tue 7:15PM",
-      "ny": "Tue 3:15AM ET",
-      "sort": 1796112900
+      "title": "GDP q/q",
+      "forecast": "0.5%",
+      "previous": "0.4%",
+      "session": "Asia",
+      "local": "Wed 11:30AM",
+      "ny": "Tue 7:30PM ET",
+      "sort": 1796171400
     },
     {
-      "day": "2026-12-01",
-      "impact": "Medium",
-      "country": "USD",
-      "title": "ISM Manufacturing PMI",
-      "forecast": "55.0",
-      "previous": "55.5",
-      "session": "NY open",
-      "local": "Wed 2:00AM",
-      "ny": "Tue 10:00AM ET",
-      "sort": 1796137200
-    },
-    {
-      "day": "2026-12-01",
-      "impact": "Medium",
-      "country": "USD",
-      "title": "JOLTS Job Openings",
-      "forecast": "7.44M",
-      "previous": "7.52M",
-      "session": "NY open",
-      "local": "Wed 2:00AM",
-      "ny": "Tue 10:00AM ET",
-      "sort": 1796137200
+      "day": "2026-12-02",
+      "impact": "High",
+      "country": "CHF",
+      "title": "CPI m/m",
+      "forecast": "-0.2%",
+      "previous": "0.2%",
+      "session": "Asia",
+      "local": "Wed 6:30PM",
+      "ny": "Wed 2:30AM ET",
+      "sort": 1796196600
     }
   ],
   "earnings": [
     {
-      "day": "2026-12-01",
-      "symbol": "BHP",
-      "name": "BHP Group Limited",
-      "capB": 186.0,
-      "time": "TBC",
+      "day": "2026-12-02",
+      "symbol": "CRM",
+      "name": "Salesforce, Inc.",
+      "capB": 159.0,
+      "time": "AMC",
+      "tag": "NQ"
+    },
+    {
+      "day": "2026-12-02",
+      "symbol": "BMO",
+      "name": "Bank Of Montreal",
+      "capB": 111.0,
+      "time": "BMO",
       "tag": ""
     },
     {
-      "day": "2026-12-01",
-      "symbol": "MRVL",
-      "name": "Marvell Technology, Inc.",
-      "capB": 123.0,
+      "day": "2026-12-02",
+      "symbol": "BNS",
+      "name": "Bank of Nova Scotia (The)",
+      "capB": 104.0,
+      "time": "BMO",
+      "tag": ""
+    },
+    {
+      "day": "2026-12-02",
+      "symbol": "SNOW",
+      "name": "Snowflake Inc.",
+      "capB": 103.0,
       "time": "AMC",
-      "tag": "NQ"
+      "tag": ""
     }
   ],
   "opex": [],

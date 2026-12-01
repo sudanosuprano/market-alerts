@@ -1,0 +1,9 @@
+Quiet day: no USD red folder events (only AUD GDP and CHF CPI)
+Wed 2 Dec 11:30AM AUD GDP q/q (Tue 7:30PM ET) fcst 0.5% prev 0.4%
+Wed 2 Dec 6:30PM CHF CPI m/m (Wed 2:30AM ET) fcst -0.2% prev 0.2%
+Earnings: no Mag 7. NQ: CRM (after close), SNOW (after close). Others: BMO (before open), BNS (before open)
+Reported last night: MRVL (NQ, after close)
+Overnight:
+- Houthi cruise missiles fired toward Riyadh as Gulf fighting escalates (oil)
+- Biggest oil gain in ~3 months as fresh Saudi energy infrastructure attacks hit
+Next OPEX Fri 18 Dec (quad witching), roll date Thu 10 Dec
