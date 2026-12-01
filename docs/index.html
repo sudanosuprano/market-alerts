@@ -60,6 +60,12 @@
     --on-gold: #120919; --edge: #C4173B; --glow: rgba(140,20,70,.50);
   }
 
+  /* Sydney / New York switch */
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); padding: 2px; }
+  .seg button { border: 0; background: none; color: var(--muted); font: inherit; font-size: 12px; padding: 5px 11px; border-radius: 999px; cursor: pointer; }
+  .seg button.on { background: var(--gold); color: var(--on-gold); font-weight: 700; }
+  .seg button:not(.on):hover { color: var(--text); }
+
   /* Theme picker */
   .theme-btn { width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--line); background: var(--panel); cursor: pointer; display: grid; place-items: center; padding: 0; }
   .theme-btn:hover { border-color: var(--gold); }
@@ -239,6 +245,9 @@
     <div class="fed-outlook" id="fedOutlook" hidden></div>
   </div>
   <div class="head-right">
+    <div class="seg" role="group" aria-label="Show times in">
+      <button data-tz="sydney" id="tzSyd">Sydney</button><button data-tz="ny" id="tzNy">New York</button>
+    </div>
     <span class="chip" id="clock"></span>
     <span class="chip gold" id="opexChip"></span>
     <label class="toggle"><input type="checkbox" id="tMed" checked> USD orange folder</label>
@@ -568,324 +577,324 @@ const WEEK = {
 }
 ;
 const NEWS = [
-  {
-    "t": "2026-12-01T10:21:39.0000000+00:00",
-    "score": 7,
-    "text": "Trump floats US government equity stake in Nvidia, a year after Intel stake",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake"
-  },
-  {
-    "t": "2026-12-01T09:54:08.0000000+00:00",
-    "score": 7,
-    "text": "US and China launch new tit-for-tat measures (robot curbs) before trade truce talks",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-01/xi-s-robot-curbs-show-trump-that-china-has-more-cards-to-play"
-  },
-  {
-    "t": "2026-12-01T07:05:00.0000000+00:00",
-    "score": 7,
-    "text": "OIL: Oil rises as fresh attacks hit Saudi energy infrastructure, Hormuz threats persist",
-    "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main"
-  },
-  {
-    "t": "2026-12-01T04:06:48.0000000+00:00",
-    "score": 8,
-    "text": "OIL: Houthi cruise missiles fired toward Riyadh as Gulf fighting escalates",
-    "link": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html"
-  },
-  {
-    "t": "2026-12-01T00:02:08.0000000+00:00",
-    "score": 7,
-    "text": "Korea November exports nearly double on chip demand, despite AI-investment jitters",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-01/south-korea-exports-extend-robust-growth-despite-ai-market-rout"
-  },
-  {
-    "t": "2026-11-30T22:02:52.0000000+00:00",
-    "score": 7,
-    "text": "US warns new Chinese rules pose 'heightened risks' for businesses; Jensen Huang testifies next day",
-    "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
-  },
-  {
-    "t": "2026-11-30T16:50:21.0000000+00:00",
-    "score": 7,
-    "text": "OIL: Saudi says OPEC not breaking up after report Iraq considering leaving",
-    "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
-  },
-  {
-    "t": "2026-11-30T16:50:00.0000000+00:00",
-    "score": 7,
-    "text": "EU lobbies US Trade Rep Greer against bill curbing ASML chip exports to China",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/eu-warns-greer-that-bill-to-curb-asml-exports-would-hurt-economy"
-  },
-  {
-    "t": "2026-11-30T16:40:57.0000000+00:00",
-    "score": 7,
-    "text": "Strategist says Fed Chair Warsh sends mixed policy messages to markets",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-30/warsh-keeps-sending-mixed-messages-piegza-says-video"
-  },
-  {
-    "t": "2026-11-30T16:01:11.0000000+00:00",
-    "score": 8,
-    "text": "Treasuries fall as traders bet Fed raises rates next week; jobs data due",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting"
-  },
-  {
-    "t": "2026-11-30T15:09:19.0000000+00:00",
-    "score": 7,
-    "text": "Anthropic delays next model; Amodei urges US power to temporarily halt advanced AI work",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development"
-  },
-  {
-    "t": "2026-11-30T14:17:00.0000000+00:00",
-    "score": 7,
-    "text": "Yields rise as markets price a Fed rate hike in two weeks, ahead of labor data",
-    "link": "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main"
-  },
-  {
-    "t": "2026-11-30T13:19:59.0000000+00:00",
-    "score": 7,
-    "text": "Iran's rial falls to record low past 3mn per dollar as US blockade deepens",
-    "link": "https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1"
-  },
-  {
-    "t": "2026-11-30T13:02:17.0000000+00:00",
-    "score": 7,
-    "text": "OIL: OPEC+ cohesion tested after fumbled deal; Iraq output ambitions, looming glut",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-11-30/opec-s-survival-faces-two-tests-after-fumbled-deal"
-  },
-  {
-    "t": "2026-11-30T12:45:00.0000000+00:00",
-    "score": 8,
-    "text": "SpaceX and Tesla close in on merger",
-    "link": "https://www.wsj.com/risk-compliance-journal/the-white-collar-worker-pipeline-is-being-choked-off-in-the-immigration-crackdown-ee8781d6?mod=rss_markets_main"
-  },
-  {
-    "t": "2026-11-30T12:11:00.0000000+00:00",
-    "score": 7,
-    "text": "Dollar rises as tech recovers; markets bet on a December Fed rate hike",
-    "link": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main"
-  },
-  {
-    "t": "2026-11-30T11:36:08.0000000+00:00",
-    "score": 8,
-    "text": "Trump tells Israel to hold off on fresh Iran strikes until its new government is set",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/trump-warns-israel-to-hold-off-on-fresh-iran-strikes-axios-says"
-  },
-  {
-    "t": "2026-11-30T11:01:22.0000000+00:00",
-    "score": 7,
-    "text": "ASML 2028 sales may fall ~10% under proposed MATCH Act chip-equipment curbs on China",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/asml-s-2028-sales-face-10-cut-under-match-act-jpmorgan-says"
-  },
-  {
-    "t": "2026-11-30T10:54:00.0000000+00:00",
-    "score": 7,
-    "text": "WSJ: board ties complicate a potential SpaceX-Tesla merger",
-    "link": "https://www.wsj.com/articles/xi-jinpings-tightening-grip-immobilizes-chinas-government-207d68fa?mod=rss_markets_main"
-  },
-  {
-    "t": "2026-11-30T09:51:29.0000000+00:00",
-    "score": 8,
-    "text": "US closes chip export loophole; new curbs on China AI chips and model distillation",
-    "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
-  },
-  {
-    "t": "2026-11-30T09:26:00.0000000+00:00",
-    "score": 7,
-    "text": "GOLD: Gold set for >5% monthly loss as dollar firms on Fed December hike bets",
-    "link": "https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6?mod=rss_markets_main"
-  },
-  {
-    "t": "2026-11-30T09:24:57.0000000+00:00",
-    "score": 7,
-    "text": "OIL: OPEC+ rifts surface; oil set for first monthly drop since June (~20%)",
-    "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
-  },
-  {
-    "t": "2026-11-30T07:39:26.0000000+00:00",
-    "score": 7,
-    "text": "Pakistan sends troops to Saudi Arabia as Houthi attacks intensify",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-30/horizons-middle-east-africa-11-30-2026-video"
-  },
-  {
-    "t": "2026-11-30T02:51:32.0000000+00:00",
-    "score": 7,
-    "text": "Trump: China shouldn't get Nvidia Blackwell chips; Huang to face Congress on exports",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-s-huang-to-face-congress-after-latest-chip-reveal-video"
-  },
-  {
-    "t": "2026-11-30T02:34:00.0000000+00:00",
-    "score": 9,
-    "text": "OIL: Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-    "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
-  },
-  {
-    "t": "2026-11-30T01:20:02.0000000+00:00",
-    "score": 8,
-    "text": "BOJ's Ueda says every meeting is live, reinforcing December rate-hike bets",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/ueda-says-boj-to-mull-rate-hike-at-every-meeting-including-next"
-  },
-  {
-    "t": "2026-11-30T00:56:26.0000000+00:00",
-    "score": 7,
-    "text": "Markets nearly fully price a December Fed quarter-point hike; 50bp now the key question",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-30/half-point-fed-hike-priced-in-ubp-s-casanova-video"
-  },
-  {
-    "t": "2026-11-29T15:14:50.0000000+00:00",
-    "score": 7,
-    "text": "Hassett: US will tighten chip export controls if advanced chips confirmed in China hands",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-29/us-to-tighten-controls-if-chips-reached-china-hassett-says"
-  },
-  {
-    "t": "2026-11-28T14:06:43.0000000+00:00",
-    "score": 7,
-    "text": "Centcom denies Iran navy claim it struck USS Abraham Lincoln; Hormuz tolls also in dispute",
-    "link": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html"
-  },
-  {
-    "t": "2026-11-28T06:24:35.0000000+00:00",
-    "score": 7,
-    "text": "US regulators close United Fidelity Bank, largest US bank failure in two years",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-28/united-fidelity-is-shut-in-biggest-us-bank-collapse-in-two-years"
-  },
-  {
-    "t": "2026-11-28T05:00:41.0000000+00:00",
-    "score": 7,
-    "text": "OIL: Iran double-tapping ships in Hormuz to deter traffic; 6+ vessels hit in two months",
-    "link": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1"
-  },
-  {
-    "t": "2026-11-27T17:06:00.0000000+00:00",
-    "score": 7,
-    "text": "France joins Netherlands opposing proposed US export curbs hitting ASML",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-27/france-joins-the-dutch-in-opposing-proposed-us-export-curbs"
-  },
-  {
-    "t": "2026-11-27T14:33:01.0000000+00:00",
-    "score": 7,
-    "text": "Chinese firms reportedly installed Nvidia Blackwell systems; NVDA gains pared",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-pares-gains-altria-moves-lower-stock-movers-video"
-  },
-  {
-    "t": "2026-11-27T12:42:39.0000000+00:00",
-    "score": 7,
-    "text": "Nvidia Blackwell chips installed at a Shanghai data center linked to Alice Huang",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-chips-turn-up-at-china-site-linked-to-alice-huang-video"
-  },
-  {
-    "t": "2026-11-27T12:06:34.0000000+00:00",
-    "score": 7,
-    "text": "Nvidia Blackwell GB300 racks found at Shanghai site tied to Alice Huang, despite US curbs",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-27/blackwell-chips-found-at-alice-huang-linked-china-site-video"
-  },
-  {
-    "t": "2026-11-27T11:50:49.0000000+00:00",
-    "score": 8,
-    "text": "New US tariffs on economies accused of excess manufacturing capacity; partners protest",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-27/us-partners-respond-to-new-tariffs-with-anger-diplomacy-video"
-  },
-  {
-    "t": "2026-11-27T10:54:00.0000000+00:00",
-    "score": 7,
-    "text": "Goldman: ~$100B automated trend-following selling wave looms despite Friday rally",
-    "link": "https://www.marketwatch.com/story/stocks-are-poised-for-a-friday-jump-right-into-a-100-billion-wave-of-automated-selling-goldman-sachs-warns-aba6440f?mod=mw_rss_topstories"
-  },
-  {
-    "t": "2026-11-27T08:26:29.0000000+00:00",
-    "score": 10,
-    "text": "Nvidia reinstates Jensen Huang as CEO; tech stocks soar amid AI jitters",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-ai-fears-jolt-markets-market-snapshot-video"
-  },
-  {
-    "t": "2026-11-27T07:52:46.0000000+00:00",
-    "score": 9,
-    "text": "OIL: Houthi strike on Jazan refinery, Iranian drone attack in Kuwait kills two",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-27/horizons-middle-east-africa-11-27-2026-video"
-  },
-  {
-    "t": "2026-11-27T07:15:14.0000000+00:00",
-    "score": 7,
-    "text": "Nvidia curbs and Trump tariffs test the AI rally",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-27/insight-with-haslinda-amin-11-27-2026-video"
-  },
-  {
-    "t": "2026-11-27T06:10:54.0000000+00:00",
-    "score": 8,
-    "text": "Huang's 'shocking return' to Nvidia; fallout to tighten China's advanced-chip access",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-27/bloomberg-tech-asia-11-27-2026-video"
-  },
-  {
-    "t": "2026-11-27T06:08:09.0000000+00:00",
-    "score": 7,
-    "text": "OIL: Oil on track for weekly gain as tanker and energy-infrastructure attacks escalate",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-27/oil-on-track-for-weekly-gain-as-hostilities-escalate-video"
-  },
-  {
-    "t": "2026-11-27T03:30:23.0000000+00:00",
-    "score": 8,
-    "text": "Iran war: Kuwait drone attack kills two Italians; Trump says war ends when he wants",
-    "link": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html"
-  },
-  {
-    "t": "2026-11-26T23:05:38.0000000+00:00",
-    "score": 7,
-    "text": "OIL: Oil on track for weekly gain on Mideast attacks on energy infrastructure and tankers",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-26/latest-oil-market-news-and-analysis-for-nov-27"
-  },
-  {
-    "t": "2026-11-26T17:04:54.0000000+00:00",
-    "score": 8,
-    "text": "Nvidia chip buyers told to rule out Chinese renters for GPUs under new BIS rule",
-    "link": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html"
-  },
-  {
-    "t": "2026-11-26T14:58:45.0000000+00:00",
-    "score": 8,
-    "text": "FT: Fed poised to raise rates despite tech-led stock sell-off",
-    "link": "https://www.ft.com/content/3890f725-66dd-4613-8a60-d9e3ea38d25a?syn-25a6b1a6=1"
-  },
-  {
-    "t": "2026-11-26T12:46:55.0000000+00:00",
-    "score": 9,
-    "text": "US plans fresh tariff salvo on 14 trading partners, with lower rates for deal signers",
-    "link": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html"
-  },
-  {
-    "t": "2026-11-26T12:23:12.0000000+00:00",
-    "score": 8,
-    "text": "Dutch government says it will resist proposed US curbs on ASML sales to China",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-26/netherlands-plans-to-fight-rollout-of-proposed-us-curbs-on-asml"
-  },
-  {
-    "t": "2026-11-26T03:19:44.0000000+00:00",
-    "score": 7,
-    "text": "S&P warns Nvidia credit rating could be cut a notch over management and governance risk",
-    "link": "https://www.cnbc.com/2026/11/26/nvidia-market-governance-risk.html"
-  },
-  {
-    "t": "2026-11-25T14:27:46.0000000+00:00",
-    "score": 7,
-    "text": "OIL: OPEC+ top members clash over output estimates before Sunday meeting",
-    "link": "https://www.ft.com/content/b24d5c8c-4c9b-48f0-b4a8-5f83eee2d3e9?syn-25a6b1a6=1"
-  },
-  {
-    "t": "2026-11-25T14:18:45.0000000+00:00",
-    "score": 7,
-    "text": "PCE inflation accelerated to 3.8% in October, as expected; raises 2027 Fed hike stakes",
-    "link": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
-  },
-  {
-    "t": "2026-11-25T13:20:34.0000000+00:00",
-    "score": 10,
-    "text": "Trump pressure led Nvidia to reinstate CEO Jensen Huang; bipartisan scrutiny grows",
-    "link": "https://www.cnbc.com/2026/11/25/huang-reinstatement-reignites-voter-angst-over-techs-outsized-power.html"
-  },
-  {
-    "t": "2026-11-25T02:36:43.0000000+00:00",
-    "score": 7,
-    "text": "Houthi drone attack on Saudi PIF tower injures 11, second hit in six days",
-    "link": "https://www.cnbc.com/2026/11/25/us-iran-war-trump-hormuz-houthi-saudi-pif-tower.html"
-  }
+    {
+        "t":  "2026-12-01T10:21:39.0000000+00:00",
+        "score":  7,
+        "text":  "Trump floats US government equity stake in Nvidia, a year after Intel stake",
+        "link":  "https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake"
+    },
+    {
+        "t":  "2026-12-01T09:54:08.0000000+00:00",
+        "score":  7,
+        "text":  "US and China launch new tit-for-tat measures (robot curbs) before trade truce talks",
+        "link":  "https://www.bloomberg.com/news/articles/2026-12-01/xi-s-robot-curbs-show-trump-that-china-has-more-cards-to-play"
+    },
+    {
+        "t":  "2026-12-01T07:05:00.0000000+00:00",
+        "score":  7,
+        "text":  "OIL: Oil rises as fresh attacks hit Saudi energy infrastructure, Hormuz threats persist",
+        "link":  "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main"
+    },
+    {
+        "t":  "2026-12-01T04:06:48.0000000+00:00",
+        "score":  8,
+        "text":  "OIL: Houthi cruise missiles fired toward Riyadh as Gulf fighting escalates",
+        "link":  "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html"
+    },
+    {
+        "t":  "2026-12-01T00:02:08.0000000+00:00",
+        "score":  7,
+        "text":  "Korea November exports nearly double on chip demand, despite AI-investment jitters",
+        "link":  "https://www.bloomberg.com/news/articles/2026-12-01/south-korea-exports-extend-robust-growth-despite-ai-market-rout"
+    },
+    {
+        "t":  "2026-11-30T22:02:52.0000000+00:00",
+        "score":  7,
+        "text":  "US warns new Chinese rules pose \u0027heightened risks\u0027 for businesses; Jensen Huang testifies next day",
+        "link":  "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
+    },
+    {
+        "t":  "2026-11-30T16:50:21.0000000+00:00",
+        "score":  7,
+        "text":  "OIL: Saudi says OPEC not breaking up after report Iraq considering leaving",
+        "link":  "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
+    },
+    {
+        "t":  "2026-11-30T16:50:00.0000000+00:00",
+        "score":  7,
+        "text":  "EU lobbies US Trade Rep Greer against bill curbing ASML chip exports to China",
+        "link":  "https://www.bloomberg.com/news/articles/2026-11-30/eu-warns-greer-that-bill-to-curb-asml-exports-would-hurt-economy"
+    },
+    {
+        "t":  "2026-11-30T16:40:57.0000000+00:00",
+        "score":  7,
+        "text":  "Strategist says Fed Chair Warsh sends mixed policy messages to markets",
+        "link":  "https://www.bloomberg.com/news/videos/2026-11-30/warsh-keeps-sending-mixed-messages-piegza-says-video"
+    },
+    {
+        "t":  "2026-11-30T16:01:11.0000000+00:00",
+        "score":  7,
+        "text":  "Treasuries fall as traders bet the Fed raises rates at least 25bp next week",
+        "link":  "https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting"
+    },
+    {
+        "t":  "2026-11-30T15:09:19.0000000+00:00",
+        "score":  7,
+        "text":  "Anthropic delays next model; Amodei urges govt power to halt advanced AI development",
+        "link":  "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development"
+    },
+    {
+        "t":  "2026-11-30T14:17:00.0000000+00:00",
+        "score":  7,
+        "text":  "Yields rise as markets price a Fed rate hike in two weeks, ahead of labor data",
+        "link":  "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main"
+    },
+    {
+        "t":  "2026-11-30T13:19:59.0000000+00:00",
+        "score":  7,
+        "text":  "Iran\u0027s rial falls to record low past 3mn per dollar as US blockade deepens",
+        "link":  "https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1"
+    },
+    {
+        "t":  "2026-11-30T13:02:17.0000000+00:00",
+        "score":  7,
+        "text":  "OIL: OPEC+ cohesion tested after fumbled deal; Iraq output ambitions, looming glut",
+        "link":  "https://www.bloomberg.com/news/newsletters/2026-11-30/opec-s-survival-faces-two-tests-after-fumbled-deal"
+    },
+    {
+        "t":  "2026-11-30T12:45:00.0000000+00:00",
+        "score":  8,
+        "text":  "SpaceX and Tesla close in on merger",
+        "link":  "https://www.wsj.com/risk-compliance-journal/the-white-collar-worker-pipeline-is-being-choked-off-in-the-immigration-crackdown-ee8781d6?mod=rss_markets_main"
+    },
+    {
+        "t":  "2026-11-30T12:11:00.0000000+00:00",
+        "score":  7,
+        "text":  "Dollar rises as tech recovers; markets bet on a December Fed rate hike",
+        "link":  "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main"
+    },
+    {
+        "t":  "2026-11-30T11:36:08.0000000+00:00",
+        "score":  8,
+        "text":  "Trump tells Israel to hold off on fresh Iran strikes until its new government is set",
+        "link":  "https://www.bloomberg.com/news/articles/2026-11-30/trump-warns-israel-to-hold-off-on-fresh-iran-strikes-axios-says"
+    },
+    {
+        "t":  "2026-11-30T11:01:22.0000000+00:00",
+        "score":  7,
+        "text":  "ASML 2028 sales may fall ~10% under proposed MATCH Act chip-equipment curbs on China",
+        "link":  "https://www.bloomberg.com/news/articles/2026-11-30/asml-s-2028-sales-face-10-cut-under-match-act-jpmorgan-says"
+    },
+    {
+        "t":  "2026-11-30T10:54:00.0000000+00:00",
+        "score":  7,
+        "text":  "WSJ: board ties complicate a potential SpaceX-Tesla merger",
+        "link":  "https://www.wsj.com/articles/xi-jinpings-tightening-grip-immobilizes-chinas-government-207d68fa?mod=rss_markets_main"
+    },
+    {
+        "t":  "2026-11-30T09:51:29.0000000+00:00",
+        "score":  8,
+        "text":  "US closes chip export loophole; new curbs on China AI chips and model distillation",
+        "link":  "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+    },
+    {
+        "t":  "2026-11-30T09:26:00.0000000+00:00",
+        "score":  7,
+        "text":  "GOLD: Gold set for \u003e5% monthly loss as dollar firms on Fed December hike bets",
+        "link":  "https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6?mod=rss_markets_main"
+    },
+    {
+        "t":  "2026-11-30T09:24:57.0000000+00:00",
+        "score":  7,
+        "text":  "OIL: OPEC+ rifts surface; oil set for first monthly drop since June (~20%)",
+        "link":  "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+    },
+    {
+        "t":  "2026-11-30T07:39:26.0000000+00:00",
+        "score":  7,
+        "text":  "Pakistan sends troops to Saudi Arabia as Houthi attacks intensify",
+        "link":  "https://www.bloomberg.com/news/videos/2026-11-30/horizons-middle-east-africa-11-30-2026-video"
+    },
+    {
+        "t":  "2026-11-30T02:51:32.0000000+00:00",
+        "score":  7,
+        "text":  "Trump: China shouldn\u0027t get Nvidia Blackwell chips; Huang to face Congress on exports",
+        "link":  "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-s-huang-to-face-congress-after-latest-chip-reveal-video"
+    },
+    {
+        "t":  "2026-11-30T02:34:00.0000000+00:00",
+        "score":  9,
+        "text":  "OIL: Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+        "link":  "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+    },
+    {
+        "t":  "2026-11-30T01:20:02.0000000+00:00",
+        "score":  8,
+        "text":  "BOJ\u0027s Ueda says every meeting is live, reinforcing December rate-hike bets",
+        "link":  "https://www.bloomberg.com/news/articles/2026-11-30/ueda-says-boj-to-mull-rate-hike-at-every-meeting-including-next"
+    },
+    {
+        "t":  "2026-11-30T00:56:26.0000000+00:00",
+        "score":  7,
+        "text":  "Markets nearly fully price a December Fed quarter-point hike; 50bp now the key question",
+        "link":  "https://www.bloomberg.com/news/videos/2026-11-30/half-point-fed-hike-priced-in-ubp-s-casanova-video"
+    },
+    {
+        "t":  "2026-11-29T15:14:50.0000000+00:00",
+        "score":  7,
+        "text":  "Hassett: US will tighten chip export controls if advanced chips confirmed in China hands",
+        "link":  "https://www.bloomberg.com/news/articles/2026-11-29/us-to-tighten-controls-if-chips-reached-china-hassett-says"
+    },
+    {
+        "t":  "2026-11-28T14:06:43.0000000+00:00",
+        "score":  7,
+        "text":  "Centcom denies Iran navy claim it struck USS Abraham Lincoln; Hormuz tolls also in dispute",
+        "link":  "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html"
+    },
+    {
+        "t":  "2026-11-28T06:24:35.0000000+00:00",
+        "score":  7,
+        "text":  "US regulators close United Fidelity Bank, largest US bank failure in two years",
+        "link":  "https://www.bloomberg.com/news/articles/2026-11-28/united-fidelity-is-shut-in-biggest-us-bank-collapse-in-two-years"
+    },
+    {
+        "t":  "2026-11-28T05:00:41.0000000+00:00",
+        "score":  7,
+        "text":  "OIL: Iran double-tapping ships in Hormuz to deter traffic; 6+ vessels hit in two months",
+        "link":  "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1"
+    },
+    {
+        "t":  "2026-11-27T17:06:00.0000000+00:00",
+        "score":  7,
+        "text":  "France joins Netherlands opposing proposed US export curbs hitting ASML",
+        "link":  "https://www.bloomberg.com/news/articles/2026-11-27/france-joins-the-dutch-in-opposing-proposed-us-export-curbs"
+    },
+    {
+        "t":  "2026-11-27T14:33:01.0000000+00:00",
+        "score":  7,
+        "text":  "Chinese firms reportedly installed Nvidia Blackwell systems; NVDA gains pared",
+        "link":  "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-pares-gains-altria-moves-lower-stock-movers-video"
+    },
+    {
+        "t":  "2026-11-27T12:42:39.0000000+00:00",
+        "score":  7,
+        "text":  "Nvidia Blackwell chips installed at a Shanghai data center linked to Alice Huang",
+        "link":  "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-chips-turn-up-at-china-site-linked-to-alice-huang-video"
+    },
+    {
+        "t":  "2026-11-27T12:06:34.0000000+00:00",
+        "score":  7,
+        "text":  "Nvidia Blackwell GB300 racks found at Shanghai site tied to Alice Huang, despite US curbs",
+        "link":  "https://www.bloomberg.com/news/videos/2026-11-27/blackwell-chips-found-at-alice-huang-linked-china-site-video"
+    },
+    {
+        "t":  "2026-11-27T11:50:49.0000000+00:00",
+        "score":  8,
+        "text":  "New US tariffs on economies accused of excess manufacturing capacity; partners protest",
+        "link":  "https://www.bloomberg.com/news/videos/2026-11-27/us-partners-respond-to-new-tariffs-with-anger-diplomacy-video"
+    },
+    {
+        "t":  "2026-11-27T10:54:00.0000000+00:00",
+        "score":  7,
+        "text":  "Goldman: ~$100B automated trend-following selling wave looms despite Friday rally",
+        "link":  "https://www.marketwatch.com/story/stocks-are-poised-for-a-friday-jump-right-into-a-100-billion-wave-of-automated-selling-goldman-sachs-warns-aba6440f?mod=mw_rss_topstories"
+    },
+    {
+        "t":  "2026-11-27T08:26:29.0000000+00:00",
+        "score":  10,
+        "text":  "Nvidia reinstates Jensen Huang as CEO; tech stocks soar amid AI jitters",
+        "link":  "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-ai-fears-jolt-markets-market-snapshot-video"
+    },
+    {
+        "t":  "2026-11-27T07:52:46.0000000+00:00",
+        "score":  9,
+        "text":  "OIL: Houthi strike on Jazan refinery, Iranian drone attack in Kuwait kills two",
+        "link":  "https://www.bloomberg.com/news/videos/2026-11-27/horizons-middle-east-africa-11-27-2026-video"
+    },
+    {
+        "t":  "2026-11-27T07:15:14.0000000+00:00",
+        "score":  7,
+        "text":  "Nvidia curbs and Trump tariffs test the AI rally",
+        "link":  "https://www.bloomberg.com/news/videos/2026-11-27/insight-with-haslinda-amin-11-27-2026-video"
+    },
+    {
+        "t":  "2026-11-27T06:10:54.0000000+00:00",
+        "score":  8,
+        "text":  "Huang\u0027s \u0027shocking return\u0027 to Nvidia; fallout to tighten China\u0027s advanced-chip access",
+        "link":  "https://www.bloomberg.com/news/videos/2026-11-27/bloomberg-tech-asia-11-27-2026-video"
+    },
+    {
+        "t":  "2026-11-27T06:08:09.0000000+00:00",
+        "score":  7,
+        "text":  "OIL: Oil on track for weekly gain as tanker and energy-infrastructure attacks escalate",
+        "link":  "https://www.bloomberg.com/news/videos/2026-11-27/oil-on-track-for-weekly-gain-as-hostilities-escalate-video"
+    },
+    {
+        "t":  "2026-11-27T03:30:23.0000000+00:00",
+        "score":  8,
+        "text":  "Iran war: Kuwait drone attack kills two Italians; Trump says war ends when he wants",
+        "link":  "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html"
+    },
+    {
+        "t":  "2026-11-26T23:05:38.0000000+00:00",
+        "score":  7,
+        "text":  "OIL: Oil on track for weekly gain on Mideast attacks on energy infrastructure and tankers",
+        "link":  "https://www.bloomberg.com/news/articles/2026-11-26/latest-oil-market-news-and-analysis-for-nov-27"
+    },
+    {
+        "t":  "2026-11-26T17:04:54.0000000+00:00",
+        "score":  8,
+        "text":  "Nvidia chip buyers told to rule out Chinese renters for GPUs under new BIS rule",
+        "link":  "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html"
+    },
+    {
+        "t":  "2026-11-26T14:58:45.0000000+00:00",
+        "score":  8,
+        "text":  "FT: Fed poised to raise rates despite tech-led stock sell-off",
+        "link":  "https://www.ft.com/content/3890f725-66dd-4613-8a60-d9e3ea38d25a?syn-25a6b1a6=1"
+    },
+    {
+        "t":  "2026-11-26T12:46:55.0000000+00:00",
+        "score":  9,
+        "text":  "US plans fresh tariff salvo on 14 trading partners, with lower rates for deal signers",
+        "link":  "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html"
+    },
+    {
+        "t":  "2026-11-26T12:23:12.0000000+00:00",
+        "score":  8,
+        "text":  "Dutch government says it will resist proposed US curbs on ASML sales to China",
+        "link":  "https://www.bloomberg.com/news/articles/2026-11-26/netherlands-plans-to-fight-rollout-of-proposed-us-curbs-on-asml"
+    },
+    {
+        "t":  "2026-11-26T03:19:44.0000000+00:00",
+        "score":  7,
+        "text":  "S\u0026P warns Nvidia credit rating could be cut a notch over management and governance risk",
+        "link":  "https://www.cnbc.com/2026/11/26/nvidia-market-governance-risk.html"
+    },
+    {
+        "t":  "2026-11-25T14:27:46.0000000+00:00",
+        "score":  7,
+        "text":  "OIL: OPEC+ top members clash over output estimates before Sunday meeting",
+        "link":  "https://www.ft.com/content/b24d5c8c-4c9b-48f0-b4a8-5f83eee2d3e9?syn-25a6b1a6=1"
+    },
+    {
+        "t":  "2026-11-25T14:18:45.0000000+00:00",
+        "score":  7,
+        "text":  "PCE inflation accelerated to 3.8% in October, as expected; raises 2027 Fed hike stakes",
+        "link":  "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
+    },
+    {
+        "t":  "2026-11-25T13:20:34.0000000+00:00",
+        "score":  10,
+        "text":  "Trump pressure led Nvidia to reinstate CEO Jensen Huang; bipartisan scrutiny grows",
+        "link":  "https://www.cnbc.com/2026/11/25/huang-reinstatement-reignites-voter-angst-over-techs-outsized-power.html"
+    },
+    {
+        "t":  "2026-11-25T02:36:43.0000000+00:00",
+        "score":  7,
+        "text":  "Houthi drone attack on Saudi PIF tower injures 11, second hit in six days",
+        "link":  "https://www.cnbc.com/2026/11/25/us-iran-war-trump-hormuz-houthi-saudi-pif-tower.html"
+    }
 ];
 const AHEAD = {
   "fed": {
@@ -1136,7 +1145,7 @@ const AHEAD = {
   "warnings": []
 }
 ;
-const BUILT = "2026-12-01T11:00:43.7519648+00:00";
+const BUILT = "2026-12-01T12:18:33.9686009+00:00";
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -1158,25 +1167,39 @@ function nyTradingDay() {
   return d.toISOString().slice(0, 10);
 }
 
-// Futures session for a trading day opens 6pm New York time the evening before; show that in Sydney time
-function sessionOpen(day) {
+// ---- Time zone toggle: every time on the page is shown in the chosen city, the other city in small text
+const TZS = { sydney: { id: 'Australia/Sydney', label: 'Sydney', short: 'SYD' }, ny: { id: 'America/New_York', label: 'New York', short: 'ET' } };
+let TZ = localStorage.getItem('tz') === 'ny' ? 'ny' : 'sydney';
+const otherTz = () => TZ === 'sydney' ? 'ny' : 'sydney';
+// t = anything Date() accepts. Returns e.g. "12:30am" (or "Thu 12:30am" with weekday)
+function fmtT(t, key = TZ, weekday = false) {
+  const s = new Date(t).toLocaleString('en-US', { timeZone: TZS[key].id, hour: 'numeric', minute: '2-digit', ...(weekday ? { weekday: 'short' } : {}) });
+  return s.replace(',', '').replace(' AM', 'am').replace(' PM', 'pm').replace(':00', '');
+}
+function fmtDayT(t, key = TZ, opts = { weekday: 'long', day: 'numeric', month: 'short' }) {
+  return new Date(t).toLocaleDateString('en-AU', { timeZone: TZS[key].id, ...opts });
+}
+
+// Futures session for a trading day opens 6pm New York time the evening before
+function sessionOpenTime(day) {
   const prev = new Date(day + 'T12:00:00Z'); prev.setUTCDate(prev.getUTCDate() - 1);
   const ymd = prev.toISOString().slice(0, 10);
   for (const utcHour of [22, 23]) {
     const t = new Date(`${ymd}T${utcHour}:00:00Z`);
     const h = +new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', hour12: false }).format(t);
-    if (h === 18) return t.toLocaleString('en-AU', { weekday: 'short', hour: 'numeric', minute: '2-digit' });
+    if (h === 18) return t;
   }
-  return '';
+  return null;
 }
+function sessionOpen(day) { const t = sessionOpenTime(day); return t ? `${fmtT(t, TZ, true)} ${TZS[TZ].label}` : ''; }
 
 function render() {
   const today = nyTradingDay();
-  $('clock').innerHTML = `Sydney <b>${new Date().toLocaleTimeString('en-AU', { hour: 'numeric', minute: '2-digit' })}</b> · New York <b>${new Date().toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' })}</b>`;
+  $('clock').innerHTML = `${TZS[TZ].label} <b>${fmtT(Date.now(), TZ)}</b> · ${TZS[otherTz()].label} <b>${fmtT(Date.now(), otherTz())}</b>`;
   if (!WEEK) { $('week').innerHTML = '<div class="empty">No data yet. Run build-dashboard.ps1 -Refresh.</div>'; return; }
 
   const d0 = WEEK.days[0], d4 = WEEK.days[WEEK.days.length - 1];
-  $('weekTitle').textContent = `Market week · ${fmtDate(d0)} – ${fmtDate(d4)} (NY trading days, Sydney times)`;
+  $('weekTitle').textContent = `Market week · ${fmtDate(d0)} – ${fmtDate(d4)} (NY trading days, ${TZS[TZ].label} times)`;
 
   // Next OPEX countdown
   if (WEEK.nextOpex) {
@@ -1208,7 +1231,7 @@ function render() {
       return `<div class="ev ${e.impact === 'High' ? 'high' : 'med'}" data-cc="${esc(e.country)}">
         <div class="dot"></div>
         <div>
-          <div class="ev-time">${esc(e.local.replace(/^\w+ /, ''))}<small>${esc(e.ny.replace(/^\w+ /, ''))}</small></div>
+          <div class="ev-time">${fmtT(e.sort * 1000)}<small>${fmtT(e.sort * 1000, otherTz())} ${TZS[otherTz()].short}</small></div>
           <div class="ev-title"><span class="cc">${esc(e.country)}</span>${esc(e.title)}</div>
           <div class="ev-meta"><span class="sess ${sessCls}">${esc(e.session)}</span>${fp ? `<span>${fp}</span>` : ''}</div>
         </div></div>`;
@@ -1220,7 +1243,7 @@ function render() {
     return `<section class="day ${cls}">
       <div class="day-head">
         <div class="day-name">${fmtDay(day)}${day === today ? '<span class="today-pill">TODAY</span>' : ''}</div>
-        <div class="day-date">${fmtDate(day)} · opens ${sessionOpen(day)} Sydney</div>
+        <div class="day-date">${fmtDate(day)} · opens ${sessionOpen(day)}</div>
         ${badges ? `<div class="badges">${badges}</div>` : ''}
       </div>
       <div class="section"><div class="sec-title">Economic events</div>${evHtml}</div>
@@ -1234,12 +1257,12 @@ function render() {
   $('news').innerHTML = NEWS.length ? NEWS.map(n => {
     const m = n.text.match(/^(GOLD|OIL):\s*/i);
     const txt = m ? n.text.slice(m[0].length) : n.text;
-    const dayLabel = new Date(n.t).toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'short' });
+    const dayLabel = fmtDayT(n.t);
     const sep = dayLabel !== lastDay ? `<div class="news-day">${dayLabel}</div>` : ''; lastDay = dayLabel;
     return sep + `<a class="nw ${n.score < 8 ? 'notable' : ''}" ${n.link ? `href="${esc(n.link)}" target="_blank" rel="noopener"` : ''}>
       <div class="score s${n.score}">${n.score}</div>
       <div><div class="nw-text">${m ? `<span class="tag-go">${esc(m[1].toUpperCase())}</span>` : ''}${esc(txt)}</div>
-      <div class="nw-time">${ago(n.t)} · ${new Date(n.t).toLocaleString('en-AU', { weekday: 'short', hour: 'numeric', minute: '2-digit' })}</div></div></a>`;
+      <div class="nw-time">${ago(n.t)} · ${fmtT(n.t, TZ, true)} ${TZS[TZ].short}</div></div></a>`;
   }).join('') : '<div class="empty">No market-moving headlines in the last 7 days.</div>';
 
   $('ahead').innerHTML = (WEEK.mag7Ahead && WEEK.mag7Ahead.length)
@@ -1262,7 +1285,7 @@ function renderFed() {
     ? `Last move: <b>${lc.bps > 0 ? '+' : '−'}${Math.abs(lc.bps / 100).toFixed(2)}</b> ${lc.bps > 0 ? 'hike' : 'cut'}, ${new Date(lc.effective + 'T12:00:00').toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric' })}`
     : `Effective rate ${f.effr}%`;
   if (f.next) {
-    $('fedWhen').innerHTML = `${esc(f.next.local.replace(/(\d+):00/, '$1').replace('AM', 'am').replace('PM', 'pm'))} <span style="font-weight:400;color:var(--dim);font-size:11px">Sydney</span>${f.next.sep ? '<span class="dp" title="New projections and dot plot">DOT PLOT</span>' : ''}`;
+    $('fedWhen').innerHTML = `${fmtDayT(f.next.utc, TZ, { weekday: 'short', day: 'numeric', month: 'short' })}, ${fmtT(f.next.utc)} <span style="font-weight:400;color:var(--dim);font-size:11px">${TZS[TZ].label}</span>${f.next.sep ? '<span class="dp" title="New projections and dot plot">DOT PLOT</span>' : ''}`;
     const ms = new Date(f.next.utc) - Date.now();
     const d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5);
     $('fedCount').innerHTML = ms > 0 ? `in <b>${d}d ${h}h</b> · 2pm ET statement, 2:30 presser` : '<b>Decision out now</b>';
@@ -1294,7 +1317,7 @@ function renderFuture() {
           : `<span class="badge bank" title="${esc(h.name)}">${esc(h.country.replace(' bank holiday', ''))} hol: ${esc(h.name.replace(/ \(.*\)$/, ''))}</span>`)
       ].join('');
       const evs = ev.filter(e => e.day === day).sort((a, b) => a.sort - b.sort).map(e => `<div class="ev high"><div class="dot"></div><div>
-          <div class="ev-time">${esc(e.local.replace(/^\w+ /, ''))}<small>${esc(e.ny)}</small></div>
+          <div class="ev-time">${fmtT(e.sort * 1000)}<small>${fmtT(e.sort * 1000, otherTz())} ${TZS[otherTz()].short}</small></div>
           <div class="ev-title"><span class="cc">USD</span>${esc(e.title)}</div>
           ${e.status === 'verify' ? `<div class="ev-meta"><span class="verify" title="${esc(e.source)}">verify date</span></div>` : ''}</div></div>`).join('');
       const tks = er.filter(x => x.day === day).sort((a, b) => tagRank(a.tag) - tagRank(b.tag) || b.capB - a.capB)
@@ -1311,6 +1334,13 @@ function renderFuture() {
     localStorage.setItem('openWeeks', JSON.stringify([...document.querySelectorAll('.wk[open]')].map(x => x.dataset.wk)));
   }));
 }
+// ---- Sydney / New York switch (remembered per device)
+function paintTz() { document.querySelectorAll('.seg button').forEach(b => b.classList.toggle('on', b.dataset.tz === TZ)); }
+document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => {
+  TZ = b.dataset.tz; localStorage.setItem('tz', TZ); paintTz(); render();
+}));
+paintTz();
+
 // ---- Theme picker. Swatches: base, panel, gold, red, purple (what the preview shows).
 const THEMES = [
   { id: 'royal',    name: 'Royal',          desc: 'Purple & gold (default)', sw: ['#140A1F', '#1E1030', '#D4AF37', '#B3122E', '#4B1E78'] },
