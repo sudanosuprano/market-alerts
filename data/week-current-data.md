@@ -1,6 +1,6 @@
 # Market data pack: weekly
 Week of Mon 30 Nov 2026 (NY time)
-Generated Wed 2 Dec 7:08AM local (Australia/Sydney). Local times first, NY time in brackets.
+Generated Wed 2 Dec 9:02AM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
 - Mon 30 Nov 12:05PM (Sun 8:05PM ET) **JPY** BOJ Gov Ueda Speaks
@@ -11,7 +11,7 @@ Generated Wed 2 Dec 7:08AM local (Australia/Sydney). Local times first, NY time 
 - Sat 5 Dec 12:30AM (Fri 8:30AM ET) **CAD** Employment Change | fcst 19.2K | prev -4.7K
 - Sat 5 Dec 12:30AM (Fri 8:30AM ET) **CAD** Unemployment Rate | fcst 6.7% | prev 6.7%
 - Sat 5 Dec 12:30AM (Fri 8:30AM ET) **USD** Average Hourly Earnings m/m | fcst 0.3% | prev 0.4%
-- Sat 5 Dec 12:30AM (Fri 8:30AM ET) **USD** Non-Farm Employment Change | fcst 94K | prev 165K
+- Sat 5 Dec 12:30AM (Fri 8:30AM ET) **USD** Non-Farm Employment Change | fcst 92K | prev 165K
 - Sat 5 Dec 12:30AM (Fri 8:30AM ET) **USD** Unemployment Rate | fcst 4.1% | prev 4.1%
 
 USD orange folder (medium), for reference:
