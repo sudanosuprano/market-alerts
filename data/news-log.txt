@@ -156,3 +156,4 @@
 2026-12-01 11:00:17 NEW 13 headlines
 2026-12-01 12:49:40 NEW 27 headlines
 2026-12-01 12:49:49 NOTE [7] Korea November exports nearly double on chip demand, despite AI-investment jitters | https://www.bloomberg.com/news/articles/2026-12-01/south-korea-exports-extend-robust-growth-despite-ai-market-rout | pub=2026-12-01T00:02:08Z
+2026-12-01 14:43:13 NEW 20 headlines
