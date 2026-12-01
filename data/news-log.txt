@@ -175,3 +175,5 @@
 2026-12-02 08:29:43 NOTE [7] Huang denies sharing sensitive info with alleged Chinese spy; Nvidia chip probe | https://www.bloomberg.com/news/videos/2026-12-01/huang-says-his-affair-didn-t-hurt-us-security-video | pub=2026-12-01T20:49:14Z
 2026-12-02 08:29:43 NOTE [7] 2-year yield jumps 11bp on data release; US borrowing costs hit two-week high | https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1 | pub=2026-12-01T18:41:37Z
 2026-12-02 08:29:43 ALERT [8] OIL: Biggest oil gain in ~3 months as fresh Saudi energy infrastructure attacks hit | https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main | pub=2026-12-01T20:30:00Z
+2026-12-02 10:15:38 NEW 40 headlines
+2026-12-02 10:15:49 NOTE [7] Huang tells lawmakers affair with alleged Chinese spy didn't compromise US security | https://www.bloomberg.com/news/videos/2026-12-01/bloomberg-businessweek-daily-12-1-2026-video | pub=2026-12-01T21:55:32Z
