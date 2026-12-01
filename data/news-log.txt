@@ -164,3 +164,6 @@
 2026-12-01 22:00:28 NEW 48 headlines
 2026-12-01 22:00:43 NOTE [7] Trump floats US government equity stake in Nvidia, a year after Intel stake | https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake | pub=2026-12-01T10:21:39Z
 2026-12-01 22:00:43 NOTE [7] US and China launch new tit-for-tat measures (robot curbs) before trade truce talks | https://www.bloomberg.com/news/articles/2026-12-01/xi-s-robot-curbs-show-trump-that-china-has-more-cards-to-play | pub=2026-12-01T09:54:08Z
+2026-12-02 00:15:27 NEW 46 headlines
+2026-12-02 00:15:40 NOTE [7] Amodei calls for industry-wide slowdown in frontier AI development | https://www.bloomberg.com/news/newsletters/2026-12-01/why-anthropic-ceo-dario-amodei-is-slowing-frontier-ai-development | pub=2026-12-01T11:28:01Z
+2026-12-02 00:15:40 NOTE [7] OIL: Fresh attacks on Saudi energy infrastructure; Hormuz shipping threats persist | https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main | pub=2026-12-01T13:11:00Z
