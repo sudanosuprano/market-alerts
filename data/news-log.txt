@@ -154,3 +154,5 @@
 2026-12-01 10:04:07 NEW 17 headlines
 2026-12-01 10:04:15 NOTE [7] US warns new Chinese rules pose 'heightened risks' for businesses; Jensen Huang testifies next day | https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html | pub=2026-11-30T22:02:52Z
 2026-12-01 11:00:17 NEW 13 headlines
+2026-12-01 12:49:40 NEW 27 headlines
+2026-12-01 12:49:49 NOTE [7] Korea November exports nearly double on chip demand, despite AI-investment jitters | https://www.bloomberg.com/news/articles/2026-12-01/south-korea-exports-extend-robust-growth-despite-ai-market-rout | pub=2026-12-01T00:02:08Z
