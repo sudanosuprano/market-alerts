@@ -193,3 +193,6 @@
 2026-12-03 04:07:52 NOTE [7] Nvidia's Huang admits under oath AI chips were diverted to China, reversing denials | https://www.bloomberg.com/news/videos/2026-12-02/nvidia-s-huang-acknowledges-chips-diverted-to-china-video | pub=2026-12-02T15:04:55Z
 2026-12-03 06:10:03 NEW 39 headlines
 2026-12-03 06:10:19 NOTE [7] Huang admits AI chips smuggled into China, reversing denials ahead of Senate testimony | https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-open-interest-12-2-2026-video | pub=2026-12-02T17:51:33Z
+2026-12-03 08:17:43 NEW 48 headlines
+2026-12-03 08:18:06 NOTE [7] Huang admits Nvidia chips were diverted to China; lawmakers press export probes | https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-tech-12-02-2026-video | pub=2026-12-02T18:54:38Z
+2026-12-03 08:18:06 NOTE [7] Shutdown talks intensify; Democrats press to restrict US military action against Iran | https://www.bloomberg.com/news/articles/2026-12-02/shutdown-talks-pick-up-as-democrats-press-to-limit-iran-war | pub=2026-12-02T21:07:49Z
