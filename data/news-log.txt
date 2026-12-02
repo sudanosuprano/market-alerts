@@ -180,3 +180,5 @@
 2026-12-02 12:00:49 NEW 42 headlines
 2026-12-02 12:01:06 NOTE [7] Huang tells closed-door Congress hearing he didn't reveal secrets to alleged Chinese spy | https://www.bloomberg.com/news/videos/2026-12-02/huang-defends-himself-before-congress-video | pub=2026-12-02T00:37:08Z
 2026-12-02 12:01:06 NOTE [7] Strong US jobs data lifts yields and dollar; Fed rate-hike bets high for next week | https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high | pub=2026-12-02T00:06:09Z
+2026-12-02 14:27:17 NEW 29 headlines
+2026-12-02 14:27:28 NOTE [7] DOJ subpoenas Nvidia in chip-smuggling probes as US scrutiny of China chip sales ramps up | https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes | pub=2026-12-02T01:58:59Z
