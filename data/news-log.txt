@@ -185,3 +185,5 @@
 2026-12-02 18:54:57 NEW 39 headlines
 2026-12-02 21:26:55 NEW 39 headlines
 2026-12-02 21:27:09 NOTE [7] Huang admits Nvidia chips were diverted to China, lawmakers say | https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html | pub=2026-12-02T10:11:12Z
+2026-12-02 23:41:45 NEW 62 headlines
+2026-12-02 23:41:59 NOTE [7] US futures fall after Nvidia's Huang grilled in first congressional hearing | https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-brief-12-02-2026-video | pub=2026-12-02T12:16:28Z
