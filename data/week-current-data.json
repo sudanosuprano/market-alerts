@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T13:17:42.7987455+00:00",
+  "generated": "2026-12-02T16:27:17.0921410+00:00",
   "mode": "weekly",
   "title": "Week of Mon 30 Nov 2026 (NY time)",
   "days": [
@@ -196,7 +196,7 @@
       "day": "2026-12-01",
       "symbol": "MRVL",
       "name": "Marvell Technology, Inc.",
-      "capB": 127.0,
+      "capB": 135.0,
       "time": "TBC",
       "tag": "NQ"
     },
@@ -204,7 +204,7 @@
       "day": "2026-12-02",
       "symbol": "CRM",
       "name": "Salesforce, Inc.",
-      "capB": 159.0,
+      "capB": 160.0,
       "time": "AMC",
       "tag": "NQ"
     },
@@ -212,15 +212,7 @@
       "day": "2026-12-02",
       "symbol": "BMO",
       "name": "Bank Of Montreal",
-      "capB": 111.0,
-      "time": "BMO",
-      "tag": ""
-    },
-    {
-      "day": "2026-12-02",
-      "symbol": "BNS",
-      "name": "Bank of Nova Scotia (The)",
-      "capB": 104.0,
+      "capB": 109.0,
       "time": "BMO",
       "tag": ""
     },
@@ -228,15 +220,23 @@
       "day": "2026-12-02",
       "symbol": "SNOW",
       "name": "Snowflake Inc.",
-      "capB": 103.0,
+      "capB": 106.0,
       "time": "AMC",
+      "tag": ""
+    },
+    {
+      "day": "2026-12-02",
+      "symbol": "BNS",
+      "name": "Bank of Nova Scotia (The)",
+      "capB": 103.0,
+      "time": "BMO",
       "tag": ""
     },
     {
       "day": "2026-12-03",
       "symbol": "RY",
       "name": "Royal Bank Of Canada",
-      "capB": 260.0,
+      "capB": 257.0,
       "time": "BMO",
       "tag": ""
     },
@@ -244,7 +244,7 @@
       "day": "2026-12-03",
       "symbol": "TD",
       "name": "Toronto Dominion Bank (The)",
-      "capB": 189.0,
+      "capB": 188.0,
       "time": "BMO",
       "tag": ""
     },
@@ -252,7 +252,7 @@
       "day": "2026-12-03",
       "symbol": "CM",
       "name": "Canadian Imperial Bank of Commerce",
-      "capB": 95.0,
+      "capB": 94.0,
       "time": "BMO",
       "tag": ""
     }

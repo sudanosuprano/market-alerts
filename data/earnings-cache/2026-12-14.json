@@ -5,7 +5,7 @@
     "time": "time-after-hours",
     "symbol": "ORCL",
     "name": "Oracle Corporation",
-    "marketCap": "$333,941,408,000",
+    "marketCap": "$330,282,697,000",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.56",
     "noOfEsts": "10"
@@ -16,7 +16,7 @@
     "time": "time-after-hours",
     "symbol": "ABVX",
     "name": "Abivax SA",
-    "marketCap": "$7,416,572,900",
+    "marketCap": "$7,393,886,700",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($1.27)",
     "noOfEsts": "2"
@@ -27,9 +27,20 @@
     "time": "time-not-supplied",
     "symbol": "SGU",
     "name": "Star Group, L.P.",
-    "marketCap": "$426,873,920",
+    "marketCap": "$422,936,576",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "12/09/2025",
+    "lastYearEPS": "($1.14)",
+    "time": "time-after-hours",
+    "symbol": "PLAY",
+    "name": "Dave & Buster's Entertainment, Inc.",
+    "marketCap": "$213,163,536",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "($1.46)",
     "noOfEsts": "2"
   },
   {
@@ -38,10 +49,10 @@
     "time": "time-not-supplied",
     "symbol": "VIRC",
     "name": "Virco Manufacturing Corporation",
-    "marketCap": "$94,267,616",
+    "marketCap": "$92,218,320",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "10"
   },
   {
     "lastYearRptDt": "N/A",
@@ -52,6 +63,6 @@
     "marketCap": "$69,684,856",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "10"
   }
 ]

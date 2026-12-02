@@ -5,7 +5,7 @@
     "time": "time-not-supplied",
     "symbol": "VALU",
     "name": "Value Line, Inc.",
-    "marketCap": "$369,185,568",
+    "marketCap": "$387,949,760",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -16,7 +16,7 @@
     "time": "time-not-supplied",
     "symbol": "CSBR",
     "name": "Champions Oncology, Inc.",
-    "marketCap": "$64,442,976",
+    "marketCap": "$63,329,488",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -27,7 +27,7 @@
     "time": "time-not-supplied",
     "symbol": "HYFT",
     "name": "MindWalk Holdings Corp.",
-    "marketCap": "$35,281,256",
+    "marketCap": "$36,147,112",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.05)",
     "noOfEsts": "1"
@@ -38,19 +38,8 @@
     "time": "time-not-supplied",
     "symbol": "ARKR",
     "name": "Ark Restaurants Corp.",
-    "marketCap": "$16,155,583",
+    "marketCap": "$15,686,783",
     "fiscalQuarterEnding": "Sep/2026",
-    "epsForecast": "",
-    "noOfEsts": "2"
-  },
-  {
-    "lastYearRptDt": "N/A",
-    "lastYearEPS": "($0.44)",
-    "time": "time-not-supplied",
-    "symbol": "NCPL",
-    "name": "Netcapital Inc.",
-    "marketCap": "$14,272,802",
-    "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
   },
@@ -60,7 +49,7 @@
     "time": "time-not-supplied",
     "symbol": "IHT",
     "name": "InnSuites Hospitality Trust",
-    "marketCap": "$11,898,043",
+    "marketCap": "$11,336,815",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -71,9 +60,20 @@
     "time": "time-not-supplied",
     "symbol": "HSCS",
     "name": "HeartSciences Inc.",
-    "marketCap": "$10,260,019",
+    "marketCap": "$11,138,640",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.74)",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "($0.44)",
+    "time": "time-not-supplied",
+    "symbol": "NCPL",
+    "name": "Netcapital Inc.",
+    "marketCap": "$10,022,678",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "",
     "noOfEsts": "2"
   },
   {
@@ -82,7 +82,7 @@
     "time": "time-not-supplied",
     "symbol": "INHD",
     "name": "Inno Holdings Inc.",
-    "marketCap": "$5,308,834",
+    "marketCap": "$8,879,102",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -93,7 +93,7 @@
     "time": "time-not-supplied",
     "symbol": "OPTT",
     "name": "Ocean Power Technologies, Inc.",
-    "marketCap": "$1,705,531",
+    "marketCap": "$1,122,231",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"

@@ -1,6 +1,6 @@
 # Market data pack: weekly
 Week of Mon 30 Nov 2026 (NY time)
-Generated Thu 3 Dec 12:17AM local (Australia/Sydney). Local times first, NY time in brackets.
+Generated Thu 3 Dec 3:27AM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
 - Mon 30 Nov 12:05PM (Sun 8:05PM ET) **JPY** BOJ Gov Ueda Speaks
@@ -24,9 +24,9 @@ USD orange folder (medium), for reference:
 ## Earnings (market cap >= $50 B)
 MAG7 = Magnificent 7. NQ = other Nasdaq-100 heavyweights. Others are any company worth $50B+.
 - Mon 30 Nov NY: none
-- Tue 1 Dec NY: **NQ** MRVL (time TBC, $127B)
-- Wed 2 Dec NY: **NQ** CRM (after close, $159B), BMO (before open, $111B), BNS (before open, $104B), SNOW (after close, $103B)
-- Thu 3 Dec NY: RY (before open, $260B), TD (before open, $189B), CM (before open, $95B)
+- Tue 1 Dec NY: **NQ** MRVL (time TBC, $135B)
+- Wed 2 Dec NY: **NQ** CRM (after close, $160B), BMO (before open, $109B), SNOW (after close, $106B), BNS (before open, $103B)
+- Thu 3 Dec NY: RY (before open, $257B), TD (before open, $188B), CM (before open, $94B)
 - Fri 4 Dec NY: none
 - Coming up (next 9 weeks, Mag 7 only; may be estimated dates): none scheduled yet
 
