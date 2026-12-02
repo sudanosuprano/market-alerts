@@ -1,67 +1,47 @@
 {
-  "generated": "2026-12-01T22:32:35.2788471+00:00",
+  "generated": "2026-12-02T22:39:08.3944255+00:00",
   "mode": "daily",
-  "title": "Trading day Wed 2 Dec (NY): Wed 2 Dec 10:00AM to Thu 3 Dec 9:00AM Sydney time",
+  "title": "Trading day Thu 3 Dec (NY): Thu 3 Dec 10:00AM to Fri 4 Dec 9:00AM Sydney time",
   "days": [
-    "2026-12-02"
+    "2026-12-03"
   ],
   "events": [
     {
-      "day": "2026-12-02",
-      "impact": "High",
-      "country": "AUD",
-      "title": "GDP q/q",
-      "forecast": "0.5%",
-      "previous": "0.4%",
-      "session": "Asia",
-      "local": "Wed 11:30AM",
-      "ny": "Tue 7:30PM ET",
-      "sort": 1796171400
-    },
-    {
-      "day": "2026-12-02",
-      "impact": "High",
-      "country": "CHF",
-      "title": "CPI m/m",
-      "forecast": "-0.2%",
-      "previous": "0.2%",
-      "session": "Asia",
-      "local": "Wed 6:30PM",
-      "ny": "Wed 2:30AM ET",
-      "sort": 1796196600
+      "day": "2026-12-03",
+      "impact": "Medium",
+      "country": "USD",
+      "title": "ISM Services PMI",
+      "forecast": "54.6",
+      "previous": "54.5",
+      "session": "NY open",
+      "local": "Fri 2:00AM",
+      "ny": "Thu 10:00AM ET",
+      "sort": 1796310000
     }
   ],
   "earnings": [
     {
-      "day": "2026-12-02",
-      "symbol": "CRM",
-      "name": "Salesforce, Inc.",
-      "capB": 159.0,
-      "time": "AMC",
-      "tag": "NQ"
-    },
-    {
-      "day": "2026-12-02",
-      "symbol": "BMO",
-      "name": "Bank Of Montreal",
-      "capB": 111.0,
+      "day": "2026-12-03",
+      "symbol": "RY",
+      "name": "Royal Bank Of Canada",
+      "capB": 257.0,
       "time": "BMO",
       "tag": ""
     },
     {
-      "day": "2026-12-02",
-      "symbol": "BNS",
-      "name": "Bank of Nova Scotia (The)",
-      "capB": 104.0,
+      "day": "2026-12-03",
+      "symbol": "TD",
+      "name": "Toronto Dominion Bank (The)",
+      "capB": 188.0,
       "time": "BMO",
       "tag": ""
     },
     {
-      "day": "2026-12-02",
-      "symbol": "SNOW",
-      "name": "Snowflake Inc.",
-      "capB": 103.0,
-      "time": "AMC",
+      "day": "2026-12-03",
+      "symbol": "CM",
+      "name": "Canadian Imperial Bank of Commerce",
+      "capB": 94.0,
+      "time": "BMO",
       "tag": ""
     }
   ],
