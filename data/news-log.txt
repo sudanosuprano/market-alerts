@@ -191,3 +191,5 @@
 2026-12-03 02:03:38 NOTE [7] Huang admits Nvidia chips smuggled to China; lawmakers allege willful blindness | https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html | pub=2026-12-02T14:47:09Z
 2026-12-03 04:07:37 NEW 56 headlines
 2026-12-03 04:07:52 NOTE [7] Nvidia's Huang admits under oath AI chips were diverted to China, reversing denials | https://www.bloomberg.com/news/videos/2026-12-02/nvidia-s-huang-acknowledges-chips-diverted-to-china-video | pub=2026-12-02T15:04:55Z
+2026-12-03 06:10:03 NEW 39 headlines
+2026-12-03 06:10:19 NOTE [7] Huang admits AI chips smuggled into China, reversing denials ahead of Senate testimony | https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-open-interest-12-2-2026-video | pub=2026-12-02T17:51:33Z
