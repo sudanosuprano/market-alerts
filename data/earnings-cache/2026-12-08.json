@@ -5,7 +5,7 @@
     "time": "time-not-supplied",
     "symbol": "BHP",
     "name": "BHP Group Limited",
-    "marketCap": "$188,325,249,000",
+    "marketCap": "$189,398,548,000",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "1"
@@ -16,7 +16,7 @@
     "time": "time-after-hours",
     "symbol": "SNPS",
     "name": "Synopsys, Inc.",
-    "marketCap": "$83,538,248,000",
+    "marketCap": "$81,895,924,000",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$3.09",
     "noOfEsts": "6"
@@ -27,9 +27,9 @@
     "time": "time-pre-market",
     "symbol": "AZO",
     "name": "AutoZone, Inc.",
-    "marketCap": "$51,839,713,000",
+    "marketCap": "$51,101,626,000",
     "fiscalQuarterEnding": "Nov/2026",
-    "epsForecast": "$36.04",
+    "epsForecast": "$36.06",
     "noOfEsts": "10"
   },
   {
@@ -38,7 +38,7 @@
     "time": "time-pre-market",
     "symbol": "SUNB",
     "name": "Sunbelt Rentals Holdings, Inc.",
-    "marketCap": "$33,629,405,200",
+    "marketCap": "$34,002,290,700",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$1.16",
     "noOfEsts": "1"
@@ -49,9 +49,9 @@
     "time": "time-after-hours",
     "symbol": "CASY",
     "name": "Caseys General Stores, Inc.",
-    "marketCap": "$25,559,803,900",
+    "marketCap": "$25,940,863,000",
     "fiscalQuarterEnding": "Oct/2026",
-    "epsForecast": "$5.80",
+    "epsForecast": "$5.78",
     "noOfEsts": "8"
   },
   {
@@ -60,7 +60,7 @@
     "time": "time-pre-market",
     "symbol": "SAIL",
     "name": "SailPoint, Inc.",
-    "marketCap": "$13,370,750,000",
+    "marketCap": "$13,325,077,500",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.08",
     "noOfEsts": "7"
@@ -71,7 +71,7 @@
     "time": "time-not-supplied",
     "symbol": "GME",
     "name": "GameStop Corporation",
-    "marketCap": "$12,920,270,800",
+    "marketCap": "$12,960,630,800",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.20",
     "noOfEsts": "1"
@@ -82,7 +82,7 @@
     "time": "time-after-hours",
     "symbol": "LULU",
     "name": "lululemon athletica inc.",
-    "marketCap": "$10,970,167,300",
+    "marketCap": "$10,972,278,800",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.98",
     "noOfEsts": "10"
@@ -93,7 +93,7 @@
     "time": "time-pre-market",
     "symbol": "CNM",
     "name": "Core & Main, Inc.",
-    "marketCap": "$8,172,194,800",
+    "marketCap": "$8,160,764,900",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.86",
     "noOfEsts": "2"
@@ -104,7 +104,7 @@
     "time": "time-after-hours",
     "symbol": "NAVN",
     "name": "Navan, Inc.",
-    "marketCap": "$7,648,256,000",
+    "marketCap": "$7,723,775,000",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.01)",
     "noOfEsts": "2"
@@ -115,7 +115,7 @@
     "time": "time-pre-market",
     "symbol": "OLLI",
     "name": "Ollie's Bargain Outlet Holdings, Inc.",
-    "marketCap": "$5,605,210,600",
+    "marketCap": "$5,642,040,300",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.77",
     "noOfEsts": "5"
@@ -126,7 +126,7 @@
     "time": "time-after-hours",
     "symbol": "BRZE",
     "name": "Braze, Inc.",
-    "marketCap": "$5,294,170,100",
+    "marketCap": "$5,293,034,500",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.22)",
     "noOfEsts": "6"
@@ -137,7 +137,7 @@
     "time": "time-after-hours",
     "symbol": "AVAV",
     "name": "AeroVironment, Inc.",
-    "marketCap": "$5,230,975,000",
+    "marketCap": "$5,270,615,000",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.46",
     "noOfEsts": "7"
@@ -148,9 +148,9 @@
     "time": "time-pre-market",
     "symbol": "ASO",
     "name": "Academy Sports and Outdoors, Inc.",
-    "marketCap": "$4,251,406,590",
+    "marketCap": "$4,201,527,810",
     "fiscalQuarterEnding": "Oct/2026",
-    "epsForecast": "$1.21",
+    "epsForecast": "$1.22",
     "noOfEsts": "5"
   },
   {
@@ -159,7 +159,7 @@
     "time": "time-pre-market",
     "symbol": "KFY",
     "name": "Korn Ferry ",
-    "marketCap": "$3,875,315,200",
+    "marketCap": "$3,931,510,780",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$1.36",
     "noOfEsts": "1"
@@ -170,7 +170,7 @@
     "time": "time-pre-market",
     "symbol": "THO",
     "name": "Thor Industries, Inc.",
-    "marketCap": "$3,869,384,960",
+    "marketCap": "$3,792,753,150",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.17",
     "noOfEsts": "6"
@@ -181,7 +181,7 @@
     "time": "time-pre-market",
     "symbol": "BRC",
     "name": "Brady Corporation",
-    "marketCap": "$3,531,510,780",
+    "marketCap": "$3,523,537,920",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -192,7 +192,7 @@
     "time": "time-pre-market",
     "symbol": "UNFI",
     "name": "United Natural Foods, Inc.",
-    "marketCap": "$2,827,844,610",
+    "marketCap": "$2,909,260,540",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.67",
     "noOfEsts": "2"
@@ -203,7 +203,7 @@
     "time": "time-pre-market",
     "symbol": "WLY",
     "name": "John Wiley & Sons, Inc.",
-    "marketCap": "$2,369,644,290",
+    "marketCap": "$2,397,056,770",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$1.24",
     "noOfEsts": "1"
@@ -214,7 +214,7 @@
     "time": "time-pre-market",
     "symbol": "WLYB",
     "name": "John Wiley & Sons, Inc.",
-    "marketCap": "$2,369,644,290",
+    "marketCap": "$2,397,056,770",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "1"
@@ -225,7 +225,7 @@
     "time": "time-not-supplied",
     "symbol": "DRVN",
     "name": "Driven Brands Holdings Inc.",
-    "marketCap": "$1,809,828,610",
+    "marketCap": "$1,791,680,770",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "$0.27",
     "noOfEsts": "3"
@@ -236,7 +236,7 @@
     "time": "time-pre-market",
     "symbol": "GIII",
     "name": "G-III Apparel Group, LTD.",
-    "marketCap": "$1,321,882,750",
+    "marketCap": "$1,303,445,890",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$1.42",
     "noOfEsts": "1"
@@ -258,7 +258,7 @@
     "time": "time-after-hours",
     "symbol": "WOOF",
     "name": "Petco Health and Wellness Company, Inc.",
-    "marketCap": "$661,628,740",
+    "marketCap": "$675,949,700",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0",
     "noOfEsts": "1"
@@ -269,7 +269,7 @@
     "time": "time-after-hours",
     "symbol": "MAMA",
     "name": "Mama's Creations, Inc.",
-    "marketCap": "$543,610,300",
+    "marketCap": "$540,310,020",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.06",
     "noOfEsts": "2"
@@ -280,7 +280,7 @@
     "time": "time-after-hours",
     "symbol": "BNED",
     "name": "Barnes & Noble Education, Inc",
-    "marketCap": "$439,898,592",
+    "marketCap": "$441,978,496",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.82",
     "noOfEsts": "2"
@@ -291,21 +291,10 @@
     "time": "time-not-supplied",
     "symbol": "ARQQ",
     "name": "Arqit Quantum Inc.",
-    "marketCap": "$271,477,600",
+    "marketCap": "$325,860,160",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
-  },
-  {
-    "lastYearRptDt": "12/09/2025",
-    "lastYearEPS": "$0.38",
-    "time": "time-pre-market",
-    "symbol": "DBI",
-    "name": "Designer Brands Inc.",
-    "marketCap": "$254,594,560",
-    "fiscalQuarterEnding": "Oct/2026",
-    "epsForecast": "$0.30",
-    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "12/23/2025",
@@ -313,7 +302,7 @@
     "time": "time-after-hours",
     "symbol": "GLOO",
     "name": "Gloo Holdings, Inc.",
-    "marketCap": "$252,625,680",
+    "marketCap": "$258,117,536",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.12)",
     "noOfEsts": "1"
@@ -324,9 +313,20 @@
     "time": "time-not-supplied",
     "symbol": "GENC",
     "name": "Gencor Industries Inc.",
-    "marketCap": "$250,939,856",
+    "marketCap": "$251,965,904",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "12/09/2025",
+    "lastYearEPS": "$0.38",
+    "time": "time-pre-market",
+    "symbol": "DBI",
+    "name": "Designer Brands Inc.",
+    "marketCap": "$229,544,080",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "$0.27",
     "noOfEsts": "1"
   },
   {
@@ -335,7 +335,7 @@
     "time": "time-not-supplied",
     "symbol": "ESOA",
     "name": "Energy Services of America Corporation",
-    "marketCap": "$166,066,704",
+    "marketCap": "$160,468,960",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "$0.21",
     "noOfEsts": "2"
@@ -346,7 +346,7 @@
     "time": "time-not-supplied",
     "symbol": "VNCE",
     "name": "Vince Holding Corp.",
-    "marketCap": "$154,560,304",
+    "marketCap": "$153,395,280",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.36",
     "noOfEsts": "2"
@@ -357,7 +357,7 @@
     "time": "time-not-supplied",
     "symbol": "ZENA",
     "name": "ZenaTech, Inc.",
-    "marketCap": "$92,452,160",
+    "marketCap": "$92,572,856",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.18)",
     "noOfEsts": "1"
@@ -368,7 +368,7 @@
     "time": "time-not-supplied",
     "symbol": "AVXL",
     "name": "Anavex Life Sciences Corp.",
-    "marketCap": "$90,184,760",
+    "marketCap": "$87,079,416",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.11)",
     "noOfEsts": "1"
@@ -379,7 +379,7 @@
     "time": "time-not-supplied",
     "symbol": "DAVA",
     "name": "Endava plc",
-    "marketCap": "$86,924,168",
+    "marketCap": "$83,121,232",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "$0.03",
     "noOfEsts": "2"
@@ -401,7 +401,7 @@
     "time": "time-not-supplied",
     "symbol": "EVTL",
     "name": "Vertical Aerospace Ltd.",
-    "marketCap": "$60,103,272",
+    "marketCap": "$58,557,760",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.29)",
     "noOfEsts": "3"
@@ -412,7 +412,7 @@
     "time": "time-pre-market",
     "symbol": "ANTA",
     "name": "Antalpha Platform Holding Company",
-    "marketCap": "$47,752,000",
+    "marketCap": "$48,692,000",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "$0.09",
     "noOfEsts": "2"
@@ -423,7 +423,7 @@
     "time": "time-pre-market",
     "symbol": "VERU",
     "name": "Veru Inc.",
-    "marketCap": "$36,828,692",
+    "marketCap": "$35,805,672",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.34)",
     "noOfEsts": "N/A"
@@ -434,7 +434,7 @@
     "time": "time-not-supplied",
     "symbol": "YRD",
     "name": "Yiren Digital Ltd.",
-    "marketCap": "$29,404,872",
+    "marketCap": "$32,991,900",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "1"
@@ -445,7 +445,7 @@
     "time": "time-not-supplied",
     "symbol": "YQ",
     "name": "17 Education & Technology Group Inc.",
-    "marketCap": "$28,550,460",
+    "marketCap": "$29,961,700",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.15)",
     "noOfEsts": "1"
@@ -456,7 +456,7 @@
     "time": "time-after-hours",
     "symbol": "MIND",
     "name": "MIND Technology, Inc.",
-    "marketCap": "$24,131,440",
+    "marketCap": "$25,449,354",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -467,7 +467,7 @@
     "time": "time-not-supplied",
     "symbol": "ALZN",
     "name": "Alzamend Neuro, Inc.",
-    "marketCap": "$5,067,009",
+    "marketCap": "$5,163,524",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.23)",
     "noOfEsts": "1"
@@ -478,7 +478,7 @@
     "time": "time-not-supplied",
     "symbol": "FRGT",
     "name": "Freight Technologies, Inc.",
-    "marketCap": "$840,710",
+    "marketCap": "$865,931",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"

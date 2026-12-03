@@ -5,7 +5,7 @@
     "time": "time-after-hours",
     "symbol": "TOL",
     "name": "Toll Brothers, Inc.",
-    "marketCap": "$13,583,389,700",
+    "marketCap": "$13,403,702,300",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$4.88",
     "noOfEsts": "7"
@@ -16,10 +16,10 @@
     "time": "time-after-hours",
     "symbol": "ODC",
     "name": "Oil-Dri Corporation Of America",
-    "marketCap": "$955,614,720",
+    "marketCap": "$964,877,120",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
-    "noOfEsts": "N/A"
+    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "N/A",
@@ -27,7 +27,7 @@
     "time": "time-pre-market",
     "symbol": "MOMO",
     "name": "Hello Group Inc. ",
-    "marketCap": "$633,836,350",
+    "marketCap": "$602,809,410",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "1"
@@ -38,7 +38,7 @@
     "time": "time-not-supplied",
     "symbol": "CURR",
     "name": "Currenc Group Inc.",
-    "marketCap": "$233,546,320",
+    "marketCap": "$232,423,504",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "1"
@@ -49,10 +49,10 @@
     "time": "time-not-supplied",
     "symbol": "HTT",
     "name": "High Templar Tech Limited",
-    "marketCap": "$225,161,088",
+    "marketCap": "$222,055,408",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "N/A"
+    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "N/A",
@@ -60,7 +60,7 @@
     "time": "time-not-supplied",
     "symbol": "AIV",
     "name": "Apartment Investment and Management Company",
-    "marketCap": "$199,843,584",
+    "marketCap": "$196,926,160",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "1"
@@ -71,7 +71,7 @@
     "time": "time-not-supplied",
     "symbol": "GDEV",
     "name": "GDEV Inc.",
-    "marketCap": "$152,282,608",
+    "marketCap": "$150,649,056",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "$1.33",
     "noOfEsts": "1"
@@ -82,7 +82,7 @@
     "time": "time-not-supplied",
     "symbol": "LOT",
     "name": "Lotus Technology Inc.",
-    "marketCap": "$128,417,976",
+    "marketCap": "$127,133,792",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -93,7 +93,7 @@
     "time": "time-not-supplied",
     "symbol": "CBAT",
     "name": "CBAK Energy Technology Limited",
-    "marketCap": "$87,351,608",
+    "marketCap": "$89,532,296",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -104,10 +104,10 @@
     "time": "time-not-supplied",
     "symbol": "GDC",
     "name": "GD Culture Group Limited",
-    "marketCap": "$3,142,688",
+    "marketCap": "$2,941,639",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "N/A"
+    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "N/A",
@@ -115,7 +115,7 @@
     "time": "time-not-supplied",
     "symbol": "IPST",
     "name": "IP Strategy Holdings, Inc.",
-    "marketCap": "$1,464,022",
+    "marketCap": "$1,424,184",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "1"

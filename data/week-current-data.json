@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T18:05:53.2522734+00:00",
+  "generated": "2026-12-03T20:03:00.5329386+00:00",
   "mode": "weekly",
   "title": "Week of Mon 30 Nov 2026 (NY time)",
   "days": [
@@ -259,7 +259,11 @@
   ],
   "opex": [],
   "holidays": [],
-  "mag7Ahead": [],
+  "mag7Ahead": [
+    "MSFT Wed 27 Jan",
+    "TSLA Wed 27 Jan",
+    "META Wed 27 Jan"
+  ],
   "nextOpex": {
     "day": "2026-12-18",
     "quad": true

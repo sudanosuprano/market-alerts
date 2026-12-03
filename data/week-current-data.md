@@ -1,6 +1,6 @@
 # Market data pack: weekly
 Week of Mon 30 Nov 2026 (NY time)
-Generated Fri 4 Dec 5:05AM local (Australia/Sydney). Local times first, NY time in brackets.
+Generated Fri 4 Dec 7:03AM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
 - Mon 30 Nov 12:05PM (Sun 8:05PM ET) **JPY** BOJ Gov Ueda Speaks
@@ -28,7 +28,7 @@ MAG7 = Magnificent 7. NQ = other Nasdaq-100 heavyweights. Others are any company
 - Wed 2 Dec NY: **NQ** CRM (time TBC, $158B), BMO (time TBC, $113B), SNOW (time TBC, $105B), BNS (time TBC, $103B)
 - Thu 3 Dec NY: RY (before open, $261B), TD (before open, $192B), CM (before open, $96B)
 - Fri 4 Dec NY: none
-- Coming up (next 9 weeks, Mag 7 only; may be estimated dates): none scheduled yet
+- Coming up (next 9 weeks, Mag 7 only; may be estimated dates): MSFT Wed 27 Jan, TSLA Wed 27 Jan, META Wed 27 Jan
 
 ## Options expiry (OPEX)
 No monthly OPEX this window (0DTE/weekly options still expire daily).
