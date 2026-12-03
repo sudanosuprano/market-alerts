@@ -3,7 +3,7 @@
     "lower": 3.75,
     "upper": 4.0,
     "effr": 3.89,
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-02",
     "lastChange": {
       "effective": "2026-09-17",
       "bps": 25,
@@ -28,7 +28,7 @@
       "source": "CME FedWatch via blogs/aggregators (no Reuters/CNBC found)"
     }
   },
-  "generated": "2026-12-03T15:38:33.5516105+00:00",
+  "generated": "2026-12-03T18:06:04.3452828+00:00",
   "eventsUpdated": "2026-11-29",
   "weeks": [
     "2026-12-07",
