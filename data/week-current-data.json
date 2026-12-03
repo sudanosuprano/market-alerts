@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T12:28:13.3460471+00:00",
+  "generated": "2026-12-03T15:38:19.4429737+00:00",
   "mode": "weekly",
   "title": "Week of Mon 30 Nov 2026 (NY time)",
   "days": [
@@ -236,7 +236,7 @@
       "day": "2026-12-03",
       "symbol": "RY",
       "name": "Royal Bank Of Canada",
-      "capB": 257.0,
+      "capB": 261.0,
       "time": "BMO",
       "tag": ""
     },
@@ -244,7 +244,7 @@
       "day": "2026-12-03",
       "symbol": "TD",
       "name": "Toronto Dominion Bank (The)",
-      "capB": 188.0,
+      "capB": 192.0,
       "time": "BMO",
       "tag": ""
     },
@@ -252,7 +252,7 @@
       "day": "2026-12-03",
       "symbol": "CM",
       "name": "Canadian Imperial Bank of Commerce",
-      "capB": 94.0,
+      "capB": 96.0,
       "time": "BMO",
       "tag": ""
     }
