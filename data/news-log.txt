@@ -198,3 +198,6 @@
 2026-12-03 08:18:06 NOTE [7] Shutdown talks intensify; Democrats press to restrict US military action against Iran | https://www.bloomberg.com/news/articles/2026-12-02/shutdown-talks-pick-up-as-democrats-press-to-limit-iran-war | pub=2026-12-02T21:07:49Z
 2026-12-03 10:11:08 NEW 36 headlines
 2026-12-03 10:11:22 NOTE [7] Huang says chips diverted to China, in testimony after US chip curbs | https://www.bloomberg.com/news/videos/2026-12-02/balance-of-power-early-edition-12-2-2026-video | pub=2026-12-02T21:30:02Z
+2026-12-03 12:16:50 NEW 36 headlines
+2026-12-03 12:17:06 NOTE [7] Nvidia's Huang faces Senate banking testimony Thursday over alleged Chinese spy job request | https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html | pub=2026-12-03T00:58:23Z
+2026-12-03 12:17:06 NOTE [7] Yen breaches 160/$; Japan finance minister to possibly speak with Bessent | https://www.bloomberg.com/news/articles/2026-12-03/japan-s-katayama-declines-to-comment-on-possible-bessent-talks | pub=2026-12-03T00:39:15Z
