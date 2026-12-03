@@ -202,3 +202,6 @@
 2026-12-03 12:17:06 NOTE [7] Nvidia's Huang faces Senate banking testimony Thursday over alleged Chinese spy job request | https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html | pub=2026-12-03T00:58:23Z
 2026-12-03 12:17:06 NOTE [7] Yen breaches 160/$; Japan finance minister to possibly speak with Bessent | https://www.bloomberg.com/news/articles/2026-12-03/japan-s-katayama-declines-to-comment-on-possible-bessent-talks | pub=2026-12-03T00:39:15Z
 2026-12-03 14:56:17 NEW 31 headlines
+2026-12-03 17:17:53 NEW 35 headlines
+2026-12-03 17:18:04 NOTE [7] OIL: Iran threatens regionwide energy-infrastructure retaliation if its own energy sites are hit | https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html | pub=2026-12-03T05:43:28Z
+2026-12-03 17:18:04 NOTE [7] Nvidia CEO Jensen Huang to publicly testify to Senate over alleged Chinese spy affair | https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4?syn-25a6b1a6=1 | pub=2026-12-03T05:00:00Z
