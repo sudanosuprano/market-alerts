@@ -1,6 +1,6 @@
 # Market data pack: weekly
 Week of Mon 30 Nov 2026 (NY time)
-Generated Fri 4 Dec 7:03AM local (Australia/Sydney). Local times first, NY time in brackets.
+Generated Fri 4 Dec 8:59AM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
 - Mon 30 Nov 12:05PM (Sun 8:05PM ET) **JPY** BOJ Gov Ueda Speaks
