@@ -216,3 +216,5 @@
 2026-12-04 03:08:43 NOTE [7] US and tech giants jointly urge encryption overhaul over AI threat; bitcoin at 2-yr low | https://www.bloomberg.com/news/videos/2026-12-03/ai-fears-prompt-joint-call-to-overhaul-encryption-video | pub=2026-12-03T15:13:53Z
 2026-12-04 03:08:43 NOTE [7] Bessent and Japan's Katayama discuss FX in call after yen's latest decline | https://www.bloomberg.com/news/articles/2026-12-03/bessent-katayama-discuss-markets-in-call-after-latest-yen-drop | pub=2026-12-03T15:12:13Z
 2026-12-04 05:09:19 NEW 60 headlines
+2026-12-04 07:08:25 NEW 46 headlines
+2026-12-04 07:08:39 NOTE [7] Trump and Jeffries talk as government shutdown nears, deal sought before deadline | https://www.bloomberg.com/news/articles/2026-12-03/trump-democratic-leader-jeffries-speak-as-shutdown-nears | pub=2026-12-03T18:09:21Z
