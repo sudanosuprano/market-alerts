@@ -201,3 +201,4 @@
 2026-12-03 12:16:50 NEW 36 headlines
 2026-12-03 12:17:06 NOTE [7] Nvidia's Huang faces Senate banking testimony Thursday over alleged Chinese spy job request | https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html | pub=2026-12-03T00:58:23Z
 2026-12-03 12:17:06 NOTE [7] Yen breaches 160/$; Japan finance minister to possibly speak with Bessent | https://www.bloomberg.com/news/articles/2026-12-03/japan-s-katayama-declines-to-comment-on-possible-bessent-talks | pub=2026-12-03T00:39:15Z
+2026-12-03 14:56:17 NEW 31 headlines
