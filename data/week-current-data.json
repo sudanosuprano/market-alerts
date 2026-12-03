@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T09:51:40.5037011+00:00",
+  "generated": "2026-12-03T12:28:13.3460471+00:00",
   "mode": "weekly",
   "title": "Week of Mon 30 Nov 2026 (NY time)",
   "days": [
@@ -205,7 +205,7 @@
       "symbol": "CRM",
       "name": "Salesforce, Inc.",
       "capB": 160.0,
-      "time": "AMC",
+      "time": "TBC",
       "tag": "NQ"
     },
     {
@@ -213,7 +213,7 @@
       "symbol": "BMO",
       "name": "Bank Of Montreal",
       "capB": 109.0,
-      "time": "BMO",
+      "time": "TBC",
       "tag": ""
     },
     {
@@ -221,7 +221,7 @@
       "symbol": "SNOW",
       "name": "Snowflake Inc.",
       "capB": 106.0,
-      "time": "AMC",
+      "time": "TBC",
       "tag": ""
     },
     {
@@ -229,7 +229,7 @@
       "symbol": "BNS",
       "name": "Bank of Nova Scotia (The)",
       "capB": 103.0,
-      "time": "BMO",
+      "time": "TBC",
       "tag": ""
     },
     {
