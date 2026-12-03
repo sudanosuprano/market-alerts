@@ -1,50 +1,97 @@
 {
-  "generated": "2026-12-02T22:39:08.3944255+00:00",
+  "generated": "2026-12-03T22:33:39.9824381+00:00",
   "mode": "daily",
-  "title": "Trading day Thu 3 Dec (NY): Thu 3 Dec 10:00AM to Fri 4 Dec 9:00AM Sydney time",
+  "title": "Trading day Fri 4 Dec (NY): Fri 4 Dec 10:00AM to Sat 5 Dec 9:00AM Sydney time",
   "days": [
-    "2026-12-03"
+    "2026-12-04"
   ],
   "events": [
     {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
+      "impact": "High",
+      "country": "CAD",
+      "title": "Employment Change",
+      "forecast": "19.2K",
+      "previous": "-4.7K",
+      "session": "NY open",
+      "local": "Sat 12:30AM",
+      "ny": "Fri 8:30AM ET",
+      "sort": 1796391000
+    },
+    {
+      "day": "2026-12-04",
+      "impact": "High",
+      "country": "CAD",
+      "title": "Unemployment Rate",
+      "forecast": "6.7%",
+      "previous": "6.7%",
+      "session": "NY open",
+      "local": "Sat 12:30AM",
+      "ny": "Fri 8:30AM ET",
+      "sort": 1796391000
+    },
+    {
+      "day": "2026-12-04",
+      "impact": "High",
+      "country": "USD",
+      "title": "Average Hourly Earnings m/m",
+      "forecast": "0.3%",
+      "previous": "0.4%",
+      "session": "NY open",
+      "local": "Sat 12:30AM",
+      "ny": "Fri 8:30AM ET",
+      "sort": 1796391000
+    },
+    {
+      "day": "2026-12-04",
+      "impact": "High",
+      "country": "USD",
+      "title": "Non-Farm Employment Change",
+      "forecast": "92K",
+      "previous": "165K",
+      "session": "NY open",
+      "local": "Sat 12:30AM",
+      "ny": "Fri 8:30AM ET",
+      "sort": 1796391000
+    },
+    {
+      "day": "2026-12-04",
+      "impact": "High",
+      "country": "USD",
+      "title": "Unemployment Rate",
+      "forecast": "4.1%",
+      "previous": "4.1%",
+      "session": "NY open",
+      "local": "Sat 12:30AM",
+      "ny": "Fri 8:30AM ET",
+      "sort": 1796391000
+    },
+    {
+      "day": "2026-12-04",
       "impact": "Medium",
       "country": "USD",
-      "title": "ISM Services PMI",
-      "forecast": "54.6",
-      "previous": "54.5",
+      "title": "Prelim UoM Consumer Sentiment",
+      "forecast": "53.4",
+      "previous": "51.0",
       "session": "NY open",
-      "local": "Fri 2:00AM",
-      "ny": "Thu 10:00AM ET",
-      "sort": 1796310000
-    }
-  ],
-  "earnings": [
-    {
-      "day": "2026-12-03",
-      "symbol": "RY",
-      "name": "Royal Bank Of Canada",
-      "capB": 257.0,
-      "time": "BMO",
-      "tag": ""
+      "local": "Sat 2:00AM",
+      "ny": "Fri 10:00AM ET",
+      "sort": 1796396400
     },
     {
-      "day": "2026-12-03",
-      "symbol": "TD",
-      "name": "Toronto Dominion Bank (The)",
-      "capB": 188.0,
-      "time": "BMO",
-      "tag": ""
-    },
-    {
-      "day": "2026-12-03",
-      "symbol": "CM",
-      "name": "Canadian Imperial Bank of Commerce",
-      "capB": 94.0,
-      "time": "BMO",
-      "tag": ""
+      "day": "2026-12-04",
+      "impact": "Medium",
+      "country": "USD",
+      "title": "Prelim UoM Inflation Expectations",
+      "forecast": "",
+      "previous": "4.3%",
+      "session": "NY open",
+      "local": "Sat 2:00AM",
+      "ny": "Fri 10:00AM ET",
+      "sort": 1796396400
     }
   ],
+  "earnings": [],
   "opex": [],
   "holidays": [],
   "mag7Ahead": [],
