@@ -207,3 +207,6 @@
 2026-12-03 17:18:04 NOTE [7] Nvidia CEO Jensen Huang to publicly testify to Senate over alleged Chinese spy affair | https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4?syn-25a6b1a6=1 | pub=2026-12-03T05:00:00Z
 2026-12-03 20:05:31 NEW 42 headlines
 2026-12-03 20:05:46 NOTE [7] ECB's Rehn signals December rate hike likely, citing prices and Iran war | https://www.bloomberg.com/news/articles/2026-12-03/ecb-may-conclude-december-rate-hike-is-warranted-rehn-says | pub=2026-12-03T07:51:32Z
+2026-12-03 22:27:08 NEW 46 headlines
+2026-12-03 22:27:24 NOTE [7] ECB's Stournaras says a December rate hike is likely; 2027 path unsure | https://www.bloomberg.com/news/articles/2026-12-03/ecb-s-stournaras-says-december-hike-likely-2027-path-unsure | pub=2026-12-03T09:44:08Z
+2026-12-03 22:27:24 NOTE [7] Dutch lawmakers urge US to stop Match Act bill curbing ASML China chip exports | https://www.bloomberg.com/news/articles/2026-12-03/dutch-lawmakers-urge-us-to-stop-bill-curbing-asml-china-exports | pub=2026-12-03T09:52:09Z
