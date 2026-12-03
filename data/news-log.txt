@@ -221,3 +221,5 @@
 2026-12-04 09:02:46 NEW 48 headlines
 2026-12-04 09:03:08 NOTE [7] Senators call for more Huang questioning and subpoenas after Nvidia CEO hearing | https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories | pub=2026-12-03T21:26:00Z
 2026-12-04 09:03:08 NOTE [7] Bitcoin at 2-year low after US intel warns AI could undermine encryption behind banking | https://www.bloomberg.com/news/videos/2026-12-03/bitcoin-hits-two-year-low-on-ai-quantum-concerns-video | pub=2026-12-03T20:13:31Z
+2026-12-04 10:53:06 NEW 35 headlines
+2026-12-04 10:53:17 NOTE [7] Huang's affair with woman suspected of China intel links lasted into 2026 | https://www.bloomberg.com/news/articles/2026-12-03/huang-s-new-revelations-on-affairs-expose-security-blindspot | pub=2026-12-03T22:48:47Z
