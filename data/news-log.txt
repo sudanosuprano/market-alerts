@@ -205,3 +205,5 @@
 2026-12-03 17:17:53 NEW 35 headlines
 2026-12-03 17:18:04 NOTE [7] OIL: Iran threatens regionwide energy-infrastructure retaliation if its own energy sites are hit | https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html | pub=2026-12-03T05:43:28Z
 2026-12-03 17:18:04 NOTE [7] Nvidia CEO Jensen Huang to publicly testify to Senate over alleged Chinese spy affair | https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4?syn-25a6b1a6=1 | pub=2026-12-03T05:00:00Z
+2026-12-03 20:05:31 NEW 42 headlines
+2026-12-03 20:05:46 NOTE [7] ECB's Rehn signals December rate hike likely, citing prices and Iran war | https://www.bloomberg.com/news/articles/2026-12-03/ecb-may-conclude-december-rate-hike-is-warranted-rehn-says | pub=2026-12-03T07:51:32Z
