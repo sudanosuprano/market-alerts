@@ -210,3 +210,5 @@
 2026-12-03 22:27:08 NEW 46 headlines
 2026-12-03 22:27:24 NOTE [7] ECB's Stournaras says a December rate hike is likely; 2027 path unsure | https://www.bloomberg.com/news/articles/2026-12-03/ecb-s-stournaras-says-december-hike-likely-2027-path-unsure | pub=2026-12-03T09:44:08Z
 2026-12-03 22:27:24 NOTE [7] Dutch lawmakers urge US to stop Match Act bill curbing ASML China chip exports | https://www.bloomberg.com/news/articles/2026-12-03/dutch-lawmakers-urge-us-to-stop-bill-curbing-asml-china-exports | pub=2026-12-03T09:52:09Z
+2026-12-04 00:38:35 NEW 63 headlines
+2026-12-04 00:38:51 NOTE [7] Nvidia's own top lawyer reportedly contradicted Jensen Huang's Senate testimony on Chinese spy affair | https://www.bloomberg.com/news/videos/2026-12-03/three-takeaways-from-huang-and-nvidia-lawyer-testimonies-video | pub=2026-12-03T12:54:23Z
