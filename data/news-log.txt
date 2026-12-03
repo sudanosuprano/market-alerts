@@ -218,3 +218,6 @@
 2026-12-04 05:09:19 NEW 60 headlines
 2026-12-04 07:08:25 NEW 46 headlines
 2026-12-04 07:08:39 NOTE [7] Trump and Jeffries talk as government shutdown nears, deal sought before deadline | https://www.bloomberg.com/news/articles/2026-12-03/trump-democratic-leader-jeffries-speak-as-shutdown-nears | pub=2026-12-03T18:09:21Z
+2026-12-04 09:02:46 NEW 48 headlines
+2026-12-04 09:03:08 NOTE [7] Senators call for more Huang questioning and subpoenas after Nvidia CEO hearing | https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories | pub=2026-12-03T21:26:00Z
+2026-12-04 09:03:08 NOTE [7] Bitcoin at 2-year low after US intel warns AI could undermine encryption behind banking | https://www.bloomberg.com/news/videos/2026-12-03/bitcoin-hits-two-year-low-on-ai-quantum-concerns-video | pub=2026-12-03T20:13:31Z
