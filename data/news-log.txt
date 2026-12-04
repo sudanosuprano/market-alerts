@@ -490,3 +490,7 @@
 2026-12-05 05:36:09 NEW 3 headlines
 2026-12-05 05:39:09 NEW 3 headlines
 2026-12-05 05:39:14 NOTE [7] OIL: Iranian attacks on Hormuz tankers stall Middle East oil flow recovery | https://www.bloomberg.com/news/articles/2026-12-04/middle-east-oil-recovery-suffers-setback-from-attacks-on-tankers | pub=2026-12-04T16:45:48Z
+2026-12-05 05:42:09 NEW 1 headlines
+2026-12-05 05:45:09 NEW 3 headlines
+2026-12-05 05:48:10 NEW 1 headlines
+2026-12-05 05:48:14 NOTE [7] Prediction-market odds that Jensen Huang leaves Nvidia again rise after testimony; Megaspeed ties questioned | https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html | pub=2026-12-04T18:14:43Z
