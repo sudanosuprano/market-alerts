@@ -577,3 +577,18 @@
 2026-12-05 10:18:52 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
 2026-12-05 10:18:52 NEW 1 headlines
 2026-12-05 10:18:56 ALERT [9] Huang's security clearance revoked after his resignation from Nvidia (NYT Politics) | https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html | pub=2026-12-04T23:12:59Z
+2026-12-05 10:21:54 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 10:24:52 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 10:27:51 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 10:30:53 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 10:33:52 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 10:33:52 NEW 1 headlines
+2026-12-05 10:36:51 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 10:36:51 NEW 1 headlines
+2026-12-05 10:39:50 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 10:39:50 NEW 2 headlines
+2026-12-05 10:42:52 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 10:45:50 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 10:48:51 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 10:51:55 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 10:51:55 NEW 1 headlines
