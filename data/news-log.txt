@@ -535,3 +535,11 @@
 2026-12-05 07:45:09 NEW 1 headlines
 2026-12-05 07:48:09 NEW 1 headlines
 2026-12-05 07:54:10 NEW 4 headlines
+2026-12-05 07:57:47 NEW 3 headlines
+2026-12-05 08:00:46 NEW 1 headlines
+2026-12-05 08:06:46 NEW 1 headlines
+2026-12-05 08:09:46 NEW 3 headlines
+2026-12-05 08:15:46 NEW 2 headlines
+2026-12-05 08:18:46 NEW 2 headlines
+2026-12-05 08:21:46 NEW 4 headlines
+2026-12-05 08:21:53 NOTE [7] Trump to tout US chipmaking in speech while defending embattled Nvidia CEO Huang | https://news.google.com/rss/articles/CBMirwFBVV95cUxOWXZrcl9jQ2RaeHZsc1ZobkNxTlRnNlNfQ2FDNU5rVUtyX3hwbUhZZmhXREVjTUhkaWpaSHNuVVcyc0JVT05tZDRVZjBOc3U5aXFZMEVqZm9JZzNodzQ0MWpHOWt4SXhGdWtQbHEyd1NiQTZEX0NVLUF3ME1pd1ltcE9iOHVneUlUcTJXemFraGZHREx5SHNEY09YdzZPZTVlcDNjYTJsdGJPWGswTUJZ?oc=5 | pub=2026-12-04T20:57:02Z
