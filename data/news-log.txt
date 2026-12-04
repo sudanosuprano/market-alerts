@@ -518,3 +518,12 @@
 2026-12-05 06:51:11 NEW 1 headlines
 2026-12-05 06:54:11 NEW 2 headlines
 2026-12-05 06:54:17 NOTE [7] Odds Jensen Huang departs Nvidia again rise after congressional testimony | https://news.google.com/rss/articles/CBMinAFBVV95cUxNUUZ2WkxfTWlFVjNlLWc0U1dndHRhVGJnVmdyYi1MNjJpYzVQM1ZMOGxVVmJXRFhCcWVhVE5OTTJyWW9fdW5JSDVzWFNWMlR1R1VHNWFNdlc2cktlSUVuQ3hUVlQtUmkxWTR4ZjRTQ2VyaW9EeVlyVlhheWZwUDRITEJJYlNlemYzRTdsX1Jkb29BcF9oelB0V2JGUk3SAaIBQVVfeXFMTlVITlA4Zk9ubVVPTTYtYXhLQ3JHb0VURHBqUHoteVRvdl9WOEVrTE5qci1vV0hOS2phbUdMaHRvZUVEMW5hRXBuZ2lYUHN6WG1rdVN5SWVERWNpZ3pKRlpxdlpaVVZ5MUJKRW1mQnVWRVl2WTU3Nl9ocENsRnpxankzaExlV2pabG5Cd1U4UGlNZnFvNDFXdHZ1dHFrb0I1V19B?oc=5 | pub=2026-12-04T18:14:43Z
+2026-12-05 06:57:10 NEW 1 headlines
+2026-12-05 07:00:10 NEW 2 headlines
+2026-12-05 07:03:10 NEW 4 headlines
+2026-12-05 07:06:10 NEW 1 headlines
+2026-12-05 07:15:10 NEW 1 headlines
+2026-12-05 07:18:10 NEW 3 headlines
+2026-12-05 07:21:10 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-05 07:24:10 NEW 3 headlines
+2026-12-05 07:27:10 NEW 2 headlines
