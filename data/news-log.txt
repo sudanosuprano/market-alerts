@@ -511,3 +511,10 @@
 2026-12-05 06:30:15 ALERT [8] Dems say they will recall Nvidia CEO Huang and GC Teter to testify in 2027 | https://www.bloomberg.com/news/videos/2026-12-04/meeks-says-dems-will-call-huang-teter-back-to-testify-video | pub=2026-12-04T19:24:49Z
 2026-12-05 06:33:11 NEW 1 headlines
 2026-12-05 06:33:15 NOTE [7] Liquidity crunch hits the AI trade; Bloomberg flags a bad sign in credit markets | https://www.bloomberg.com/news/newsletters/2026-12-04/the-liquidity-crunch-comes-for-the-ai-trade | pub=2026-12-04T19:30:01Z
+2026-12-05 06:36:11 NEW 3 headlines
+2026-12-05 06:42:11 NEW 4 headlines
+2026-12-05 06:45:10 NEW 3 headlines
+2026-12-05 06:48:11 NEW 3 headlines
+2026-12-05 06:51:11 NEW 1 headlines
+2026-12-05 06:54:11 NEW 2 headlines
+2026-12-05 06:54:17 NOTE [7] Odds Jensen Huang departs Nvidia again rise after congressional testimony | https://news.google.com/rss/articles/CBMinAFBVV95cUxNUUZ2WkxfTWlFVjNlLWc0U1dndHRhVGJnVmdyYi1MNjJpYzVQM1ZMOGxVVmJXRFhCcWVhVE5OTTJyWW9fdW5JSDVzWFNWMlR1R1VHNWFNdlc2cktlSUVuQ3hUVlQtUmkxWTR4ZjRTQ2VyaW9EeVlyVlhheWZwUDRITEJJYlNlemYzRTdsX1Jkb29BcF9oelB0V2JGUk3SAaIBQVVfeXFMTlVITlA4Zk9ubVVPTTYtYXhLQ3JHb0VURHBqUHoteVRvdl9WOEVrTE5qci1vV0hOS2phbUdMaHRvZUVEMW5hRXBuZ2lYUHN6WG1rdVN5SWVERWNpZ3pKRlpxdlpaVVZ5MUJKRW1mQnVWRVl2WTU3Nl9ocENsRnpxankzaExlV2pabG5Cd1U4UGlNZnFvNDFXdHZ1dHFrb0I1V19B?oc=5 | pub=2026-12-04T18:14:43Z
