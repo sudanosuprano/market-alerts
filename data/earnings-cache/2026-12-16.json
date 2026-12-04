@@ -2,13 +2,35 @@
   {
     "lastYearRptDt": "12/17/2025",
     "lastYearEPS": "$2.30",
-    "time": "time-not-supplied",
+    "time": "time-pre-market",
     "symbol": "JBL",
     "name": "Jabil Inc.",
-    "marketCap": "$26,367,643,600",
+    "marketCap": "$26,541,670,400",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$3.64",
     "noOfEsts": "4"
+  },
+  {
+    "lastYearRptDt": "12/16/2025",
+    "lastYearEPS": "$2.03",
+    "time": "time-after-hours",
+    "symbol": "LEN",
+    "name": "Lennar Corporation",
+    "marketCap": "$18,775,087,100",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$1.44",
+    "noOfEsts": "7"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "$2.03",
+    "time": "time-after-hours",
+    "symbol": "LEN.B",
+    "name": "Lennar Corporation",
+    "marketCap": "$18,775,087,100",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "",
+    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "12/17/2025",
@@ -16,7 +38,7 @@
     "time": "time-pre-market",
     "symbol": "TTC",
     "name": "Toro Company (The)",
-    "marketCap": "$10,057,036,800",
+    "marketCap": "$10,092,062,700",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.97",
     "noOfEsts": "4"
@@ -24,23 +46,12 @@
   {
     "lastYearRptDt": "12/17/2025",
     "lastYearEPS": "$0.88",
-    "time": "time-not-supplied",
+    "time": "time-pre-market",
     "symbol": "ABM",
     "name": "ABM Industries Incorporated",
-    "marketCap": "$3,181,014,020",
+    "marketCap": "$3,208,562,690",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$1.24",
-    "noOfEsts": "3"
-  },
-  {
-    "lastYearRptDt": "12/17/2025",
-    "lastYearEPS": "$0.36",
-    "time": "time-not-supplied",
-    "symbol": "EPAC",
-    "name": "Enerpac Tool Group Corp.",
-    "marketCap": "$1,951,668,220",
-    "fiscalQuarterEnding": "Nov/2026",
-    "epsForecast": "$0.34",
     "noOfEsts": "3"
   },
   {
@@ -49,10 +60,21 @@
     "time": "time-not-supplied",
     "symbol": "WS",
     "name": "Worthington Steel, Inc.",
-    "marketCap": "$1,942,669,700",
+    "marketCap": "$1,989,789,570",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.99",
     "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "12/17/2025",
+    "lastYearEPS": "$0.36",
+    "time": "time-not-supplied",
+    "symbol": "EPAC",
+    "name": "Enerpac Tool Group Corp.",
+    "marketCap": "$1,936,789,630",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$0.34",
+    "noOfEsts": "3"
   },
   {
     "lastYearRptDt": "12/17/2025",
@@ -60,7 +82,7 @@
     "time": "time-after-hours",
     "symbol": "MLKN",
     "name": "MillerKnoll, Inc.",
-    "marketCap": "$1,323,708,030",
+    "marketCap": "$1,336,780,030",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.45",
     "noOfEsts": "3"
@@ -71,7 +93,7 @@
     "time": "time-not-supplied",
     "symbol": "OPXS",
     "name": "Optex Systems Holdings, Inc.",
-    "marketCap": "$56,792,564",
+    "marketCap": "$58,462,932",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "$0.25",
     "noOfEsts": "1"
@@ -82,7 +104,7 @@
     "time": "time-not-supplied",
     "symbol": "YI",
     "name": "111, Inc.",
-    "marketCap": "$23,663,832",
+    "marketCap": "$24,543,530",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "1"
@@ -93,9 +115,9 @@
     "time": "time-not-supplied",
     "symbol": "JOB",
     "name": "GEE Group Inc.",
-    "marketCap": "$21,168,418",
+    "marketCap": "$20,362,700",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "4"
+    "noOfEsts": "1"
   }
 ]

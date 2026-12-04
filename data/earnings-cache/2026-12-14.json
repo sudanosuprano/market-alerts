@@ -5,7 +5,7 @@
     "time": "time-after-hours",
     "symbol": "ORCL",
     "name": "Oracle Corporation",
-    "marketCap": "$324,114,252,000",
+    "marketCap": "$325,626,135,000",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.56",
     "noOfEsts": "10"
@@ -16,10 +16,21 @@
     "time": "time-after-hours",
     "symbol": "ABVX",
     "name": "Abivax SA",
-    "marketCap": "$7,523,894,800",
+    "marketCap": "$6,985,539,100",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($1.27)",
     "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "12/11/2025",
+    "lastYearEPS": "($0.62)",
+    "time": "time-after-hours",
+    "symbol": "KMTS",
+    "name": "Kestra Medical Technologies, Ltd.",
+    "marketCap": "$1,633,780,100",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "($0.61)",
+    "noOfEsts": "5"
   },
   {
     "lastYearRptDt": "N/A",
@@ -27,10 +38,10 @@
     "time": "time-not-supplied",
     "symbol": "SGU",
     "name": "Star Group, L.P.",
-    "marketCap": "$423,592,800",
+    "marketCap": "$424,249,024",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "10"
   },
   {
     "lastYearRptDt": "12/09/2025",
@@ -38,7 +49,7 @@
     "time": "time-after-hours",
     "symbol": "PLAY",
     "name": "Dave & Buster's Entertainment, Inc.",
-    "marketCap": "$212,815,232",
+    "marketCap": "$211,770,320",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($1.46)",
     "noOfEsts": "2"
@@ -49,7 +60,7 @@
     "time": "time-not-supplied",
     "symbol": "VIRC",
     "name": "Virco Manufacturing Corporation",
-    "marketCap": "$93,479,424",
+    "marketCap": "$92,218,320",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -60,9 +71,9 @@
     "time": "time-not-supplied",
     "symbol": "COE",
     "name": "51Talk Online Education Group",
-    "marketCap": "$68,483,392",
+    "marketCap": "$65,119,296",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "10"
   }
 ]
