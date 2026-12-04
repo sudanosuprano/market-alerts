@@ -19,6 +19,7 @@ while ((Get-Date) -lt $end) {
   $started = Get-Date
   $before = if (Test-Path $log) { (Get-Item $log).Length } else { 0 }
   try { & (Join-Path $root 'news-watch.ps1') } catch { Write-Host "watch error: $($_.Exception.Message)" }
+  try { & (Join-Path $root 'price-watch.ps1') } catch { Write-Host "price error: $($_.Exception.Message)" }
   $added = ''
   if ((Test-Path $log) -and (Get-Item $log).Length -gt $before) {
     $fs = [IO.File]::OpenRead($log); $fs.Position = $before

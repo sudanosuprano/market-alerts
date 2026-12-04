@@ -1,4 +1,4 @@
-2026-11-27 15:29:04 NEW 193 headlines
+﻿2026-11-27 15:29:04 NEW 193 headlines
 2026-11-27 15:29:04 NO_CLAUDE: used keyword filter
 2026-11-27 15:35:25 NEW 3 headlines
 2026-11-27 15:35:25 NO_CLAUDE: used keyword filter
