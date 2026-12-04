@@ -398,3 +398,12 @@
 2026-12-05 00:56:49 NEW 1 headlines
 2026-12-05 00:59:49 NEW 2 headlines
 2026-12-05 00:59:52 ALERT [9] PRICE: QQQ (NQ proxy) -0.86% in 15 min (658.03)
+2026-12-05 01:02:49 NEW 4 headlines
+2026-12-05 01:05:48 NEW 2 headlines
+2026-12-05 01:08:48 NEW 1 headlines
+2026-12-05 01:11:49 NEW 2 headlines
+2026-12-05 01:14:49 NEW 2 headlines
+2026-12-05 01:17:49 NEW 4 headlines
+2026-12-05 01:20:48 NEW 2 headlines
+2026-12-05 01:23:49 NEW 3 headlines
+2026-12-05 01:23:55 ALERT [8] Trump says he doesn't want Nvidia to lose CEO Huang, calls him 'most brilliant' | https://www.bloomberg.com/news/videos/2026-12-04/trump-says-he-doesn-t-want-nvidia-to-lose-huang-video | pub=2026-12-04T14:18:28Z
