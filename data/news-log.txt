@@ -223,3 +223,6 @@
 2026-12-04 09:03:08 NOTE [7] Bitcoin at 2-year low after US intel warns AI could undermine encryption behind banking | https://www.bloomberg.com/news/videos/2026-12-03/bitcoin-hits-two-year-low-on-ai-quantum-concerns-video | pub=2026-12-03T20:13:31Z
 2026-12-04 10:53:06 NEW 35 headlines
 2026-12-04 10:53:17 NOTE [7] Huang's affair with woman suspected of China intel links lasted into 2026 | https://www.bloomberg.com/news/articles/2026-12-03/huang-s-new-revelations-on-affairs-expose-security-blindspot | pub=2026-12-03T22:48:47Z
+2026-12-04 13:04:31 NEW 26 headlines
+2026-12-04 13:04:48 NOTE [7] Anthropic joins Nasdaq-100 via fast entry, triggering billions in passive buying | https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review | pub=2026-12-04T01:22:48Z
+2026-12-04 13:04:48 NOTE [7] Congress nears tougher China AI chip curbs covering Nvidia sales and ASML equipment | https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs | pub=2026-12-04T00:55:43Z
