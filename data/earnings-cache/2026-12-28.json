@@ -5,7 +5,7 @@
     "time": "time-not-supplied",
     "symbol": "EBF",
     "name": "Ennis, Inc.",
-    "marketCap": "$487,873,728",
+    "marketCap": "$486,354,656",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "",
     "noOfEsts": "3"
@@ -16,7 +16,7 @@
     "time": "time-not-supplied",
     "symbol": "ENGN",
     "name": "enGene Therapeutics Inc.",
-    "marketCap": "$134,702,800",
+    "marketCap": "$144,755,248",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.48)",
     "noOfEsts": "3"
@@ -27,7 +27,7 @@
     "time": "time-not-supplied",
     "symbol": "SIF",
     "name": "SIFCO Industries, Inc.",
-    "marketCap": "$97,689,480",
+    "marketCap": "$97,501,856",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "3"
@@ -38,10 +38,10 @@
     "time": "time-not-supplied",
     "symbol": "MWYN",
     "name": "Marwynn Holdings, Inc.",
-    "marketCap": "$37,743,896",
+    "marketCap": "$37,018,048",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
-    "noOfEsts": "3"
+    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "12/22/2025",
@@ -49,7 +49,7 @@
     "time": "time-not-supplied",
     "symbol": "MSS",
     "name": "Maison Solutions Inc.",
-    "marketCap": "$2,431,171",
+    "marketCap": "$2,634,766",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.20",
     "noOfEsts": "1"
