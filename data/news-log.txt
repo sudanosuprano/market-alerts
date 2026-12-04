@@ -494,3 +494,13 @@
 2026-12-05 05:45:09 NEW 3 headlines
 2026-12-05 05:48:10 NEW 1 headlines
 2026-12-05 05:48:14 NOTE [7] Prediction-market odds that Jensen Huang leaves Nvidia again rise after testimony; Megaspeed ties questioned | https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html | pub=2026-12-04T18:14:43Z
+2026-12-05 05:51:10 NEW 2 headlines
+2026-12-05 05:54:10 NEW 2 headlines
+2026-12-05 05:57:09 NEW 1 headlines
+2026-12-05 06:00:09 NEW 1 headlines
+2026-12-05 06:03:10 NEW 3 headlines
+2026-12-05 06:09:10 NEW 2 headlines
+2026-12-05 06:12:11 NEW 1 headlines
+2026-12-05 06:15:12 NEW 1 headlines
+2026-12-05 06:18:10 NEW 2 headlines
+2026-12-05 06:21:11 NEW 1 headlines
