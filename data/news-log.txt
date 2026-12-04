@@ -306,3 +306,10 @@
 2026-12-04 19:17:33 NEW 2 headlines
 2026-12-04 19:20:33 NEW 1 headlines
 2026-12-04 19:23:32 NEW 1 headlines
+2026-12-04 19:26:32 NEW 2 headlines
+2026-12-04 19:32:32 NEW 1 headlines
+2026-12-04 19:35:32 NEW 1 headlines
+2026-12-04 19:38:32 NEW 2 headlines
+2026-12-04 19:41:33 NEW 2 headlines
+2026-12-04 19:44:33 NEW 3 headlines
+2026-12-04 19:44:39 ALERT [8] Musk calls Huang's Senate hearing 'fake'; other tech figures defend Nvidia CEO | https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYmhON2JkcHZtWlJEYUdPRlNjMGpXcURiZnk2eGltNVpBZ1hCZVdxckJJT0ZwdWN6TkIyZzhWQWx0VFpqVHlMaE00Wm8tX0FhRjBZaVQyWUxyTEZkSEkyVllnWlpWVUNwNGZLZUUyd3VQcmdlRlQzVk1jVzJSVmdCcTF0aFNRZ3JtZ20zVS1KUDN1b1ZmQm9Wdk1XVVowQlliWWNBMUdmTFVBdnRtZmNQSFdIOHRUMmFyZk1mZUtSSHRFVk55bmtaUDhDOVRsTnItNDV6TWp0MzdnQllzbWNUcA?oc=5 | pub=2026-12-04T06:57:39Z
