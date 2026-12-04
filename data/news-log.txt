@@ -509,3 +509,5 @@
 2026-12-05 06:27:10 NEW 1 headlines
 2026-12-05 06:30:10 NEW 3 headlines
 2026-12-05 06:30:15 ALERT [8] Dems say they will recall Nvidia CEO Huang and GC Teter to testify in 2027 | https://www.bloomberg.com/news/videos/2026-12-04/meeks-says-dems-will-call-huang-teter-back-to-testify-video | pub=2026-12-04T19:24:49Z
+2026-12-05 06:33:11 NEW 1 headlines
+2026-12-05 06:33:15 NOTE [7] Liquidity crunch hits the AI trade; Bloomberg flags a bad sign in credit markets | https://www.bloomberg.com/news/newsletters/2026-12-04/the-liquidity-crunch-comes-for-the-ai-trade | pub=2026-12-04T19:30:01Z
