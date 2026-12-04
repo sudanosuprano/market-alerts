@@ -392,3 +392,9 @@
 2026-12-05 00:35:54 ALERT [8] Sen. Cramer: Nvidia CEO Huang is 'too cozy' with China, downplayed China risks | https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html | pub=2026-12-04T13:34:19Z
 2026-12-05 00:41:50 NEW 1 headlines
 2026-12-05 00:41:53 ALERT [9] Trump says he 'saw nothing criminal' in Huang's testimony, wants Congress to wrap hearings | https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html | pub=2026-12-04T13:40:08Z
+2026-12-05 00:44:51 NEW 3 headlines
+2026-12-05 00:47:49 NEW 2 headlines
+2026-12-05 00:53:49 NEW 5 headlines
+2026-12-05 00:56:49 NEW 1 headlines
+2026-12-05 00:59:49 NEW 2 headlines
+2026-12-05 00:59:52 ALERT [9] PRICE: QQQ (NQ proxy) -0.86% in 15 min (658.03)
