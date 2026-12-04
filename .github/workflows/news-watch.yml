@@ -1,16 +1,18 @@
 name: News watcher
-# Every 10 minutes: score new headlines with Claude (Haiku) and push 8+/10 to ntfy.
-# GitHub runs scheduled jobs on a best-effort basis, so expect 10-20 minutes between runs.
+# One run watches for ~5h40m, checking the feeds every 3 minutes (GitHub's own
+# "every 10 minutes" schedule slipped to every ~2 hours, so we loop inside the job).
+# When a loop finishes it starts the next one; the hourly schedule restarts it if anything breaks.
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '7 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
-  group: state          # one job at a time touches data/ so pushes don't clash
+  group: news-watcher    # only one loop at a time; a second start waits its turn
   cancel-in-progress: false
 
 env:
@@ -21,13 +23,17 @@ env:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - name: Install Claude Code
         run: npm install -g @anthropic-ai/claude-code
-      - name: Check news
+      - name: Watch news (loop)
         shell: pwsh
-        run: ./news-watch.ps1
-      - name: Save state
-        run: bash .github/save-state.sh "news update"
+        run: ./watch-loop.ps1
+      - name: Start the next loop
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f data/claude-work/relaunch ]; then gh workflow run news-watch.yml --ref main; fi

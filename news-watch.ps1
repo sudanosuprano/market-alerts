@@ -43,6 +43,10 @@ $feeds = [ordered]@{
   'WSJ Markets' = 'https://feeds.content.dowjones.io/public/rss/RSSMarketsMain'
   'FT Markets'  = 'https://www.ft.com/markets?format=rss'
   'Federal Reserve' = 'https://www.federalreserve.gov/feeds/press_monetary.xml'
+  'NYT Business' = 'https://rss.nytimes.com/services/xml/rss/nyt/Business.xml'
+  'NYT Tech'     = 'https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml'
+  'NYT Politics' = 'https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml'
+  'Google News Business' = 'https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en'
 }
 
 # ---- Load state
@@ -75,7 +79,7 @@ foreach ($src in $feeds.Keys) {
       if ($pub -and $pub -lt $cutoff) { continue }
       $desc = ((Get-Text $it.description) -replace '<[^>]+>','').Trim()
       if ($desc.Length -gt 220) { $desc = $desc.Substring(0,220) + '...' }
-      $new.Add([pscustomobject]@{ id = $new.Count + 1; source = $src; title = $title; summary = $desc; link = (Get-Text $it.link).Trim(); pub = $pub })
+      $new.Add([pscustomobject]@{ id = $new.Count + 1; source = $src; title = $title; summary = $desc; link = (Get-Text $it.SelectSingleNode('link')).Trim(); pub = $pub })
     }
   } catch { Write-Log "FEED_ERROR $src : $($_.Exception.Message)" }
 }
@@ -109,6 +113,7 @@ You filter breaking news for a futures day trader who trades NQ (Nasdaq-100 futu
 Score each headline 1-10 for how likely it is to move NQ/ES or a top Nasdaq-100 stock in the next hours to days.
 10 = market-wide shock (surprise Fed move, war escalation, major tariff action, crash/circuit breaker, a mega-cap CEO ousted or reinstated, huge M&A, government shutdown).
 8-9 = clearly market-moving (Fed chair/governor signals a policy shift, big surprise in a data release, mega-cap earnings shock or guidance cut, major antitrust/regulatory ruling on a mega-cap, big China/chip export news, large geopolitical event, major bank or credit stress).
+MAGNIFICENT 7 RULE: the trader specifically wants every real development in a scandal, investigation or political fight involving a Magnificent 7 company (Nvidia, Apple, Microsoft, Amazon, Alphabet, Meta, Tesla) or its CEO. Nvidia is the biggest weight in NQ. Score these 8+: congressional testimony revelations, subpoenas or calls for subpoenas, DOJ/SEC/FBI probes, board action on the CEO, export-curb bills aimed at the company, and the US President publicly backing, distancing himself from or turning on the company or its CEO (9). A running story gets 8+ again for each materially NEW development (a new person acting, a new action, a reversal, a new revelation). Only rehashes, takeaways, timelines, profiles, video recaps and opinion pieces about it score low.
 5-7 = notable but routine (normal earnings, analyst notes, sector moves, scheduled data in line with forecast).
 1-4 = not market-moving (personal finance, lifestyle, opinion pieces, small caps, market wraps describing moves that already happened, "stocks rise/fall" recaps).
 He also wants HEAVY gold and oil news, even if it doesn't touch NQ/ES. Score gold/oil stories on the same scale, but only give 8+ to big shocks: surprise OPEC+ output decisions, Strait of Hormuz or other major supply disruption, attacks on major oil infrastructure, sanctions that cut a big producer's exports, US SPR emergency releases, central-bank gold buying or selling on a historic scale, gold or oil making a record high or a crash-sized move. Routine inventory reports, analyst price targets, daily price moves and commodity market wraps score 1-5.
@@ -148,6 +153,7 @@ if ($null -eq $results) {
     @{ p = '\b(fed|fomc|powell)\b.*\b(cut|hike|emergency|surprise|rate)'; s = 9 },
     @{ p = '\b(tariff|export ban|export control|sanction)'; s = 8 },
     @{ p = "($big).*\b(ceo|chief executive)\b.*\b(resign|ousted|fired|steps down|reinstated|returns|departs)"; s = 9 },
+    @{ p = "($big|huang|musk|zuckerberg|nadella|pichai|jassy|tim cook).*\b(subpoena|indict|charged|investigat|probe|distanc|turns on)"; s = 9 },
     @{ p = "($big).*\b(acquire|acquisition|merger|antitrust|break ?up|probe)"; s = 8 },
     @{ p = '\b(opec)\b.*\b(surprise|cut|hike|boost|slash)|\b(hormuz|oil embargo|spr release|strategic petroleum)'; s = 9 },
     @{ p = '\b(gold|oil|crude|brent)\b.*\b(record high|all-time high|plunge|crash|soar)'; s = 9 },

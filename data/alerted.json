@@ -1,57 +1,77 @@
-[
-  {
-    "time": "2026-11-27T08:34:31",
-    "score": 10,
-    "headline": "Nvidia reinstates Jensen Huang as CEO; tech stocks soar amid AI jitters"
-  },
-  {
-    "time": "2026-11-27T08:34:31",
-    "score": 9,
-    "headline": "OIL: Houthi strike on Jazan refinery, Iranian drone attack in Kuwait kills two"
-  },
-  {
-    "time": "2026-11-27T12:44:00",
-    "score": 8,
-    "headline": "New US tariffs on economies accused of excess manufacturing capacity; partners protest"
-  },
-  {
-    "time": "2026-11-30T02:37:57",
-    "score": 9,
-    "headline": "OIL: Third tanker hits naval mine in Strait of Hormuz, IRGC claims"
-  },
-  {
-    "time": "2026-11-30T03:46:08",
-    "score": 8,
-    "headline": "BOJ's Ueda says every meeting is live, reinforcing December rate-hike bets"
-  },
-  {
-    "time": "2026-11-30T10:53:55",
-    "score": 8,
-    "headline": "US closes chip export loophole; new curbs on China AI chips and model distillation"
-  },
-  {
-    "time": "2026-11-30T11:56:51",
-    "score": 8,
-    "headline": "Trump tells Israel to hold off on fresh Iran strikes until its new government is set"
-  },
-  {
-    "time": "2026-11-30T13:11:38",
-    "score": 8,
-    "headline": "SpaceX and Tesla close in on merger"
-  },
-  {
-    "time": "2026-11-30T17:50:28",
-    "score": 8,
-    "headline": "Treasuries fall as traders bet Fed raises rates next week; jobs data due"
-  },
-  {
-    "time": "2026-12-01T05:55:42",
-    "score": 8,
-    "headline": "OIL: Houthi cruise missiles fired toward Riyadh as Gulf fighting escalates"
-  },
-  {
-    "time": "2026-12-01T21:29:43",
-    "score": 8,
-    "headline": "OIL: Biggest oil gain in ~3 months as fresh Saudi energy infrastructure attacks hit"
-  }
+﻿[
+    {
+        "value":  [
+                      {
+                          "time":  "2026-11-27T08:34:31",
+                          "score":  10,
+                          "headline":  "Nvidia reinstates Jensen Huang as CEO; tech stocks soar amid AI jitters"
+                      },
+                      {
+                          "time":  "2026-11-27T08:34:31",
+                          "score":  9,
+                          "headline":  "OIL: Houthi strike on Jazan refinery, Iranian drone attack in Kuwait kills two"
+                      },
+                      {
+                          "time":  "2026-11-27T12:44:00",
+                          "score":  8,
+                          "headline":  "New US tariffs on economies accused of excess manufacturing capacity; partners protest"
+                      },
+                      {
+                          "time":  "2026-11-30T02:37:57",
+                          "score":  9,
+                          "headline":  "OIL: Third tanker hits naval mine in Strait of Hormuz, IRGC claims"
+                      },
+                      {
+                          "time":  "2026-11-30T03:46:08",
+                          "score":  8,
+                          "headline":  "BOJ\u0027s Ueda says every meeting is live, reinforcing December rate-hike bets"
+                      },
+                      {
+                          "time":  "2026-11-30T10:53:55",
+                          "score":  8,
+                          "headline":  "US closes chip export loophole; new curbs on China AI chips and model distillation"
+                      },
+                      {
+                          "time":  "2026-11-30T11:56:51",
+                          "score":  8,
+                          "headline":  "Trump tells Israel to hold off on fresh Iran strikes until its new government is set"
+                      },
+                      {
+                          "time":  "2026-11-30T13:11:38",
+                          "score":  8,
+                          "headline":  "SpaceX and Tesla close in on merger"
+                      },
+                      {
+                          "time":  "2026-11-30T17:50:28",
+                          "score":  8,
+                          "headline":  "Treasuries fall as traders bet Fed raises rates next week; jobs data due"
+                      },
+                      {
+                          "time":  "2026-12-01T05:55:42",
+                          "score":  8,
+                          "headline":  "OIL: Houthi cruise missiles fired toward Riyadh as Gulf fighting escalates"
+                      },
+                      {
+                          "time":  "2026-12-01T21:29:43",
+                          "score":  8,
+                          "headline":  "OIL: Biggest oil gain in ~3 months as fresh Saudi energy infrastructure attacks hit"
+                      }
+                  ],
+        "Count":  11
+    },
+    {
+        "time":  "2026-12-04T13:45:25",
+        "score":  9,
+        "headline":  "Trump says Huang support has limits, urges fast congressional Nvidia investigation"
+    },
+    {
+        "time":  "2026-12-04T13:45:25",
+        "score":  8,
+        "headline":  "Huang grilled in Senate: says unaware Nvidia chips diverted to China; leadership questioned"
+    },
+    {
+        "time":  "2026-12-04T13:45:26",
+        "score":  8,
+        "headline":  "CNN exclusive: Huang held high-level security clearance 2019 to earlier this year"
+    }
 ]
