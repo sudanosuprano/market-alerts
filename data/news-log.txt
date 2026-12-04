@@ -556,3 +556,7 @@
 2026-12-05 09:03:46 NEW 3 headlines
 2026-12-05 09:06:46 NEW 4 headlines
 2026-12-05 09:06:51 ALERT [8] Nvidia delays 10-Q; WSJ says filing held up by material weaknesses in internal controls | https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main | pub=2026-12-04T22:03:00Z
+2026-12-05 09:18:46 NEW 4 headlines
+2026-12-05 09:21:47 NEW 5 headlines
+2026-12-05 09:21:53 ALERT [8] Nvidia delays 10-Q, probes ex-sales chief over relationship with customer | https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html | pub=2026-12-04T22:20:35Z
+2026-12-05 09:21:53 ALERT [8] Huang to testify at closed-door House Intelligence hearing Dec. 10 | https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html | pub=2026-12-04T22:20:22Z
