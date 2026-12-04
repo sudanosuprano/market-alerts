@@ -364,3 +364,7 @@
 2026-12-04 23:08:49 NEW 5 headlines
 2026-12-04 23:11:49 NEW 4 headlines
 2026-12-04 23:11:56 ALERT [8] Lutnick to testify under oath before Senate Banking Dec 17; Nvidia scrutiny continues | https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html | pub=2026-12-04T12:01:29Z
+2026-12-04 23:14:49 NEW 3 headlines
+2026-12-04 23:17:49 NEW 3 headlines
+2026-12-04 23:20:50 NEW 1 headlines
+2026-12-04 23:20:53 NOTE [7] WSJ: Dollar may rise further if Fed hikes Wednesday and signals another January increase | https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main | pub=2026-12-04T12:19:00Z
