@@ -481,3 +481,12 @@
 2026-12-05 05:09:10 NEW 1 headlines
 2026-12-05 05:12:10 NEW 2 headlines
 2026-12-05 05:12:15 ALERT [8] Crawford wants Nvidia CEO Huang before the full Intel Committee | https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWxzQTlJMUJ6MC13TGRDLTU1eW5BS18wWklMNWpQc05RR1ZORWtBTDRKel9pNWJtWjhIb21rV24taHJ3a0picGV5VlNXekV2a1JDMEFCcEpLRnZ0RWFzM2RPSVZfLUNHQUh6YXJ4RW1ubGp6Wktpbi0tMjV4NVRINkszd1VlRFBlaFg4Nkx6QmV3RGJ5LUc2cGxnX3d4YVN1czcwQjFDbw?oc=5 | pub=2026-12-04T16:47:04Z
+2026-12-05 05:15:09 NEW 3 headlines
+2026-12-05 05:18:10 NEW 3 headlines
+2026-12-05 05:21:10 NEW 4 headlines
+2026-12-05 05:27:10 NEW 3 headlines
+2026-12-05 05:30:09 NEW 4 headlines
+2026-12-05 05:33:10 NEW 1 headlines
+2026-12-05 05:36:09 NEW 3 headlines
+2026-12-05 05:39:09 NEW 3 headlines
+2026-12-05 05:39:14 NOTE [7] OIL: Iranian attacks on Hormuz tankers stall Middle East oil flow recovery | https://www.bloomberg.com/news/articles/2026-12-04/middle-east-oil-recovery-suffers-setback-from-attacks-on-tankers | pub=2026-12-04T16:45:48Z
