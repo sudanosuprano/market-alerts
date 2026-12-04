@@ -506,3 +506,6 @@
 2026-12-05 06:21:11 NEW 1 headlines
 2026-12-05 06:24:10 NEW 5 headlines
 2026-12-05 06:24:17 ALERT [8] Rep. Meeks: Huang held high-level security clearance until November, not just earlier | https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html | pub=2026-12-04T19:08:18Z
+2026-12-05 06:27:10 NEW 1 headlines
+2026-12-05 06:30:10 NEW 3 headlines
+2026-12-05 06:30:15 ALERT [8] Dems say they will recall Nvidia CEO Huang and GC Teter to testify in 2027 | https://www.bloomberg.com/news/videos/2026-12-04/meeks-says-dems-will-call-huang-teter-back-to-testify-video | pub=2026-12-04T19:24:49Z
