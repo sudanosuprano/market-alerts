@@ -478,3 +478,6 @@
 2026-12-05 05:00:11 NEW 2 headlines
 2026-12-05 05:03:12 NEW 2 headlines
 2026-12-05 05:06:10 NEW 2 headlines
+2026-12-05 05:09:10 NEW 1 headlines
+2026-12-05 05:12:10 NEW 2 headlines
+2026-12-05 05:12:15 ALERT [8] Crawford wants Nvidia CEO Huang before the full Intel Committee | https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWxzQTlJMUJ6MC13TGRDLTU1eW5BS18wWklMNWpQc05RR1ZORWtBTDRKel9pNWJtWjhIb21rV24taHJ3a0picGV5VlNXekV2a1JDMEFCcEpLRnZ0RWFzM2RPSVZfLUNHQUh6YXJ4RW1ubGp6Wktpbi0tMjV4NVRINkszd1VlRFBlaFg4Nkx6QmV3RGJ5LUc2cGxnX3d4YVN1czcwQjFDbw?oc=5 | pub=2026-12-04T16:47:04Z
