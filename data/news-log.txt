@@ -232,3 +232,8 @@
 2026-12-04 13:45:23 ALERT [9] Trump says Huang support has limits, urges fast congressional Nvidia investigation | https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVB0VExkcU93d2M1M1ctaE91LUxfZUNvbndVWTRDNDJ4WXdQZmk1ejdQRDQweHBOVUJSQWFCQjF1M3Y1aXhQLUNzRVlXQ0ZscVd1N25mSjJselBSTjhnTjluUk12N1lLS3YzRFJRQzZHdmt0RFJXaWRWMG56QVNrVmQ2MA?oc=5 | pub=2026-12-03T22:41:23Z
 2026-12-04 13:45:25 ALERT [8] Huang grilled in Senate: says unaware Nvidia chips diverted to China; leadership questioned | https://www.bloomberg.com/news/articles/2026-12-04/nvidia-investors-ignore-huang-senate-drama-with-earnings-booming | pub=2026-12-04T02:18:44Z
 2026-12-04 13:45:25 ALERT [8] CNN exclusive: Huang held high-level security clearance 2019 to earlier this year | https://news.google.com/rss/articles/CBMikAFBVV95cUxNSkJCRzFJbXFuS3FPc2ROa0F6N0Z6NXBqMnJLaHRidUtZZHRKbzJoQ0diWHR1dUFnNEtGejUwZ0dRRWYwLVJwWFZOV0RKWERQMlVjd2ZyWmEtQklqb0dhdGNhSXFNWElBUy1Pd0tfMEZLUXk0dmpsT0RIeG56SHpMM05XYS05dGVCa3NuZFdIc2g?oc=5 | pub=2026-12-04T00:14:00Z
+2026-12-04 13:51:54 NEW 3 headlines
+2026-12-04 14:03:54 NEW 1 headlines
+2026-12-04 14:06:53 NEW 1 headlines
+2026-12-04 14:09:54 NEW 1 headlines
+2026-12-04 14:12:53 NEW 1 headlines
