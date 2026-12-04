@@ -565,3 +565,9 @@
 2026-12-05 09:30:53 ALERT [8] Nvidia says senior leaders 'failed to set an appropriate tone'; 10-Q delay, stock slides | https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories | pub=2026-12-04T22:28:00Z
 2026-12-05 09:33:45 NEW 2 headlines
 2026-12-05 09:33:51 ALERT [9] Nvidia board probes CEO Huang and ex-sales chief Puri for violations; Huang a subject | https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations | pub=2026-12-04T22:25:20Z
+2026-12-05 09:39:46 NEW 1 headlines
+2026-12-05 09:42:45 NEW 2 headlines
+2026-12-05 09:45:45 NEW 3 headlines
+2026-12-05 09:48:45 NEW 2 headlines
+2026-12-05 09:57:47 NEW 2 headlines
+2026-12-05 10:00:44 NEW 1 headlines
