@@ -552,3 +552,7 @@
 2026-12-05 08:48:48 NEW 2 headlines
 2026-12-05 08:51:47 NEW 3 headlines
 2026-12-05 08:54:46 NEW 5 headlines
+2026-12-05 08:57:46 NEW 6 headlines
+2026-12-05 09:03:46 NEW 3 headlines
+2026-12-05 09:06:46 NEW 4 headlines
+2026-12-05 09:06:51 ALERT [8] Nvidia delays 10-Q; WSJ says filing held up by material weaknesses in internal controls | https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main | pub=2026-12-04T22:03:00Z
