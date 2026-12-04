@@ -386,3 +386,5 @@
 2026-12-05 00:17:50 NEW 2 headlines
 2026-12-05 00:20:50 NEW 1 headlines
 2026-12-05 00:23:50 NEW 2 headlines
+2026-12-05 00:32:50 NEW 1 headlines
+2026-12-05 00:32:53 ALERT [8] Nov payrolls unexpectedly fell 6k vs +86k expected; unemployment 4.0% | https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html | pub=2026-12-04T13:30:59Z
