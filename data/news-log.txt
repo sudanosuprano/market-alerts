@@ -420,3 +420,6 @@
 2026-12-05 01:59:51 ALERT [9] PRICE: NQ -0.99% in 15 min (27,013.00)
 2026-12-05 02:02:49 NEW 4 headlines
 2026-12-05 02:02:53 ALERT [8] Report: Nvidia may miss its 10-Q filing deadline; stock slides | https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories | pub=2026-12-04T14:59:00Z
+2026-12-05 02:08:49 NEW 3 headlines
+2026-12-05 02:11:49 NEW 7 headlines
+2026-12-05 02:11:53 ALERT [8] Nvidia reportedly delays 10-Q filing after Huang's congressional grilling | https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmxvNEFmdnlNQnhVVHJpRi1nMmVVUUxMYUE4b3pCQ3h4dnZUdl9YTDNEQjFBWE1xcHhOX1kwMmwyLTUtZE1HVmZHbXJTUVdzbS1WV2liMXFNVTFSMkZ5TGFuV2pWR2NMbTczMTgzaG1YU013YW5fMVRnRjg0aWh1ZTdfbWdSdm9oZ1JxYUh1QWtwSnY2?oc=5 | pub=2026-12-04T14:23:00Z
