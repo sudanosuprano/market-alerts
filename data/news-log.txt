@@ -448,3 +448,5 @@
 2026-12-05 03:24:11 NEW 4 headlines
 2026-12-05 03:27:10 NEW 1 headlines
 2026-12-05 03:27:14 ALERT [8] CBS: Nvidia 'core' partner is part-owned by China and has links to its military | https://news.google.com/rss/articles/CBMilgFBVV95cUxObVhBVkxBZzhrUFc0WXlQZmhwVUN3VVlHVDBVUVRmMmp1S1o0cUE0azNRcktuNThkQVB6ak9LSUZIVlBYYlNxbW1fdldMTkJfZGZ0NGk5WFBfZE1QOVROX2syWVVhT1hhb3ZtLV9iY3JURkpDVElxOUZWd1Bib1d2dk5BWm5IVXBiTHlMcDBnT25tR2EwNmc?oc=5 | pub=2026-12-04T15:47:00Z
+2026-12-05 03:30:10 NEW 5 headlines
+2026-12-05 03:30:16 NOTE [7] Hassett: Trump's Huang stance consistent; 'buck stops with Nvidia's board' on CEO | https://www.bloomberg.com/news/videos/2026-12-04/buck-stops-with-nvidia-s-board-hassett-says-video | pub=2026-12-04T16:26:14Z
