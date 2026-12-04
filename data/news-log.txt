@@ -427,3 +427,9 @@
 2026-12-05 02:18:10 NEW 4 headlines
 2026-12-05 02:24:10 NEW 6 headlines
 2026-12-05 02:24:15 ALERT [8] NYT: Nvidia ignored warning signs that its chips were being smuggled to China | https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/nvidia-ignored-warning-signs-of-smuggling-to-china | pub=2026-12-04T15:21:35Z
+2026-12-05 02:27:10 NEW 1 headlines
+2026-12-05 02:33:10 NEW 2 headlines
+2026-12-05 02:36:10 NEW 4 headlines
+2026-12-05 02:39:11 NEW 2 headlines
+2026-12-05 02:42:09 NEW 1 headlines
+2026-12-05 02:42:14 NOTE [7] Dutch reject US lawmakers' softening of Match Act curbs on ASML chip tool sales to China | https://www.bloomberg.com/news/articles/2026-12-04/dutch-reject-us-concessions-on-asml-export-curbs-in-match-act | pub=2026-12-04T15:11:35Z
