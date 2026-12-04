@@ -571,3 +571,9 @@
 2026-12-05 09:48:45 NEW 2 headlines
 2026-12-05 09:57:47 NEW 2 headlines
 2026-12-05 10:00:44 NEW 1 headlines
+2026-12-05 10:09:45 NEW 3 headlines
+2026-12-05 10:12:44 NEW 1 headlines
+2026-12-05 10:15:44 NEW 1 headlines
+2026-12-05 10:18:52 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 10:18:52 NEW 1 headlines
+2026-12-05 10:18:56 ALERT [9] Huang's security clearance revoked after his resignation from Nvidia (NYT Politics) | https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html | pub=2026-12-04T23:12:59Z
