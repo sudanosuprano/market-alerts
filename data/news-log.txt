@@ -433,3 +433,12 @@
 2026-12-05 02:39:11 NEW 2 headlines
 2026-12-05 02:42:09 NEW 1 headlines
 2026-12-05 02:42:14 NOTE [7] Dutch reject US lawmakers' softening of Match Act curbs on ASML chip tool sales to China | https://www.bloomberg.com/news/articles/2026-12-04/dutch-reject-us-concessions-on-asml-export-curbs-in-match-act | pub=2026-12-04T15:11:35Z
+2026-12-05 02:45:10 NEW 1 headlines
+2026-12-05 02:48:09 NEW 2 headlines
+2026-12-05 02:51:09 NEW 5 headlines
+2026-12-05 02:54:09 NEW 1 headlines
+2026-12-05 02:57:09 NEW 3 headlines
+2026-12-05 03:06:10 NEW 2 headlines
+2026-12-05 03:09:10 NEW 2 headlines
+2026-12-05 03:12:10 NEW 2 headlines
+2026-12-05 03:12:16 ALERT [8] Nvidia CFO confirms 10-Q delayed for 'more diligence'; stock plunges | https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnFsN3lhUTZaZl85LURtWVgxd3QyM2RXMTdjNTcwbU9hT1NqME96RWdrLXU4cVJLSVFlZ085QUdTSVpia04teGZyeDUxdHhiRzhLNFNNb1VfS01wajVCQlBZZWdKQWpQdVRMczFVNjl3TlFOeTNTQWdTby1rTF9ZTWRkSQ?oc=5 | pub=2026-12-04T15:21:00Z
