@@ -442,3 +442,9 @@
 2026-12-05 03:09:10 NEW 2 headlines
 2026-12-05 03:12:10 NEW 2 headlines
 2026-12-05 03:12:16 ALERT [8] Nvidia CFO confirms 10-Q delayed for 'more diligence'; stock plunges | https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnFsN3lhUTZaZl85LURtWVgxd3QyM2RXMTdjNTcwbU9hT1NqME96RWdrLXU4cVJLSVFlZ085QUdTSVpia04teGZyeDUxdHhiRzhLNFNNb1VfS01wajVCQlBZZWdKQWpQdVRMczFVNjl3TlFOeTNTQWdTby1rTF9ZTWRkSQ?oc=5 | pub=2026-12-04T15:21:00Z
+2026-12-05 03:15:10 NEW 1 headlines
+2026-12-05 03:18:10 NEW 1 headlines
+2026-12-05 03:21:10 NEW 4 headlines
+2026-12-05 03:24:11 NEW 4 headlines
+2026-12-05 03:27:10 NEW 1 headlines
+2026-12-05 03:27:14 ALERT [8] CBS: Nvidia 'core' partner is part-owned by China and has links to its military | https://news.google.com/rss/articles/CBMilgFBVV95cUxObVhBVkxBZzhrUFc0WXlQZmhwVUN3VVlHVDBVUVRmMmp1S1o0cUE0azNRcktuNThkQVB6ak9LSUZIVlBYYlNxbW1fdldMTkJfZGZ0NGk5WFBfZE1QOVROX2syWVVhT1hhb3ZtLV9iY3JURkpDVElxOUZWd1Bib1d2dk5BWm5IVXBiTHlMcDBnT25tR2EwNmc?oc=5 | pub=2026-12-04T15:47:00Z
