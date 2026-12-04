@@ -423,3 +423,7 @@
 2026-12-05 02:08:49 NEW 3 headlines
 2026-12-05 02:11:49 NEW 7 headlines
 2026-12-05 02:11:53 ALERT [8] Nvidia reportedly delays 10-Q filing after Huang's congressional grilling | https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmxvNEFmdnlNQnhVVHJpRi1nMmVVUUxMYUE4b3pCQ3h4dnZUdl9YTDNEQjFBWE1xcHhOX1kwMmwyLTUtZE1HVmZHbXJTUVdzbS1WV2liMXFNVTFSMkZ5TGFuV2pWR2NMbTczMTgzaG1YU013YW5fMVRnRjg0aWh1ZTdfbWdSdm9oZ1JxYUh1QWtwSnY2?oc=5 | pub=2026-12-04T14:23:00Z
+2026-12-05 02:15:11 NEW 3 headlines
+2026-12-05 02:18:10 NEW 4 headlines
+2026-12-05 02:24:10 NEW 6 headlines
+2026-12-05 02:24:15 ALERT [8] NYT: Nvidia ignored warning signs that its chips were being smuggled to China | https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/nvidia-ignored-warning-signs-of-smuggling-to-china | pub=2026-12-04T15:21:35Z
