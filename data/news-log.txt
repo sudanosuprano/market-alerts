@@ -744,3 +744,7 @@
 2026-12-05 22:16:12 NEW 1 headlines
 2026-12-05 22:19:12 NEW 1 headlines
 2026-12-05 22:22:12 NEW 1 headlines
+2026-12-05 22:25:12 NEW 1 headlines
+2026-12-05 22:28:12 NEW 1 headlines
+2026-12-05 22:31:12 NEW 2 headlines
+2026-12-05 22:31:16 NOTE [7] OIL: Indian-flagged crude tanker hit by projectile near UAE's Fujairah port; crew safe | https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe | pub=2026-12-05T10:35:45Z
