@@ -610,3 +610,6 @@
 2026-12-05 11:21:49 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
 2026-12-05 11:24:52 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
 2026-12-05 11:24:52 NEW 1 headlines
+2026-12-05 11:27:49 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 11:27:49 NEW 1 headlines
+2026-12-05 11:27:53 ALERT [8] Huang said "I don't know"/"I don't recall" 260 times to lawmakers on Megaspeed, chips | https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-huang-asserted-lack-of-knowledge-about-megaspeed-chips | pub=2026-12-05T00:18:43Z
