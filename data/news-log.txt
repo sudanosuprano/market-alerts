@@ -748,3 +748,11 @@
 2026-12-05 22:28:12 NEW 1 headlines
 2026-12-05 22:31:12 NEW 2 headlines
 2026-12-05 22:31:16 NOTE [7] OIL: Indian-flagged crude tanker hit by projectile near UAE's Fujairah port; crew safe | https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe | pub=2026-12-05T10:35:45Z
+2026-12-05 22:34:12 NEW 1 headlines
+2026-12-05 22:37:12 NEW 1 headlines
+2026-12-05 22:40:11 NEW 2 headlines
+2026-12-05 22:43:12 NEW 1 headlines
+2026-12-05 22:49:11 NEW 1 headlines
+2026-12-05 22:58:11 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-05 23:01:11 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-05 23:01:11 NEW 1 headlines
