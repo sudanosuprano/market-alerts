@@ -1,263 +1,72 @@
 {
-  "generated": "2026-12-05T04:13:29.4128540+00:00",
+  "generated": "2026-12-05T05:15:02.7675810+00:00",
   "mode": "weekly",
-  "title": "Week of Mon 30 Nov 2026 (NY time)",
+  "title": "Week of Mon 7 Dec 2026 (NY time)",
   "days": [
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
   ],
-  "events": [
-    {
-      "day": "2026-11-30",
-      "impact": "High",
-      "country": "JPY",
-      "title": "BOJ Gov Ueda Speaks",
-      "forecast": "",
-      "previous": "",
-      "session": "Asia",
-      "local": "Mon 12:05PM",
-      "ny": "Sun 8:05PM ET",
-      "sort": 1796000700
-    },
-    {
-      "day": "2026-11-30",
-      "impact": "High",
-      "country": "CAD",
-      "title": "GDP m/m",
-      "forecast": "-0.1%",
-      "previous": "0.0%",
-      "session": "NY open",
-      "local": "Tue 12:30AM",
-      "ny": "Mon 8:30AM ET",
-      "sort": 1796045400
-    },
-    {
-      "day": "2026-12-01",
-      "impact": "High",
-      "country": "AUD",
-      "title": "RBA Gov Bullock Speaks",
-      "forecast": "",
-      "previous": "",
-      "session": "London",
-      "local": "Tue 7:15PM",
-      "ny": "Tue 3:15AM ET",
-      "sort": 1796112900
-    },
-    {
-      "day": "2026-12-02",
-      "impact": "High",
-      "country": "AUD",
-      "title": "GDP q/q",
-      "forecast": "0.5%",
-      "previous": "0.4%",
-      "session": "Asia",
-      "local": "Wed 11:30AM",
-      "ny": "Tue 7:30PM ET",
-      "sort": 1796171400
-    },
-    {
-      "day": "2026-12-02",
-      "impact": "High",
-      "country": "CHF",
-      "title": "CPI m/m",
-      "forecast": "-0.2%",
-      "previous": "0.2%",
-      "session": "Asia",
-      "local": "Wed 6:30PM",
-      "ny": "Wed 2:30AM ET",
-      "sort": 1796196600
-    },
-    {
-      "day": "2026-12-04",
-      "impact": "High",
-      "country": "CAD",
-      "title": "Employment Change",
-      "forecast": "19.2K",
-      "previous": "-4.7K",
-      "session": "NY open",
-      "local": "Sat 12:30AM",
-      "ny": "Fri 8:30AM ET",
-      "sort": 1796391000
-    },
-    {
-      "day": "2026-12-04",
-      "impact": "High",
-      "country": "CAD",
-      "title": "Unemployment Rate",
-      "forecast": "6.7%",
-      "previous": "6.7%",
-      "session": "NY open",
-      "local": "Sat 12:30AM",
-      "ny": "Fri 8:30AM ET",
-      "sort": 1796391000
-    },
-    {
-      "day": "2026-12-04",
-      "impact": "High",
-      "country": "USD",
-      "title": "Average Hourly Earnings m/m",
-      "forecast": "0.3%",
-      "previous": "0.4%",
-      "session": "NY open",
-      "local": "Sat 12:30AM",
-      "ny": "Fri 8:30AM ET",
-      "sort": 1796391000
-    },
-    {
-      "day": "2026-12-04",
-      "impact": "High",
-      "country": "USD",
-      "title": "Non-Farm Employment Change",
-      "forecast": "92K",
-      "previous": "165K",
-      "session": "NY open",
-      "local": "Sat 12:30AM",
-      "ny": "Fri 8:30AM ET",
-      "sort": 1796391000
-    },
-    {
-      "day": "2026-12-04",
-      "impact": "High",
-      "country": "USD",
-      "title": "Unemployment Rate",
-      "forecast": "4.1%",
-      "previous": "4.1%",
-      "session": "NY open",
-      "local": "Sat 12:30AM",
-      "ny": "Fri 8:30AM ET",
-      "sort": 1796391000
-    },
-    {
-      "day": "2026-12-01",
-      "impact": "Medium",
-      "country": "USD",
-      "title": "ISM Manufacturing PMI",
-      "forecast": "55.0",
-      "previous": "55.5",
-      "session": "NY open",
-      "local": "Wed 2:00AM",
-      "ny": "Tue 10:00AM ET",
-      "sort": 1796137200
-    },
-    {
-      "day": "2026-12-01",
-      "impact": "Medium",
-      "country": "USD",
-      "title": "JOLTS Job Openings",
-      "forecast": "7.44M",
-      "previous": "7.52M",
-      "session": "NY open",
-      "local": "Wed 2:00AM",
-      "ny": "Tue 10:00AM ET",
-      "sort": 1796137200
-    },
-    {
-      "day": "2026-12-03",
-      "impact": "Medium",
-      "country": "USD",
-      "title": "ISM Services PMI",
-      "forecast": "54.6",
-      "previous": "54.5",
-      "session": "NY open",
-      "local": "Fri 2:00AM",
-      "ny": "Thu 10:00AM ET",
-      "sort": 1796310000
-    },
-    {
-      "day": "2026-12-04",
-      "impact": "Medium",
-      "country": "USD",
-      "title": "Prelim UoM Consumer Sentiment",
-      "forecast": "53.4",
-      "previous": "51.0",
-      "session": "NY open",
-      "local": "Sat 2:00AM",
-      "ny": "Fri 10:00AM ET",
-      "sort": 1796396400
-    },
-    {
-      "day": "2026-12-04",
-      "impact": "Medium",
-      "country": "USD",
-      "title": "Prelim UoM Inflation Expectations",
-      "forecast": "",
-      "previous": "4.3%",
-      "session": "NY open",
-      "local": "Sat 2:00AM",
-      "ny": "Fri 10:00AM ET",
-      "sort": 1796396400
-    }
-  ],
+  "events": [],
   "earnings": [
     {
-      "day": "2026-12-01",
-      "symbol": "MRVL",
-      "name": "Marvell Technology, Inc.",
-      "capB": 142.0,
+      "day": "2026-12-08",
+      "symbol": "BHP",
+      "name": "BHP Group Limited",
+      "capB": 192.0,
       "time": "TBC",
+      "tag": ""
+    },
+    {
+      "day": "2026-12-08",
+      "symbol": "SNPS",
+      "name": "Synopsys, Inc.",
+      "capB": 82.0,
+      "time": "AMC",
       "tag": "NQ"
     },
     {
-      "day": "2026-12-02",
-      "symbol": "CRM",
-      "name": "Salesforce, Inc.",
-      "capB": 151.0,
-      "time": "TBC",
+      "day": "2026-12-08",
+      "symbol": "AZO",
+      "name": "AutoZone, Inc.",
+      "capB": 51.0,
+      "time": "BMO",
+      "tag": ""
+    },
+    {
+      "day": "2026-12-09",
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "capB": 1643.0,
+      "time": "AMC",
       "tag": "NQ"
     },
     {
-      "day": "2026-12-02",
-      "symbol": "BMO",
-      "name": "Bank Of Montreal",
-      "capB": 111.0,
-      "time": "TBC",
-      "tag": ""
+      "day": "2026-12-09",
+      "symbol": "ADBE",
+      "name": "Adobe Inc.",
+      "capB": 85.0,
+      "time": "AMC",
+      "tag": "NQ"
     },
     {
-      "day": "2026-12-02",
-      "symbol": "BNS",
-      "name": "Bank of Nova Scotia (The)",
-      "capB": 102.0,
-      "time": "TBC",
-      "tag": ""
-    },
-    {
-      "day": "2026-12-02",
-      "symbol": "SNOW",
-      "name": "Snowflake Inc.",
-      "capB": 100.0,
-      "time": "TBC",
-      "tag": ""
-    },
-    {
-      "day": "2026-12-03",
-      "symbol": "RY",
-      "name": "Royal Bank Of Canada",
-      "capB": 259.0,
-      "time": "TBC",
-      "tag": ""
-    },
-    {
-      "day": "2026-12-03",
-      "symbol": "TD",
-      "name": "Toronto Dominion Bank (The)",
-      "capB": 184.0,
-      "time": "TBC",
-      "tag": ""
-    },
-    {
-      "day": "2026-12-03",
-      "symbol": "CM",
-      "name": "Canadian Imperial Bank of Commerce",
-      "capB": 99.0,
-      "time": "TBC",
-      "tag": ""
+      "day": "2026-12-10",
+      "symbol": "COST",
+      "name": "Costco Wholesale Corporation",
+      "capB": 485.0,
+      "time": "AMC",
+      "tag": "NQ"
     }
   ],
-  "opex": [],
+  "opex": [
+    {
+      "day": "2026-12-10",
+      "kind": "roll",
+      "label": "ES/NQ roll date"
+    }
+  ],
   "holidays": [],
   "mag7Ahead": [
     "MSFT Wed 27 Jan",
@@ -268,6 +77,8 @@
     "day": "2026-12-18",
     "quad": true
   },
-  "warnings": [],
-  "ffStale": false
+  "warnings": [
+    "FF_STALE: the ForexFactory feed still shows the previous week (latest event 2026-12-04). Red-folder events for this window must be found by web search."
+  ],
+  "ffStale": true
 }

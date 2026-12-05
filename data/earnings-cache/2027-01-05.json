@@ -1,0 +1,35 @@
+[
+  {
+    "lastYearRptDt": "1/06/2026",
+    "lastYearEPS": "$1.18",
+    "time": "time-not-supplied",
+    "symbol": "AIR",
+    "name": "AAR Corp.",
+    "marketCap": "$4,579,728,400",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$1.39",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "1/06/2026",
+    "lastYearEPS": "$0.36",
+    "time": "time-not-supplied",
+    "symbol": "PENG",
+    "name": "Penguin Solutions, Inc.",
+    "marketCap": "$2,812,005,890",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$0.88",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "1/06/2026",
+    "lastYearEPS": "N/A",
+    "time": "time-not-supplied",
+    "symbol": "ANGO",
+    "name": "AngioDynamics, Inc.",
+    "marketCap": "$453,346,976",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "($0.11)",
+    "noOfEsts": "2"
+  }
+]

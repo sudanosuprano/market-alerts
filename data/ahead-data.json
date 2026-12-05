@@ -28,35 +28,15 @@
       "source": "CME FedWatch via blogs/aggregators (no Reuters/CNBC found)"
     }
   },
-  "generated": "2026-12-05T04:13:57.6393930+00:00",
+  "generated": "2026-12-05T05:15:27.2099119+00:00",
   "eventsUpdated": "2026-11-29",
   "weeks": [
-    "2026-12-07",
     "2026-12-14",
     "2026-12-21",
-    "2026-12-28"
+    "2026-12-28",
+    "2027-01-04"
   ],
   "events": [
-    {
-      "day": "2026-12-09",
-      "title": "FOMC rate decision + dot plot (press conference 2:30pm ET)",
-      "impact": "High",
-      "status": "confirmed",
-      "source": "Federal Reserve calendar (Dec 8-9 meeting)",
-      "local": "Thu 6:00AM",
-      "ny": "2:00PM ET",
-      "sort": 1796842800
-    },
-    {
-      "day": "2026-12-10",
-      "title": "CPI (Nov)",
-      "impact": "High",
-      "status": "confirmed",
-      "source": "BLS schedule",
-      "local": "Fri 12:30AM",
-      "ny": "8:30AM ET",
-      "sort": 1796909400
-    },
     {
       "day": "2026-12-15",
       "title": "PPI (Nov)",
@@ -109,54 +89,6 @@
     }
   ],
   "earnings": [
-    {
-      "day": "2026-12-08",
-      "symbol": "BHP",
-      "name": "BHP Group Limited",
-      "capB": 192.0,
-      "tag": "",
-      "time": "TBC"
-    },
-    {
-      "day": "2026-12-08",
-      "symbol": "SNPS",
-      "name": "Synopsys, Inc.",
-      "capB": 82.0,
-      "tag": "NQ",
-      "time": "AMC"
-    },
-    {
-      "day": "2026-12-08",
-      "symbol": "AZO",
-      "name": "AutoZone, Inc.",
-      "capB": 51.0,
-      "tag": "",
-      "time": "BMO"
-    },
-    {
-      "day": "2026-12-09",
-      "symbol": "AVGO",
-      "name": "Broadcom Inc.",
-      "capB": 1643.0,
-      "tag": "NQ",
-      "time": "AMC"
-    },
-    {
-      "day": "2026-12-09",
-      "symbol": "ADBE",
-      "name": "Adobe Inc.",
-      "capB": 85.0,
-      "tag": "NQ",
-      "time": "AMC"
-    },
-    {
-      "day": "2026-12-10",
-      "symbol": "COST",
-      "name": "Costco Wholesale Corporation",
-      "capB": 485.0,
-      "tag": "NQ",
-      "time": "AMC"
-    },
     {
       "day": "2026-12-14",
       "symbol": "ORCL",
@@ -219,11 +151,6 @@
       "day": "2026-12-18",
       "kind": "quad",
       "label": "Quad witching"
-    },
-    {
-      "day": "2026-12-10",
-      "kind": "roll",
-      "label": "ES/NQ roll date"
     }
   ],
   "holidays": [

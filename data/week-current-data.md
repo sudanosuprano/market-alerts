@@ -1,37 +1,21 @@
 # Market data pack: weekly
-Week of Mon 30 Nov 2026 (NY time)
-Generated Sat 5 Dec 3:13PM local (Australia/Sydney). Local times first, NY time in brackets.
+Week of Mon 7 Dec 2026 (NY time)
+Generated Sat 5 Dec 4:15PM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
-- Mon 30 Nov 12:05PM (Sun 8:05PM ET) **JPY** BOJ Gov Ueda Speaks
-- Tue 1 Dec 12:30AM (Mon 8:30AM ET) **CAD** GDP m/m | fcst -0.1% | prev 0.0%
-- Tue 1 Dec 7:15PM (Tue 3:15AM ET) **AUD** RBA Gov Bullock Speaks
-- Wed 2 Dec 11:30AM (Tue 7:30PM ET) **AUD** GDP q/q | fcst 0.5% | prev 0.4%
-- Wed 2 Dec 6:30PM (Wed 2:30AM ET) **CHF** CPI m/m | fcst -0.2% | prev 0.2%
-- Sat 5 Dec 12:30AM (Fri 8:30AM ET) **CAD** Employment Change | fcst 19.2K | prev -4.7K
-- Sat 5 Dec 12:30AM (Fri 8:30AM ET) **CAD** Unemployment Rate | fcst 6.7% | prev 6.7%
-- Sat 5 Dec 12:30AM (Fri 8:30AM ET) **USD** Average Hourly Earnings m/m | fcst 0.3% | prev 0.4%
-- Sat 5 Dec 12:30AM (Fri 8:30AM ET) **USD** Non-Farm Employment Change | fcst 92K | prev 165K
-- Sat 5 Dec 12:30AM (Fri 8:30AM ET) **USD** Unemployment Rate | fcst 4.1% | prev 4.1%
-
-USD orange folder (medium), for reference:
-- Wed 2 Dec 2:00AM (Tue 10:00AM ET) ISM Manufacturing PMI
-- Wed 2 Dec 2:00AM (Tue 10:00AM ET) JOLTS Job Openings
-- Fri 4 Dec 2:00AM (Thu 10:00AM ET) ISM Services PMI
-- Sat 5 Dec 2:00AM (Fri 10:00AM ET) Prelim UoM Consumer Sentiment
-- Sat 5 Dec 2:00AM (Fri 10:00AM ET) Prelim UoM Inflation Expectations
+_Feed has not rolled over to this week yet. See warnings._
 
 ## Earnings (market cap >= $50 B)
 MAG7 = Magnificent 7. NQ = other Nasdaq-100 heavyweights. Others are any company worth $50B+.
-- Mon 30 Nov NY: none
-- Tue 1 Dec NY: **NQ** MRVL (time TBC, $142B)
-- Wed 2 Dec NY: **NQ** CRM (time TBC, $151B), BMO (time TBC, $111B), BNS (time TBC, $102B), SNOW (time TBC, $100B)
-- Thu 3 Dec NY: RY (time TBC, $259B), TD (time TBC, $184B), CM (time TBC, $99B)
-- Fri 4 Dec NY: none
+- Mon 7 Dec NY: none
+- Tue 8 Dec NY: **NQ** SNPS (after close, $82B), BHP (time TBC, $192B), AZO (before open, $51B)
+- Wed 9 Dec NY: **NQ** AVGO (after close, $1643B), **NQ** ADBE (after close, $85B)
+- Thu 10 Dec NY: **NQ** COST (after close, $485B)
+- Fri 11 Dec NY: none
 - Coming up (next 9 weeks, Mag 7 only; may be estimated dates): MSFT Wed 27 Jan, TSLA Wed 27 Jan, META Wed 27 Jan
 
 ## Options expiry (OPEX)
-No monthly OPEX this window (0DTE/weekly options still expire daily).
+- Thu 10 Dec: **ES/NQ ROLL DATE** - volume moves to the next quarterly contract (check your MNQ contract month)
 Next monthly OPEX: Fri 18 Dec 2026 (QUAD WITCHING)
 Next ES/NQ roll date: Thu 10 Dec 2026
 
@@ -39,4 +23,4 @@ Next ES/NQ roll date: Thu 10 Dec 2026
 None in this window.
 
 ## Warnings
-None. All sources loaded.
+- FF_STALE: the ForexFactory feed still shows the previous week (latest event 2026-12-04). Red-folder events for this window must be found by web search.
