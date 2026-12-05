@@ -613,3 +613,18 @@
 2026-12-05 11:27:49 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
 2026-12-05 11:27:49 NEW 1 headlines
 2026-12-05 11:27:53 ALERT [8] Huang said "I don't know"/"I don't recall" 260 times to lawmakers on Megaspeed, chips | https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-huang-asserted-lack-of-knowledge-about-megaspeed-chips | pub=2026-12-05T00:18:43Z
+2026-12-05 11:30:54 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 11:33:52 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 11:33:52 NEW 1 headlines
+2026-12-05 11:36:49 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 11:36:49 NEW 1 headlines
+2026-12-05 11:39:51 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 11:42:49 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 11:45:52 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 11:45:52 NEW 1 headlines
+2026-12-05 11:48:49 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 11:51:52 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 11:54:48 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 11:57:51 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-05 11:57:51 NEW 1 headlines
+2026-12-05 12:00:51 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
