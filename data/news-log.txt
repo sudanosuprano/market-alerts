@@ -643,3 +643,13 @@
 2026-12-05 12:57:46 ALERT [8] Huang tells lawmakers Commerce Sec. Lutnick was his primary White House contact besides the president | https://www.bloomberg.com/news/articles/2026-12-05/nvidia-ceo-says-lutnick-one-of-his-primary-white-house-contacts | pub=2026-12-05T01:48:28Z
 2026-12-05 13:03:42 NEW 4 headlines
 2026-12-05 13:03:47 NOTE [7] Huang tells lawmakers Nvidia evaluates 50-100 deals a year, often personally involved | https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says | pub=2026-12-05T01:49:45Z
+2026-12-05 13:06:42 NEW 1 headlines
+2026-12-05 13:09:42 NEW 1 headlines
+2026-12-05 13:12:41 NEW 1 headlines
+2026-12-05 13:15:41 NEW 1 headlines
+2026-12-05 13:18:41 NEW 2 headlines
+2026-12-05 13:21:41 NEW 1 headlines
+2026-12-05 13:24:41 NEW 1 headlines
+2026-12-05 13:27:41 NEW 1 headlines
+2026-12-05 13:30:41 NEW 1 headlines
+2026-12-05 13:33:40 NEW 1 headlines
