@@ -658,3 +658,6 @@
 2026-12-05 14:13:02 NEW 2 headlines
 2026-12-05 14:16:01 NEW 1 headlines
 2026-12-05 14:16:04 ALERT [8] Trump calls Iran war's political toll a 'small price to pay', hints at full-scale war | https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html | pub=2026-12-05T03:11:56Z
+2026-12-05 14:25:00 NEW 1 headlines
+2026-12-05 14:28:00 NEW 1 headlines
+2026-12-05 14:39:59 NEW 1 headlines
