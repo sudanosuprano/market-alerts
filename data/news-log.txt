@@ -801,3 +801,15 @@
 2026-12-06 01:46:27 NEW 1 headlines
 2026-12-06 01:49:26 NEW 4 headlines
 2026-12-06 01:52:26 NEW 2 headlines
+2026-12-06 01:55:26 NEW 2 headlines
+2026-12-06 01:58:26 NEW 3 headlines
+2026-12-06 02:01:27 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-06 02:01:27 NEW 3 headlines
+2026-12-06 02:04:27 NEW 3 headlines
+2026-12-06 02:07:27 NEW 3 headlines
+2026-12-06 02:10:26 NEW 3 headlines
+2026-12-06 02:13:27 NEW 2 headlines
+2026-12-06 02:16:27 NEW 3 headlines
+2026-12-06 02:19:27 NEW 3 headlines
+2026-12-06 02:22:27 NEW 3 headlines
+2026-12-06 02:22:33 NOTE [7] Crypto collapse wipes out ~$200B in a day; Bitcoin down ~17%, hitting 52-week lows | https://news.google.com/rss/articles/CBMigwFBVV95cUxPdkoxemxHUGIxUzV3ZC1zVXhURENIbG5OT3ZzYjVPTE1MOTN5NmRtRlRIWHZxSms5aTdvQnJYQXQ5SG1mSkFhTDUyVGExckpzZGV4VlFfNWRYUzlqQV9meDI3ZXg2RnlZcmtLWGE0S1VHZWRobzNMSXFIU05RS3gtSmt0Yw?oc=5 | pub=2026-12-05T12:23:07Z
