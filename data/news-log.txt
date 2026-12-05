@@ -765,3 +765,14 @@
 2026-12-06 00:01:10 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
 2026-12-06 00:04:09 NEW 4 headlines
 2026-12-06 00:07:09 NEW 1 headlines
+2026-12-06 00:10:08 NEW 1 headlines
+2026-12-06 00:19:26 FEED_ERROR Bloomberg Tech : The request was canceled due to the configured HttpClient.Timeout of 20 seconds elapsing.
+2026-12-06 00:19:28 NEW 1 headlines
+2026-12-06 00:22:23 FEED_ERROR Bloomberg Tech : The SSL connection could not be established, see inner exception.
+2026-12-06 00:22:43 FEED_ERROR Bloomberg Politics : The request was canceled due to the configured HttpClient.Timeout of 20 seconds elapsing.
+2026-12-06 00:22:45 NEW 1 headlines
+2026-12-06 00:28:07 NEW 1 headlines
+2026-12-06 00:31:07 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-06 00:34:06 NEW 4 headlines
+2026-12-06 00:37:06 NEW 1 headlines
+2026-12-06 00:40:06 NEW 1 headlines
