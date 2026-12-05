@@ -641,3 +641,5 @@
 2026-12-05 12:36:53 ALERT [8] Huang House testimony: deleted messages, call from VP Vance, meeting with 'Alice' | https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1VTcFZ2OFhRMk9UVDhpUUpnRzc4RlFycWNSc3JldEprVHZYSUVTN2JsejJkRGJvU0VyOU1EUEJlR0ljNW9Id0tNcmJVZ0Y1WmdzNDJ3emctREx5cFdWT0xLRmFKdDJ0U195RGNLbUdfNG05NWs1UGRFd1BkU3dCQUlPejI0U1ZodXFhU0dVSWxsS3JNS0dJbi1RVXphaUwwMTl2LWdBQ3pmelpwTUhhWkt6eXcwSlZKV3VMTHJwbDVYTnc?oc=5 | pub=2026-12-05T00:01:00Z
 2026-12-05 12:57:43 NEW 1 headlines
 2026-12-05 12:57:46 ALERT [8] Huang tells lawmakers Commerce Sec. Lutnick was his primary White House contact besides the president | https://www.bloomberg.com/news/articles/2026-12-05/nvidia-ceo-says-lutnick-one-of-his-primary-white-house-contacts | pub=2026-12-05T01:48:28Z
+2026-12-05 13:03:42 NEW 4 headlines
+2026-12-05 13:03:47 NOTE [7] Huang tells lawmakers Nvidia evaluates 50-100 deals a year, often personally involved | https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says | pub=2026-12-05T01:49:45Z
