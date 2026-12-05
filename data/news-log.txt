@@ -676,3 +676,13 @@
 2026-12-05 18:06:54 NEW 1 headlines
 2026-12-05 18:09:54 NEW 1 headlines
 2026-12-05 18:12:54 NEW 1 headlines
+2026-12-05 18:15:53 NEW 3 headlines
+2026-12-05 18:18:54 NEW 3 headlines
+2026-12-05 18:21:54 NEW 1 headlines
+2026-12-05 18:24:53 NEW 1 headlines
+2026-12-05 18:27:53 NEW 1 headlines
+2026-12-05 18:30:54 NEW 1 headlines
+2026-12-05 18:33:53 NEW 1 headlines
+2026-12-05 18:36:53 NEW 1 headlines
+2026-12-05 18:39:54 NEW 2 headlines
+2026-12-05 18:39:57 ALERT [8] Nvidia says it is reevaluating some Taiwan chip shipments for US law compliance amid scrutiny over China diversion | https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review | pub=2026-12-05T07:25:30Z
