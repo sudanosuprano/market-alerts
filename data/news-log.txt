@@ -1122,3 +1122,14 @@
 2026-12-07 08:51:45 NEW 2 headlines
 2026-12-07 08:54:45 NEW 4 headlines
 2026-12-07 08:54:50 NOTE [7] US F-16 downed by US aircraft over Strait of Hormuz; Pentagon drops 'friendly fire' label | https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html | pub=2026-12-06T21:51:50Z
+2026-12-07 08:57:45 NEW 1 headlines
+2026-12-07 09:00:44 NEW 2 headlines
+2026-12-07 09:03:44 NEW 2 headlines
+2026-12-07 09:06:43 NEW 1 headlines
+2026-12-07 09:09:44 NEW 1 headlines
+2026-12-07 09:12:44 NEW 1 headlines
+2026-12-07 09:15:43 NEW 1 headlines
+2026-12-07 09:18:44 NEW 1 headlines
+2026-12-07 09:21:44 NEW 1 headlines
+2026-12-07 09:24:44 NEW 1 headlines
+2026-12-07 09:27:44 NEW 2 headlines
