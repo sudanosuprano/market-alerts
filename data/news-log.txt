@@ -1117,3 +1117,8 @@
 2026-12-07 08:39:44 NEW 2 headlines
 2026-12-07 08:42:45 NEW 2 headlines
 2026-12-07 08:42:51 NOTE [7] DOJ's Blanche says no evidence Huang was a national security risk, breaking with senators | https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHVJZHo5X0xnX3hUWXNEWDUzcDV0YzMtbWg0NkN5V1FMc3JPQ2VCLWNXNWVwNG1GTWdza1dISkJzbmx2eDctU0ZsNUFaVndCMzRWR3k5TlJKaVJrYUowbVBiS3RlVVJneXRaMTBXV3NBNDRNbHhsSmxrQTVHdk9HNl9jWm9OTl80b0NvZmtaTE45bkdaX1RCVlRKTl9zREE?oc=5 | pub=2026-12-06T19:40:00Z
+2026-12-07 08:45:45 NEW 1 headlines
+2026-12-07 08:48:45 NEW 1 headlines
+2026-12-07 08:51:45 NEW 2 headlines
+2026-12-07 08:54:45 NEW 4 headlines
+2026-12-07 08:54:50 NOTE [7] US F-16 downed by US aircraft over Strait of Hormuz; Pentagon drops 'friendly fire' label | https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html | pub=2026-12-06T21:51:50Z
