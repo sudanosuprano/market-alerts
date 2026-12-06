@@ -1075,3 +1075,10 @@
 2026-12-07 05:36:46 NEW 2 headlines
 2026-12-07 06:00:44 NEW 1 headlines
 2026-12-07 06:00:48 ALERT [8] Trump demands a 'giant' Fed rate cut days before an expected hike, pressuring the Fed chair | https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUtZM21TTHk5QWptNThLc0xoeTUtUmJ0dXpQZWdHWWZrdkxwTEFnNVdmenptdGVFTUdIQTVOc29aX1pRYVc2bWN3eG9PUFN3OUYxNy1UZnktd1JYR0sydF9Na1l4emZhMENacWVodWdFWDIySjYxNGhCX2ltdElnWmpKVXlsbkVTNV8xdkJQRDZjTldzNWN1eTU5V0xQRWFoR2hCOFZjRk5WNjA?oc=5 | pub=2026-12-06T18:09:29Z
+2026-12-07 06:03:45 NEW 1 headlines
+2026-12-07 06:06:45 NEW 1 headlines
+2026-12-07 06:15:45 NEW 2 headlines
+2026-12-07 06:18:45 NEW 1 headlines
+2026-12-07 06:27:45 NEW 1 headlines
+2026-12-07 06:30:45 NEW 2 headlines
+2026-12-07 06:33:45 NEW 1 headlines
