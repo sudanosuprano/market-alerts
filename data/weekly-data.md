@@ -1,37 +1,46 @@
 # Market data pack: weekly
-Week of Mon 30 Nov 2026 (NY time)
-Generated Sun 29 Nov 7:10PM local (Australia/Sydney). Local times first, NY time in brackets.
+Week of Mon 7 Dec 2026 (NY time)
+Generated Sun 6 Dec 7:11PM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
-- Mon 30 Nov 12:05PM (Sun 8:05PM ET) **JPY** BOJ Gov Ueda Speaks
-- Tue 1 Dec 12:30AM (Mon 8:30AM ET) **CAD** GDP m/m | fcst -0.1% | prev 0.0%
-- Tue 1 Dec 7:15PM (Tue 3:15AM ET) **AUD** RBA Gov Bullock Speaks
-- Wed 2 Dec 11:30AM (Tue 7:30PM ET) **AUD** GDP q/q | fcst 0.5% | prev 0.4%
-- Wed 2 Dec 6:30PM (Wed 2:30AM ET) **CHF** CPI m/m | fcst -0.3% | prev 0.2%
-- Sat 5 Dec 12:30AM (Fri 8:30AM ET) **CAD** Employment Change | fcst 20.3K | prev -4.7K
-- Sat 5 Dec 12:30AM (Fri 8:30AM ET) **CAD** Unemployment Rate | fcst 6.7% | prev 6.7%
-- Sat 5 Dec 12:30AM (Fri 8:30AM ET) **USD** Average Hourly Earnings m/m | fcst 0.3% | prev 0.4%
-- Sat 5 Dec 12:30AM (Fri 8:30AM ET) **USD** Non-Farm Employment Change | fcst 92K | prev 165K
-- Sat 5 Dec 12:30AM (Fri 8:30AM ET) **USD** Unemployment Rate | fcst 4.1% | prev 4.1%
+- Tue 8 Dec 12:30AM (Mon 8:30AM ET) **EUR** ECB President-Designate Hernandez de Cos Speaks
+- Tue 8 Dec 2:30PM (Mon 10:30PM ET) **AUD** Cash Rate | fcst 4.85% | prev 4.85%
+- Tue 8 Dec 2:30PM (Mon 10:30PM ET) **AUD** RBA Rate Statement
+- Tue 8 Dec 3:30PM (Mon 11:30PM ET) **AUD** RBA Press Conference
+- Wed 9 Dec 12:00PM (Tue 8:00PM ET) **NZD** Official Cash Rate | fcst 3.00% | prev 2.75%
+- Wed 9 Dec 12:00PM (Tue 8:00PM ET) **NZD** RBNZ Monetary Policy Statement
+- Wed 9 Dec 12:00PM (Tue 8:00PM ET) **NZD** RBNZ Rate Statement
+- Wed 9 Dec 1:00PM (Tue 9:00PM ET) **NZD** RBNZ Press Conference
+- Thu 10 Dec 1:45AM (Wed 9:45AM ET) **CAD** BOC Rate Statement
+- Thu 10 Dec 1:45AM (Wed 9:45AM ET) **CAD** Overnight Rate | fcst 2.75% | prev 2.50%
+- Thu 10 Dec 2:30AM (Wed 10:30AM ET) **CAD** BOC Press Conference
+- Thu 10 Dec 6:00AM (Wed 2:00PM ET) **USD** FOMC Statement
+- Thu 10 Dec 6:00AM (Wed 2:00PM ET) **USD** Federal Funds Rate | fcst 4.25% | prev 4.00%
+- Thu 10 Dec 6:00AM (Wed 2:00PM ET) **USD** FOMC Economic Projections
+- Thu 10 Dec 6:30AM (Wed 2:30PM ET) **USD** FOMC Press Conference
+- Thu 10 Dec 7:30PM (Thu 3:30AM ET) **CHF** SNB Monetary Policy Assessment
+- Thu 10 Dec 7:30PM (Thu 3:30AM ET) **CHF** SNB Policy Rate | fcst 0.00% | prev 0.00%
+- Thu 10 Dec 8:00PM (Thu 4:00AM ET) **CHF** SNB Press Conference
+- Fri 11 Dec 12:30AM (Thu 8:30AM ET) **USD** CPI y/y | fcst 3.7% | prev 3.7%
+- Fri 11 Dec 12:30AM (Thu 8:30AM ET) **USD** Core CPI m/m | fcst 0.2% | prev 0.3%
+- Fri 11 Dec 12:30AM (Thu 8:30AM ET) **USD** Core CPI y/y | fcst 2.9% | prev 2.6%
+- Fri 11 Dec 12:30AM (Thu 8:30AM ET) **USD** CPI m/m | fcst -0.1% | prev 0.4%
+- Fri 11 Dec 6:00PM (Fri 2:00AM ET) **GBP** GDP m/m | fcst 0.1% | prev 0.2%
 
 USD orange folder (medium), for reference:
-- Wed 2 Dec 2:00AM (Tue 10:00AM ET) ISM Manufacturing PMI
-- Wed 2 Dec 2:00AM (Tue 10:00AM ET) JOLTS Job Openings
-- Fri 4 Dec 2:00AM (Thu 10:00AM ET) ISM Services PMI
-- Sat 5 Dec 2:00AM (Fri 10:00AM ET) Prelim UoM Consumer Sentiment
-- Sat 5 Dec 2:00AM (Fri 10:00AM ET) Prelim UoM Inflation Expectations
+- Sat 12 Dec 6:00AM (Fri 2:00PM ET) FOMC Member Waller Speaks
 
 ## Earnings (market cap >= $50 B)
 MAG7 = Magnificent 7. NQ = other Nasdaq-100 heavyweights. Others are any company worth $50B+.
-- Mon 30 Nov NY: none
-- Tue 1 Dec NY: **NQ** MRVL (after close, $115B), BHP (time TBC, $179B)
-- Wed 2 Dec NY: **NQ** CRM (after close, $162B), BMO (before open, $111B), BNS (before open, $104B), SNOW (after close, $94B)
-- Thu 3 Dec NY: RY (before open, $261B), TD (before open, $190B), CM (before open, $95B)
-- Fri 4 Dec NY: none
-- Coming up (next 9 weeks, Mag 7 only; may be estimated dates): none scheduled yet
+- Mon 7 Dec NY: none
+- Tue 8 Dec NY: **NQ** SNPS (after close, $82B), BHP (time TBC, $192B), AZO (before open, $51B)
+- Wed 9 Dec NY: **NQ** AVGO (after close, $1643B), **NQ** ADBE (after close, $85B)
+- Thu 10 Dec NY: **NQ** COST (after close, $485B)
+- Fri 11 Dec NY: none
+- Coming up (next 9 weeks, Mag 7 only; may be estimated dates): MSFT Wed 27 Jan, TSLA Wed 27 Jan, META Wed 27 Jan
 
 ## Options expiry (OPEX)
-No monthly OPEX this window (0DTE/weekly options still expire daily).
+- Thu 10 Dec: **ES/NQ ROLL DATE** - volume moves to the next quarterly contract (check your MNQ contract month)
 Next monthly OPEX: Fri 18 Dec 2026 (QUAD WITCHING)
 Next ES/NQ roll date: Thu 10 Dec 2026
 
