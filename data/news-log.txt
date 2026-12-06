@@ -1003,3 +1003,8 @@
 2026-12-07 01:30:14 NEW 2 headlines
 2026-12-07 01:33:14 NEW 1 headlines
 2026-12-07 01:33:17 NOTE [7] Hill Republicans angry at Trump over thwarting hemp ban; could shut government over it | https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmMyYkN5MXRyT1dYQnRyRlAtNXpvbWFvVVFmclJkZHZoamhySFBSSDUwX2lqNnpxdEI2VXJwd0x4UXJpWFZOTnpEQTk2dThkWGJGOFhOUnlMUWg2eGNnOURFNHdRTnJSa3hESG9EUjUwVVo3OUlTZGtadkVLUGlEeHpR?oc=5 | pub=2026-12-06T12:00:00Z
+2026-12-07 01:36:14 NEW 2 headlines
+2026-12-07 01:39:15 NEW 2 headlines
+2026-12-07 01:42:14 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-07 01:42:14 NEW 1 headlines
+2026-12-07 01:42:18 ALERT [8] DOJ's Blanche: no evidence Nvidia or CEO Huang committed crimes | https://www.bloomberg.com/news/articles/2026-12-06/doj-s-blanche-says-no-evidence-huang-nvidia-committed-crimes | pub=2026-12-06T14:19:45Z
