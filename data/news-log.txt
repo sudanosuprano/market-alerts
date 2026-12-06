@@ -981,3 +981,13 @@
 2026-12-07 00:33:17 NEW 1 headlines
 2026-12-07 00:36:16 NEW 2 headlines
 2026-12-07 00:36:20 ALERT [8] Sen. Rounds wants answers on an 18-month Commerce delay in probe of Nvidia chip diversion | https://www.bloomberg.com/news/videos/2026-12-06/congress-examines-gaps-in-nvidia-chip-oversight-video | pub=2026-12-06T13:31:28Z
+2026-12-07 00:39:15 NEW 2 headlines
+2026-12-07 00:42:15 NEW 1 headlines
+2026-12-07 00:45:15 NEW 2 headlines
+2026-12-07 00:48:15 NEW 1 headlines
+2026-12-07 00:51:15 NEW 1 headlines
+2026-12-07 00:54:15 NEW 1 headlines
+2026-12-07 00:57:14 NEW 1 headlines
+2026-12-07 01:00:15 NEW 3 headlines
+2026-12-07 01:03:15 NEW 2 headlines
+2026-12-07 01:03:20 NOTE [7] Hill Republicans furious at Trump over thwarting hemp ban; they could shut down government over it | https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmMyYkN5MXRyT1dYQnRyRlAtNXpvbWFvVVFmclJkZHZoamhySFBSSDUwX2lqNnpxdEI2VXJwd0x4UXJpWFZOTnpEQTk2dThkWGJGOFhOUnlMUWg2eGNnOURFNHdRTnJSa3hESG9EUjUwVVo3OUlTZGtadkVLUGlEeHpR?oc=5 | pub=2026-12-06T12:00:00Z
