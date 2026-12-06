@@ -1022,3 +1022,6 @@
 2026-12-07 02:33:15 NEW 1 headlines
 2026-12-07 02:48:15 NEW 2 headlines
 2026-12-07 02:48:22 NOTE [7] Republican Sen. Cramer voices serious national security concerns about Nvidia CEO Huang | https://www.bloomberg.com/news/videos/2026-12-06/nvidia-ceo-faces-bipartisan-scrutiny-over-china-video | pub=2026-12-06T15:41:01Z
+2026-12-07 02:54:16 NEW 2 headlines
+2026-12-07 03:03:15 NEW 3 headlines
+2026-12-07 03:03:21 NOTE [7] Crypto rout erases ~$200B as encryption fears hit markets (Axios) | https://news.google.com/rss/articles/CBMifEFVX3lxTE44ajg3eXhWRVNBYmNLWlB6Ul85UTNjdHMwMUIwR3hEMTBiSlVvVEVDX1dsRHY5bXA5d2FXYk9aM1g2c0lDdER2R1lvT1VfNkYzR2dvUEZfSnY1bVpLZzB0anJ6dXBUOW9mWDVXNkYxNkl6SG1Lay1EU2tOdDI?oc=5 | pub=2026-12-06T14:04:49Z
