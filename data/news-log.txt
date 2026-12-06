@@ -991,3 +991,7 @@
 2026-12-07 01:00:15 NEW 3 headlines
 2026-12-07 01:03:15 NEW 2 headlines
 2026-12-07 01:03:20 NOTE [7] Hill Republicans furious at Trump over thwarting hemp ban; they could shut down government over it | https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmMyYkN5MXRyT1dYQnRyRlAtNXpvbWFvVVFmclJkZHZoamhySFBSSDUwX2lqNnpxdEI2VXJwd0x4UXJpWFZOTnpEQTk2dThkWGJGOFhOUnlMUWg2eGNnOURFNHdRTnJSa3hESG9EUjUwVVo3OUlTZGtadkVLUGlEeHpR?oc=5 | pub=2026-12-06T12:00:00Z
+2026-12-07 01:06:15 NEW 2 headlines
+2026-12-07 01:09:15 NEW 2 headlines
+2026-12-07 01:12:15 NEW 1 headlines
+2026-12-07 01:12:18 NOTE [7] Hill Republicans threaten government shutdown over Trump's push to thwart hemp ban | https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmMyYkN5MXRyT1dYQnRyRlAtNXpvbWFvVVFmclJkZHZoamhySFBSSDUwX2lqNnpxdEI2VXJwd0x4UXJpWFZOTnpEQTk2dThkWGJGOFhOUnlMUWg2eGNnOURFNHdRTnJSa3hESG9EUjUwVVo3OUlTZGtadkVLUGlEeHpR?oc=5 | pub=2026-12-06T12:00:00Z
