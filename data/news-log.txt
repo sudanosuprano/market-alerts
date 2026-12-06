@@ -977,3 +977,7 @@
 2026-12-07 00:03:15 NEW 2 headlines
 2026-12-07 00:12:15 NEW 1 headlines
 2026-12-07 00:21:15 NEW 1 headlines
+2026-12-07 00:30:15 NEW 1 headlines
+2026-12-07 00:33:17 NEW 1 headlines
+2026-12-07 00:36:16 NEW 2 headlines
+2026-12-07 00:36:20 ALERT [8] Sen. Rounds wants answers on an 18-month Commerce delay in probe of Nvidia chip diversion | https://www.bloomberg.com/news/videos/2026-12-06/congress-examines-gaps-in-nvidia-chip-oversight-video | pub=2026-12-06T13:31:28Z
