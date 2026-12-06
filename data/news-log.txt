@@ -1025,3 +1025,8 @@
 2026-12-07 02:54:16 NEW 2 headlines
 2026-12-07 03:03:15 NEW 3 headlines
 2026-12-07 03:03:21 NOTE [7] Crypto rout erases ~$200B as encryption fears hit markets (Axios) | https://news.google.com/rss/articles/CBMifEFVX3lxTE44ajg3eXhWRVNBYmNLWlB6Ul85UTNjdHMwMUIwR3hEMTBiSlVvVEVDX1dsRHY5bXA5d2FXYk9aM1g2c0lDdER2R1lvT1VfNkYzR2dvUEZfSnY1bVpLZzB0anJ6dXBUOW9mWDVXNkYxNkl6SG1Lay1EU2tOdDI?oc=5 | pub=2026-12-06T14:04:49Z
+2026-12-07 03:12:15 NEW 1 headlines
+2026-12-07 03:15:17 NEW 1 headlines
+2026-12-07 03:24:16 NEW 1 headlines
+2026-12-07 03:27:25 NEW 1 headlines
+2026-12-07 03:27:29 NOTE [7] Trump pushes for a 'giant' Fed rate cut ahead of a meeting where a hike is expected | https://www.bloomberg.com/news/articles/2026-12-06/trump-demands-fed-make-giant-rate-cut-ahead-of-expected-hike | pub=2026-12-06T16:14:51Z
