@@ -1030,3 +1030,8 @@
 2026-12-07 03:24:16 NEW 1 headlines
 2026-12-07 03:27:25 NEW 1 headlines
 2026-12-07 03:27:29 NOTE [7] Trump pushes for a 'giant' Fed rate cut ahead of a meeting where a hike is expected | https://www.bloomberg.com/news/articles/2026-12-06/trump-demands-fed-make-giant-rate-cut-ahead-of-expected-hike | pub=2026-12-06T16:14:51Z
+2026-12-07 03:30:16 NEW 2 headlines
+2026-12-07 03:33:16 NEW 2 headlines
+2026-12-07 03:36:16 NEW 1 headlines
+2026-12-07 03:45:16 NEW 2 headlines
+2026-12-07 03:45:22 ALERT [8] GOP lawmakers press Commerce Sec. Lutnick to answer on China chip export controls | https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html | pub=2026-12-06T16:41:42Z
