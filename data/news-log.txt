@@ -908,3 +908,6 @@
 2026-12-06 17:17:25 NEW 2 headlines
 2026-12-06 17:38:24 NEW 1 headlines
 2026-12-06 18:05:26 NEW 1 headlines
+2026-12-06 18:59:54 NEW 1 headlines
+2026-12-06 19:08:54 NEW 1 headlines
+2026-12-06 19:15:00 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
