@@ -1,6 +1,6 @@
 # Market data pack: weekly
 Week of Mon 7 Dec 2026 (NY time)
-Generated Sun 6 Dec 10:55PM local (Australia/Sydney). Local times first, NY time in brackets.
+Generated Mon 7 Dec 12:07AM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
 - Tue 8 Dec 12:30AM (Mon 8:30AM ET) **EUR** ECB President-Designate Hernandez de Cos Speaks
