@@ -1018,3 +1018,7 @@
 2026-12-07 02:03:17 NEW 2 headlines
 2026-12-07 02:06:15 NEW 1 headlines
 2026-12-07 02:18:15 NEW 2 headlines
+2026-12-07 02:30:14 NEW 2 headlines
+2026-12-07 02:33:15 NEW 1 headlines
+2026-12-07 02:48:15 NEW 2 headlines
+2026-12-07 02:48:22 NOTE [7] Republican Sen. Cramer voices serious national security concerns about Nvidia CEO Huang | https://www.bloomberg.com/news/videos/2026-12-06/nvidia-ceo-faces-bipartisan-scrutiny-over-china-video | pub=2026-12-06T15:41:01Z
