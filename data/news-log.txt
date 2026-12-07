@@ -1505,3 +1505,7 @@
 2026-12-08 05:53:04 NEW 3 headlines
 2026-12-08 05:56:03 NEW 2 headlines
 2026-12-08 05:56:06 NOTE [7] Indiana bank with nearly $6B in assets collapses from apartment-building loan losses | https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main | pub=2026-12-07T16:04:00Z
+2026-12-08 05:59:04 NEW 1 headlines
+2026-12-08 06:02:03 NEW 3 headlines
+2026-12-08 06:02:10 NOTE [7] Indiana bank with ~$6B in assets collapses on apartment-loan losses | https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main | pub=2026-12-07T16:04:00Z
+2026-12-08 06:02:10 ALERT [8] Trump threatens troop moves, Ukraine aid cuts if government funding lapses by week's end | https://www.bloomberg.com/news/articles/2026-12-07/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down | pub=2026-12-07T18:52:58Z
