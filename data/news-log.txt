@@ -1339,3 +1339,7 @@
 2026-12-07 23:22:42 NEW 3 headlines
 2026-12-07 23:25:41 NEW 4 headlines
 2026-12-07 23:25:47 NOTE [7] Tesla stock slides as Tesla and SpaceX call off merger talks | https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories | pub=2026-12-07T12:11:00Z
+2026-12-07 23:28:42 NEW 2 headlines
+2026-12-07 23:31:42 NEW 5 headlines
+2026-12-07 23:34:42 NEW 4 headlines
+2026-12-07 23:34:48 NOTE [7] Tesla and SpaceX call off merger talks over valuation deadlock; TSLA slides | https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories | pub=2026-12-07T12:11:00Z
