@@ -1,25 +1,74 @@
 {
-  "generated": "2026-12-06T21:39:13.2594154+00:00",
+  "generated": "2026-12-07T21:48:35.1876264+00:00",
   "mode": "daily",
-  "title": "Trading day Mon 7 Dec (NY): Mon 7 Dec 10:00AM to Tue 8 Dec 9:00AM Sydney time",
+  "title": "Trading day Tue 8 Dec (NY): Tue 8 Dec 10:00AM to Wed 9 Dec 9:00AM Sydney time",
   "days": [
-    "2026-12-07"
+    "2026-12-08"
   ],
   "events": [
     {
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "impact": "High",
-      "country": "EUR",
-      "title": "ECB President-Designate Hernandez de Cos Speaks",
+      "country": "AUD",
+      "title": "Cash Rate",
+      "forecast": "4.85%",
+      "previous": "4.85%",
+      "session": "Asia",
+      "local": "Tue 2:30PM",
+      "ny": "Mon 10:30PM ET",
+      "sort": 1796700600
+    },
+    {
+      "day": "2026-12-08",
+      "impact": "High",
+      "country": "AUD",
+      "title": "RBA Rate Statement",
       "forecast": "",
       "previous": "",
-      "session": "NY open",
-      "local": "Tue 12:30AM",
-      "ny": "Mon 8:30AM ET",
-      "sort": 1796650200
+      "session": "Asia",
+      "local": "Tue 2:30PM",
+      "ny": "Mon 10:30PM ET",
+      "sort": 1796700600
+    },
+    {
+      "day": "2026-12-08",
+      "impact": "High",
+      "country": "AUD",
+      "title": "RBA Press Conference",
+      "forecast": "",
+      "previous": "",
+      "session": "Asia",
+      "local": "Tue 3:30PM",
+      "ny": "Mon 11:30PM ET",
+      "sort": 1796704200
     }
   ],
-  "earnings": [],
+  "earnings": [
+    {
+      "day": "2026-12-08",
+      "symbol": "BHP",
+      "name": "BHP Group Limited",
+      "capB": 193.0,
+      "time": "TBC",
+      "tag": ""
+    },
+    {
+      "day": "2026-12-08",
+      "symbol": "SNPS",
+      "name": "Synopsys, Inc.",
+      "capB": 78.0,
+      "time": "AMC",
+      "tag": "NQ"
+    },
+    {
+      "day": "2026-12-08",
+      "symbol": "AZO",
+      "name": "AutoZone, Inc.",
+      "capB": 51.0,
+      "time": "BMO",
+      "tag": ""
+    }
+  ],
   "opex": [],
   "holidays": [],
   "mag7Ahead": [],

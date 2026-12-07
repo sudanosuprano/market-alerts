@@ -1,14 +1,16 @@
 # Market data pack: daily
-Trading day Mon 7 Dec (NY): Mon 7 Dec 10:00AM to Tue 8 Dec 9:00AM Sydney time
-Generated Mon 7 Dec 8:39AM local (Australia/Sydney). Local times first, NY time in brackets.
+Trading day Tue 8 Dec (NY): Tue 8 Dec 10:00AM to Wed 9 Dec 9:00AM Sydney time
+Generated Tue 8 Dec 8:48AM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
-- Tue 8 Dec 12:30AM (Mon 8:30AM ET) **EUR** ECB President-Designate Hernandez de Cos Speaks
+- Tue 8 Dec 2:30PM (Mon 10:30PM ET) **AUD** Cash Rate | fcst 4.85% | prev 4.85%
+- Tue 8 Dec 2:30PM (Mon 10:30PM ET) **AUD** RBA Rate Statement
+- Tue 8 Dec 3:30PM (Mon 11:30PM ET) **AUD** RBA Press Conference
 
 ## Earnings (market cap >= $50 B)
 MAG7 = Magnificent 7. NQ = other Nasdaq-100 heavyweights. Others are any company worth $50B+.
-- Reported after close Fri 4 Dec NY (moves Asia + the open): none
-- Mon 7 Dec NY: none
+- Reported after close Mon 7 Dec NY (moves Asia + the open): none
+- Tue 8 Dec NY: **NQ** SNPS (after close, $78B), BHP (time TBC, $193B), AZO (before open, $51B)
 
 ## Options expiry (OPEX)
 No monthly OPEX this window (0DTE/weekly options still expire daily).
