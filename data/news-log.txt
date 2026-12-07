@@ -1459,3 +1459,9 @@
 2026-12-08 04:16:41 NEW 17 headlines
 2026-12-08 04:19:41 NEW 14 headlines
 2026-12-08 04:22:42 NEW 15 headlines
+2026-12-08 04:26:05 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-08 04:26:05 NEW 11 headlines
+2026-12-08 04:29:03 NEW 5 headlines
+2026-12-08 04:32:03 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-08 04:32:03 NEW 4 headlines
+2026-12-08 04:32:09 NOTE [7] Indiana bank with ~$6B assets collapses over apartment-loan exposure | https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main | pub=2026-12-07T16:04:00Z
