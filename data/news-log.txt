@@ -1221,3 +1221,6 @@
 2026-12-07 15:46:08 NEW 1 headlines
 2026-12-07 15:55:08 NEW 1 headlines
 2026-12-07 15:58:08 NEW 1 headlines
+2026-12-07 16:04:08 NEW 2 headlines
+2026-12-07 16:07:08 NEW 8 headlines
+2026-12-07 16:07:14 ALERT [8] OIL: Spate of tanker attacks near Fujairah threatens Gulf crude exports | https://www.bloomberg.com/news/articles/2026-12-07/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade | pub=2026-12-07T04:57:55Z
