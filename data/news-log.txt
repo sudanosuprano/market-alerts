@@ -1323,3 +1323,7 @@
 2026-12-07 22:55:44 NEW 1 headlines
 2026-12-07 22:58:44 NEW 3 headlines
 2026-12-07 22:58:49 NOTE [7] Tesla ends talks to combine with SpaceX; committees couldn't agree on terms | https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms | pub=2026-12-07T11:55:22Z
+2026-12-07 23:01:43 NEW 3 headlines
+2026-12-07 23:04:43 NEW 6 headlines
+2026-12-07 23:04:50 NOTE [7] SpaceX and Tesla terminate merger talks | https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html | pub=2026-12-07T12:01:58Z
+2026-12-07 23:04:50 ALERT [8] Huang admits 'leakages' of banned chips to China have occurred | https://www.bloomberg.com/news/newsletters/2026-12-07/nvidia-feels-heat-to-take-chip-compliance-seriously | pub=2026-12-07T12:02:01Z
