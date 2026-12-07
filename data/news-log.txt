@@ -1232,3 +1232,9 @@
 2026-12-07 16:34:08 NEW 1 headlines
 2026-12-07 16:37:09 NEW 2 headlines
 2026-12-07 16:40:09 NEW 1 headlines
+2026-12-07 16:43:09 NEW 1 headlines
+2026-12-07 16:46:08 NEW 2 headlines
+2026-12-07 16:49:08 NEW 1 headlines
+2026-12-07 16:52:08 NEW 1 headlines
+2026-12-07 16:55:08 NEW 3 headlines
+2026-12-07 16:55:13 ALERT [8] Sen. Cotton pledges to push Nvidia probe even if it implicates Trump administration | https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbEdwZTEwLWNCZmQyc09YRVZueWR2bThBNUtFOXpOQnhvaGdEU2JHR20za1NvZ1Zmc0o3MTNKNnBkb1FDd3pZRjJjb0lrWWVaSlZmQXdlOUFyUHItYlpnTWoxRVhqcU50bU1maTZLaFNHM2lrU3l6ekV3Skw2azdKZnVQYVhmS1ZHSGpnMWZ4bkNFRUNic2psdHV5Q1o4aTRBMTEwSjc5Sld4QnFlbkhMR1oxYnZaSnlVVkZNdGtxeWM0Y3M?oc=5 | pub=2026-12-07T03:18:00Z
