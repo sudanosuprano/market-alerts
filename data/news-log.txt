@@ -1356,3 +1356,10 @@
 2026-12-07 23:49:48 NOTE [7] Tesla and SpaceX end merger talks over valuation deadlock; TSLA dives | https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5 | pub=2026-12-07T11:55:22Z
 2026-12-07 23:52:40 NEW 4 headlines
 2026-12-07 23:52:45 ALERT [8] Tesla and SpaceX call off merger talks, the largest deal of all time; TSLA slides | https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories | pub=2026-12-07T12:11:00Z
+2026-12-07 23:55:40 NEW 2 headlines
+2026-12-07 23:58:40 NEW 3 headlines
+2026-12-08 00:01:40 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-08 00:01:40 NEW 2 headlines
+2026-12-08 00:04:41 NEW 3 headlines
+2026-12-08 00:07:41 NEW 4 headlines
+2026-12-08 00:07:48 NOTE [7] OIL: Two sanctioned Iran-linked gas tankers hit in Gulf of Oman as US tightens blockade | https://www.bloomberg.com/news/articles/2026-12-07/iran-linked-gas-tankers-struck-as-us-steps-up-blockade-pressure | pub=2026-12-07T12:57:30Z
