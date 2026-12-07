@@ -1369,3 +1369,13 @@
 2026-12-08 00:19:41 NEW 5 headlines
 2026-12-08 00:22:42 NEW 2 headlines
 2026-12-08 00:22:47 ALERT [8] Huang faces more House Intelligence hearings this week; EU to launch tariff measures | https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-brief-12-07-2026-video | pub=2026-12-07T13:04:57Z
+2026-12-08 00:25:42 NEW 3 headlines
+2026-12-08 00:28:42 NEW 2 headlines
+2026-12-08 00:31:42 NEW 1 headlines
+2026-12-08 00:34:43 NEW 7 headlines
+2026-12-08 00:37:43 NEW 3 headlines
+2026-12-08 00:40:43 NEW 4 headlines
+2026-12-08 00:43:44 NEW 3 headlines
+2026-12-08 00:46:43 NEW 2 headlines
+2026-12-08 00:49:43 NEW 5 headlines
+2026-12-08 00:52:43 NEW 5 headlines
