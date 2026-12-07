@@ -5,7 +5,7 @@
     "time": "time-not-supplied",
     "symbol": "DJCO",
     "name": "Daily Journal Corp. (S.C.)",
-    "marketCap": "$697,546,880",
+    "marketCap": "$707,661,060",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -16,7 +16,7 @@
     "time": "time-not-supplied",
     "symbol": "IH",
     "name": "iHuman Inc.",
-    "marketCap": "$45,746,012",
+    "marketCap": "$48,904,784",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -27,7 +27,7 @@
     "time": "time-not-supplied",
     "symbol": "EZGO",
     "name": "EZGO Technologies Ltd.",
-    "marketCap": "$22,453,010",
+    "marketCap": "$24,032,404",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -38,7 +38,7 @@
     "time": "time-not-supplied",
     "symbol": "CVM",
     "name": "Cel-Sci Corporation",
-    "marketCap": "$22,338,012",
+    "marketCap": "$21,106,784",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -49,18 +49,7 @@
     "time": "time-not-supplied",
     "symbol": "AURE",
     "name": "Aurelion Inc. ",
-    "marketCap": "$21,492,028",
-    "fiscalQuarterEnding": "Sep/2026",
-    "epsForecast": "",
-    "noOfEsts": "N/A"
-  },
-  {
-    "lastYearRptDt": "N/A",
-    "lastYearEPS": "N/A",
-    "time": "time-not-supplied",
-    "symbol": "CETX",
-    "name": "Cemtrex Inc.",
-    "marketCap": "$2,264,339",
+    "marketCap": "$18,025,572",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -71,7 +60,18 @@
     "time": "time-not-supplied",
     "symbol": "DFSC",
     "name": "DEFSEC Technologies Inc.",
-    "marketCap": "$1,984,730",
+    "marketCap": "$2,043,067",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "N/A"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "N/A",
+    "time": "time-not-supplied",
+    "symbol": "CETX",
+    "name": "Cemtrex Inc.",
+    "marketCap": "$1,464,103",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
