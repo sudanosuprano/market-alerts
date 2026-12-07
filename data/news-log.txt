@@ -1559,3 +1559,5 @@
 2026-12-08 08:05:00 NEW 3 headlines
 2026-12-08 08:07:59 NEW 6 headlines
 2026-12-08 08:08:04 ALERT [8] Nvidia GC Tim Teter left lawmakers with more questions on export compliance, transcript shows | https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows | pub=2026-12-07T21:02:21Z
+2026-12-08 08:11:00 NEW 5 headlines
+2026-12-08 08:11:11 NOTE [7] Vance leaves open talking to lawmakers about Nvidia CEO Huang | https://news.google.com/rss/articles/CBMihAFBVV95cUxQblQxd091WGNVczh5V1VTTUJkbm5LRjlmQW05T2t0WkRFbmJ3dUJCVGtubnp2UzN4WldORlZlYzFYSDdsbzJjYUtTaFJxUElJR1hFUUhuZGdROTNXMmJRbWt1VHhlUlRmYlFtS1V6Y19IWVNqZy1UVDBKSG1Tbjk4LWRPNFM?oc=5 | pub=2026-12-07T20:04:00Z
