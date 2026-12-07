@@ -1294,3 +1294,15 @@
 2026-12-07 21:40:29 NEW 2 headlines
 2026-12-07 21:43:29 NEW 3 headlines
 2026-12-07 21:43:36 NOTE [7] Citi cuts Nvidia price target 20% on governance worries and AI chip curbs | https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWE93X2lYeFhOVWdKWnFuRzJLOG9nUUVqLUU4TUhQUWoxNnJXOFNKdDlHZmZzMERtaTNocjBuclZISElJaTVWREZMZ2VxM3BfcnFmT2FHbjNCTk93Q3IwZWx5NWZyQ3l0TjhQSmwwN0NMa25tR3luck4zZm9sOHh2T0Qxa1UyNmUySUdDcEVVQS1zV3hBc0ktSGVQSkVJSm43MkxzMHd2RVhnaHc5LWUzTm0yYmtNNWhGN1d1Y2RlYWlaNjJhTE9mdXJIc3A3U1lDSlpCRWNpWFYtNlpPTzFhRXVNTm0?oc=5 | pub=2026-12-07T09:56:12Z
+2026-12-07 21:46:28 NEW 4 headlines
+2026-12-07 21:49:29 NEW 5 headlines
+2026-12-07 21:52:29 NEW 3 headlines
+2026-12-07 21:55:29 NEW 3 headlines
+2026-12-07 21:58:28 NEW 3 headlines
+2026-12-07 22:01:29 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-07 22:01:29 NEW 3 headlines
+2026-12-07 22:04:28 NEW 3 headlines
+2026-12-07 22:07:28 NEW 1 headlines
+2026-12-07 22:10:28 NEW 3 headlines
+2026-12-07 22:13:29 NEW 2 headlines
+2026-12-07 22:13:33 NOTE [7] China tested a space weapon that can intercept missiles from orbit, US official says | https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html | pub=2026-12-07T11:08:31Z
