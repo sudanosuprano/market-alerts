@@ -1561,3 +1561,13 @@
 2026-12-08 08:08:04 ALERT [8] Nvidia GC Tim Teter left lawmakers with more questions on export compliance, transcript shows | https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows | pub=2026-12-07T21:02:21Z
 2026-12-08 08:11:00 NEW 5 headlines
 2026-12-08 08:11:11 NOTE [7] Vance leaves open talking to lawmakers about Nvidia CEO Huang | https://news.google.com/rss/articles/CBMihAFBVV95cUxQblQxd091WGNVczh5V1VTTUJkbm5LRjlmQW05T2t0WkRFbmJ3dUJCVGtubnp2UzN4WldORlZlYzFYSDdsbzJjYUtTaFJxUElJR1hFUUhuZGdROTNXMmJRbWt1VHhlUlRmYlFtS1V6Y19IWVNqZy1UVDBKSG1Tbjk4LWRPNFM?oc=5 | pub=2026-12-07T20:04:00Z
+2026-12-08 08:14:00 NEW 7 headlines
+2026-12-08 08:16:59 NEW 4 headlines
+2026-12-08 08:20:00 NEW 5 headlines
+2026-12-08 08:23:00 NEW 4 headlines
+2026-12-08 08:26:00 NEW 2 headlines
+2026-12-08 08:29:00 NEW 6 headlines
+2026-12-08 08:32:00 NEW 6 headlines
+2026-12-08 08:35:00 NEW 4 headlines
+2026-12-08 08:38:01 NEW 4 headlines
+2026-12-08 08:38:06 NOTE [7] Treasury yields steady ahead of an expected Fed rate hike this week | https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_markets_main | pub=2026-12-07T19:27:00Z
