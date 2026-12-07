@@ -1395,3 +1395,14 @@
 2026-12-08 01:34:50 ALERT [9] Nvidia shares fall 7% after delay to quarterly report | https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1 | pub=2026-12-07T14:32:01Z
 2026-12-08 01:37:43 NEW 6 headlines
 2026-12-08 01:37:51 ALERT [8] NYT: How Jensen Huang avoids taxes on billions in Nvidia shares | https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html | pub=2026-12-07T14:29:38Z
+2026-12-08 01:40:44 NEW 7 headlines
+2026-12-08 01:43:44 NEW 5 headlines
+2026-12-08 01:46:44 NEW 5 headlines
+2026-12-08 01:49:44 NEW 7 headlines
+2026-12-08 01:52:44 NEW 6 headlines
+2026-12-08 01:55:44 NEW 7 headlines
+2026-12-08 01:58:43 NEW 4 headlines
+2026-12-08 02:01:44 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-08 02:01:44 NEW 5 headlines
+2026-12-08 02:04:43 NEW 6 headlines
+2026-12-08 02:04:53 NOTE [7] Senate Republican: 'Something went badly wrong' at Lutnick's Commerce Dept on Nvidia | https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbTNpRkJlSFdOc3g0NGNuZFVVUVFUQWFidzhueEhxWlFNRXMwUE9HVXd1OU1ldmI1N0FvYnFmTkZUNi1TbDhRY1JiMGFZNklqMktFajFiZDNHYVRtU2NEWWJSTFhNQl9ENm1MdDN0VktGb3ByS09xckZTTG4tOG5xN2U1ME1zbzduTVdEU25NRzFqTzE2ZUh0SUpLdWdaN0ExN29FOU5QMGLSAa4BQVVfeXFMTy1QaWRDQ3EwTnQ5aTU2VU56MlpGN2lWdG9XVWp1Q2ZnT2MwY3lKVXAtbm4tRHJwS1BGWjVlVXBzdVJyMzItVTBJUE1TcjZrMFhPUUt6b09mU0w2bXRCbVoxd0xCSjRSSllfdGRTU2owcnVpdG54MWFXVHdSQks2WjJTOUpleEJXRjJGZmxVSEJiTDc2OGRNTUszQmZDUTRfZ1lETnYzakRWbm1CUUt3?oc=5 | pub=2026-12-07T13:23:00Z
