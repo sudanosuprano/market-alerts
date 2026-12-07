@@ -1473,3 +1473,8 @@
 2026-12-08 04:47:02 NEW 4 headlines
 2026-12-08 04:50:03 NEW 2 headlines
 2026-12-08 04:50:08 NOTE [7] Indiana bank with ~$6B assets collapses over heavy apartment-building loan exposure | https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main | pub=2026-12-07T16:04:00Z
+2026-12-08 04:53:02 NEW 3 headlines
+2026-12-08 04:56:02 NEW 5 headlines
+2026-12-08 04:59:02 NEW 4 headlines
+2026-12-08 05:02:03 NEW 4 headlines
+2026-12-08 05:02:08 NOTE [7] Indiana bank (~$6B assets) collapses on troubled apartment-building loan exposure | https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main | pub=2026-12-07T16:04:00Z
