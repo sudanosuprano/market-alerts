@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-04T06:44:37",
-    "score": 8,
-    "headline": "WSJ: OpenAI trailing internal Q4 revenue goal; global AI stocks slump"
-  },
-  {
     "time": "2026-12-04T08:44:39",
     "score": 8,
     "headline": "Musk calls Huang's Senate hearing 'fake'; other tech figures defend Nvidia CEO"
@@ -248,5 +243,10 @@
     "time": "2026-12-07T16:58:47",
     "score": 8,
     "headline": "Nvidia's 'secret agreement' with Beijing was hidden from US until last week"
+  },
+  {
+    "time": "2026-12-07T17:04:46",
+    "score": 8,
+    "headline": "Investor sues Nvidia directors for reinstating Huang as CEO after affair revelations"
   }
 ]

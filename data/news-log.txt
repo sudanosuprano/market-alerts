@@ -1448,3 +1448,7 @@
 2026-12-08 03:55:40 NEW 8 headlines
 2026-12-08 03:58:41 NEW 10 headlines
 2026-12-08 03:58:47 ALERT [8] Nvidia's 'secret agreement' with Beijing was hidden from US until last week | https://news.google.com/rss/articles/CBMifEFVX3lxTE91d2ZMZ0tPNGNtR0tXZ3NkNldjZ2tNaWhLNWZqa014YjFjYjllRU9mRFJKZGlhaGhBak5QbExlSzJTM085TUxITHhWS0tMWXd6QzJOa3YtUTF2akdyd3FfdTctT2xVa2NxUVpVNWZMLWhUSURlRlh4bGFGNkk?oc=5 | pub=2026-12-07T16:22:19Z
+2026-12-08 04:01:42 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-08 04:01:42 NEW 12 headlines
+2026-12-08 04:04:41 NEW 14 headlines
+2026-12-08 04:04:46 ALERT [8] Investor sues Nvidia directors for reinstating Huang as CEO after affair revelations | https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs | pub=2026-12-07T16:53:22Z
