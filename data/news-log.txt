@@ -1452,3 +1452,7 @@
 2026-12-08 04:01:42 NEW 12 headlines
 2026-12-08 04:04:41 NEW 14 headlines
 2026-12-08 04:04:46 ALERT [8] Investor sues Nvidia directors for reinstating Huang as CEO after affair revelations | https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs | pub=2026-12-07T16:53:22Z
+2026-12-08 04:07:41 NEW 12 headlines
+2026-12-08 04:10:41 NEW 14 headlines
+2026-12-08 04:13:41 NEW 14 headlines
+2026-12-08 04:13:49 ALERT [8] Nvidia hires Russell Reynolds to find its first-ever chief compliance officer | https://www.bloomberg.com/news/articles/2026-12-07/nvidia-hires-russell-reynolds-to-find-its-first-ever-chief-compliance-officer | pub=2026-12-07T17:06:12Z
