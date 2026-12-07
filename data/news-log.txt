@@ -1347,3 +1347,6 @@
 2026-12-07 23:37:49 NOTE [7] Tesla and SpaceX end merger talks over valuation deadlock (FT, Reuters) | https://news.google.com/rss/articles/CBMicEFVX3lxTFAwaExYMS1XNlU0WWFxY0l4OS1XQjk2eGQyOWVBakNPZGRzRHBFbTRRaU9nRjlTdTRsWDM3cFNCcTRMdjRWUU9jOTQzSURhQjlBRFFfTm81SVh2eFlxbjJ3T1NoYmxRR3lqSWtKVXItNG4?oc=5 | pub=2026-12-07T11:53:22Z
 2026-12-07 23:40:41 NEW 4 headlines
 2026-12-07 23:40:46 NOTE [7] Tesla shares slide as SpaceX merger talks with Musk's companies are called off | https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories | pub=2026-12-07T12:11:00Z
+2026-12-07 23:43:42 NEW 6 headlines
+2026-12-07 23:43:49 NOTE [7] Tesla shares slide after Musk's SpaceX merger talks are called off | https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories | pub=2026-12-07T12:11:00Z
+2026-12-07 23:43:49 NOTE [7] China hawks use Nvidia crisis to press against Trump's China trade truce | https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-china-hawks-leverage-nvidia-crisis-to-test-trumps-truce-5264b71b?mod=rss_markets_main | pub=2026-12-07T12:41:00Z
