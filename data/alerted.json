@@ -1,11 +1,6 @@
 [
   {
     "time": "2026-12-04T13:45:25",
-    "score": 9,
-    "headline": "Trump says Huang support has limits, urges fast congressional Nvidia investigation"
-  },
-  {
-    "time": "2026-12-04T13:45:25",
     "score": 8,
     "headline": "Huang grilled in Senate: says unaware Nvidia chips diverted to China; leadership questioned"
   },
@@ -248,5 +243,10 @@
     "time": "2026-12-07T13:22:47",
     "score": 8,
     "headline": "Huang faces more House Intelligence hearings this week; EU to launch tariff measures"
+  },
+  {
+    "time": "2026-12-07T14:34:50",
+    "score": 9,
+    "headline": "Nvidia shares fall 7% after delay to quarterly report"
   }
 ]
