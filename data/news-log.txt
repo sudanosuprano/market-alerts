@@ -1432,3 +1432,15 @@
 2026-12-08 03:13:42 NEW 10 headlines
 2026-12-08 03:16:42 NEW 12 headlines
 2026-12-08 03:16:49 NOTE [7] Odds of a US government shutdown this week; flights and data releases could be delayed | https://www.marketwatch.com/story/will-the-u-s-government-shut-down-this-week-here-are-the-odds-6321c331?mod=mw_rss_topstories | pub=2026-12-07T16:14:00Z
+2026-12-08 03:19:43 NEW 9 headlines
+2026-12-08 03:22:42 NEW 12 headlines
+2026-12-08 03:25:42 NEW 11 headlines
+2026-12-08 03:28:41 NEW 9 headlines
+2026-12-08 03:31:42 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-08 03:31:42 NEW 9 headlines
+2026-12-08 03:34:42 NEW 13 headlines
+2026-12-08 03:37:41 NEW 10 headlines
+2026-12-08 03:40:42 NEW 10 headlines
+2026-12-08 03:43:41 NEW 13 headlines
+2026-12-08 03:46:41 NEW 9 headlines
+2026-12-08 03:49:41 NEW 9 headlines
