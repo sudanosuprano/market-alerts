@@ -1552,3 +1552,10 @@
 2026-12-08 07:50:00 NEW 6 headlines
 2026-12-08 07:50:09 NOTE [7] Child actor from 'The Ring' is leading the investigation into Nvidia CEO Jensen Huang | https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT3NCVzlFUUR2d21WMV9WTmk2OUxNVUcwb2RhdzVlZmN6emNEQzIwT2RIYnhkYVZsRDRiUW94QU1YOG55MzdZWFpiZ2pVd1l1U0xjSGFidlBpRXdZaEp4WlZMOG53d2NGQUJTdXdDalJ1REpUX1ZZOE9VQ3lUdC1yX0lpOHhQTFpsNWpwZXJULXMzaVFEbHhrU1ItanB4c1k4eE1URVQtZ2NSWjlXRC00RWVzYWZBckdwNndTdThoS3J3SkpHSVJRWWt0YkRZX1pVRDY1S0RrY3lOaDJpb2RMWTZ3?oc=5 | pub=2026-12-07T18:08:46Z
 2026-12-08 07:50:09 ALERT [8] Raskin digs into Musk on data center NDAs; congressional Democrats step up scrutiny of Musk | https://news.google.com/rss/articles/CBMirAFBVV95cUxOdUlMRzcyckdON2ExNU8zaFAtVXFuaFM4YzBlOXFSU0hOSERQazZ0T2k5M1llWTcwU2FaQzF3NUQwX2JDR2pUQ04wMWJHdFc5V1BiMjFEQU5JTzlOTHBMV0QyMllseExiNVN0SVAzRFM2ZUZnRjFhSmdmck1RN1lkRU9pcjFIcF9OWWpSTktXV1pSUkx0c21LY3kwSHhHUVlsdnZpX2w1OG1KTzdF?oc=5 | pub=2026-12-07T20:07:34Z
+2026-12-08 07:53:00 NEW 1 headlines
+2026-12-08 07:56:00 NEW 4 headlines
+2026-12-08 07:59:00 NEW 3 headlines
+2026-12-08 08:02:00 NEW 4 headlines
+2026-12-08 08:05:00 NEW 3 headlines
+2026-12-08 08:07:59 NEW 6 headlines
+2026-12-08 08:08:04 ALERT [8] Nvidia GC Tim Teter left lawmakers with more questions on export compliance, transcript shows | https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows | pub=2026-12-07T21:02:21Z
