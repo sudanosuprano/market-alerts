@@ -1571,3 +1571,6 @@
 2026-12-08 08:35:00 NEW 4 headlines
 2026-12-08 08:38:01 NEW 4 headlines
 2026-12-08 08:38:06 NOTE [7] Treasury yields steady ahead of an expected Fed rate hike this week | https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_markets_main | pub=2026-12-07T19:27:00Z
+2026-12-08 08:41:00 NEW 3 headlines
+2026-12-08 08:44:01 NEW 6 headlines
+2026-12-08 08:44:06 ALERT [8] Nvidia board asked top lawyer Tim Teter if he'd resign if Huang was reinstated as CEO | https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back | pub=2026-12-07T21:42:01Z
