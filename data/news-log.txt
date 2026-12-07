@@ -1612,3 +1612,5 @@
 2026-12-08 10:29:17 NEW 4 headlines
 2026-12-08 10:32:17 NEW 3 headlines
 2026-12-08 10:32:23 ALERT [8] Teter transcript: Nvidia GC was surprised by Huang's non-answers to lawmakers | https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-teter-surprised-by-huang-s-non-answers-video | pub=2026-12-07T23:28:28Z
+2026-12-08 10:35:17 NEW 5 headlines
+2026-12-08 10:35:22 ALERT [8] Nvidia blocked several Super Micro sales over smuggled-chip concerns, per GC testimony | https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips | pub=2026-12-07T23:23:35Z
