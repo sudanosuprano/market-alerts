@@ -1327,3 +1327,8 @@
 2026-12-07 23:04:43 NEW 6 headlines
 2026-12-07 23:04:50 NOTE [7] SpaceX and Tesla terminate merger talks | https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html | pub=2026-12-07T12:01:58Z
 2026-12-07 23:04:50 ALERT [8] Huang admits 'leakages' of banned chips to China have occurred | https://www.bloomberg.com/news/newsletters/2026-12-07/nvidia-feels-heat-to-take-chip-compliance-seriously | pub=2026-12-07T12:02:01Z
+2026-12-07 23:07:42 NEW 3 headlines
+2026-12-07 23:10:43 NEW 2 headlines
+2026-12-07 23:13:42 NEW 6 headlines
+2026-12-07 23:13:48 NOTE [7] Tesla and SpaceX end merger talks after special committees reach impasse | https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms | pub=2026-12-07T11:55:22Z
+2026-12-07 23:13:48 NOTE [7] Dutch trade minister heads to Washington to lobby against new law curbing ASML sales to China | https://www.bloomberg.com/news/articles/2026-12-07/dutch-trade-minister-to-visit-us-to-stop-asml-export-curbs | pub=2026-12-07T12:04:29Z
