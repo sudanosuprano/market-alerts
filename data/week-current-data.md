@@ -1,6 +1,6 @@
 # Market data pack: weekly
 Week of Mon 7 Dec 2026 (NY time)
-Generated Mon 7 Dec 11:09PM local (Australia/Sydney). Local times first, NY time in brackets.
+Generated Tue 8 Dec 12:30AM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
 - Tue 8 Dec 12:30AM (Mon 8:30AM ET) **EUR** ECB President-Designate Hernandez de Cos Speaks
@@ -33,9 +33,9 @@ USD orange folder (medium), for reference:
 ## Earnings (market cap >= $50 B)
 MAG7 = Magnificent 7. NQ = other Nasdaq-100 heavyweights. Others are any company worth $50B+.
 - Mon 7 Dec NY: none
-- Tue 8 Dec NY: **NQ** SNPS (after close, $82B), BHP (time TBC, $192B), AZO (before open, $51B)
-- Wed 9 Dec NY: **NQ** AVGO (after close, $1643B), **NQ** ADBE (after close, $85B)
-- Thu 10 Dec NY: **NQ** COST (after close, $485B)
+- Tue 8 Dec NY: **NQ** SNPS (after close, $78B), BHP (time TBC, $193B), AZO (before open, $51B)
+- Wed 9 Dec NY: **NQ** AVGO (after close, $1514B), **NQ** ADBE (after close, $85B)
+- Thu 10 Dec NY: **NQ** COST (after close, $490B)
 - Fri 11 Dec NY: none
 - Coming up (next 9 weeks, Mag 7 only; may be estimated dates): MSFT Wed 27 Jan, TSLA Wed 27 Jan, META Wed 27 Jan
 

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T12:09:48.5220631+00:00",
+  "generated": "2026-12-07T13:30:20.1493458+00:00",
   "mode": "weekly",
   "title": "Week of Mon 7 Dec 2026 (NY time)",
   "days": [
@@ -304,7 +304,7 @@
       "day": "2026-12-08",
       "symbol": "BHP",
       "name": "BHP Group Limited",
-      "capB": 192.0,
+      "capB": 193.0,
       "time": "TBC",
       "tag": ""
     },
@@ -312,7 +312,7 @@
       "day": "2026-12-08",
       "symbol": "SNPS",
       "name": "Synopsys, Inc.",
-      "capB": 82.0,
+      "capB": 78.0,
       "time": "AMC",
       "tag": "NQ"
     },
@@ -328,7 +328,7 @@
       "day": "2026-12-09",
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
-      "capB": 1643.0,
+      "capB": 1514.0,
       "time": "AMC",
       "tag": "NQ"
     },
@@ -344,7 +344,7 @@
       "day": "2026-12-10",
       "symbol": "COST",
       "name": "Costco Wholesale Corporation",
-      "capB": 485.0,
+      "capB": 490.0,
       "time": "AMC",
       "tag": "NQ"
     }
