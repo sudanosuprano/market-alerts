@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-04T15:24:15",
-    "score": 8,
-    "headline": "NYT: Nvidia ignored warning signs that its chips were being smuggled to China"
-  },
-  {
     "time": "2026-12-04T16:12:16",
     "score": 8,
     "headline": "Nvidia CFO confirms 10-Q delayed for 'more diligence'; stock plunges"
@@ -248,5 +243,10 @@
     "time": "2026-12-07T21:59:07",
     "score": 8,
     "headline": "Nvidia GC Teter contradicts Huang on Megaspeed sales block, transcript shows"
+  },
+  {
+    "time": "2026-12-07T23:26:23",
+    "score": 8,
+    "headline": "Sen. Reed: Huang and Teter showed a 'deliberate strategy' to avoid knowing facts; Lutnick accountable"
   }
 ]
