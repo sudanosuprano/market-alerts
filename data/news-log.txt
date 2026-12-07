@@ -1306,3 +1306,13 @@
 2026-12-07 22:10:28 NEW 3 headlines
 2026-12-07 22:13:29 NEW 2 headlines
 2026-12-07 22:13:33 NOTE [7] China tested a space weapon that can intercept missiles from orbit, US official says | https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html | pub=2026-12-07T11:08:31Z
+2026-12-07 22:16:29 NEW 2 headlines
+2026-12-07 22:19:29 NEW 2 headlines
+2026-12-07 22:22:29 NEW 3 headlines
+2026-12-07 22:25:29 NEW 4 headlines
+2026-12-07 22:28:29 NEW 6 headlines
+2026-12-07 22:31:29 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-07 22:31:29 NEW 3 headlines
+2026-12-07 22:34:28 NEW 4 headlines
+2026-12-07 22:37:28 NEW 2 headlines
+2026-12-07 22:40:28 NEW 2 headlines
