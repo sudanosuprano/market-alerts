@@ -1393,3 +1393,5 @@
 2026-12-08 01:31:44 NEW 6 headlines
 2026-12-08 01:34:44 NEW 7 headlines
 2026-12-08 01:34:50 ALERT [9] Nvidia shares fall 7% after delay to quarterly report | https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1 | pub=2026-12-07T14:32:01Z
+2026-12-08 01:37:43 NEW 6 headlines
+2026-12-08 01:37:51 ALERT [8] NYT: How Jensen Huang avoids taxes on billions in Nvidia shares | https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html | pub=2026-12-07T14:29:38Z
