@@ -1266,3 +1266,11 @@
 2026-12-07 20:10:30 NEW 2 headlines
 2026-12-07 20:13:29 NEW 5 headlines
 2026-12-07 20:13:35 NOTE [7] Houthi drone hits Riyadh as Eisenkot claims coalition to oust Netanyahu | https://www.bloomberg.com/news/videos/2026-12-07/horizons-middle-east-africa-12-7-2026-video | pub=2026-12-07T08:46:22Z
+2026-12-07 20:16:29 NEW 5 headlines
+2026-12-07 20:19:29 NEW 2 headlines
+2026-12-07 20:22:30 NEW 1 headlines
+2026-12-07 20:28:29 NEW 2 headlines
+2026-12-07 20:34:30 NEW 2 headlines
+2026-12-07 20:40:30 NEW 2 headlines
+2026-12-07 20:43:31 NEW 3 headlines
+2026-12-07 20:46:30 NEW 3 headlines
