@@ -5,7 +5,7 @@
     "time": "time-after-hours",
     "symbol": "NDSN",
     "name": "Nordson Corporation",
-    "marketCap": "$18,859,247,600",
+    "marketCap": "$18,727,798,800",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$3.46",
     "noOfEsts": "4"
@@ -16,7 +16,7 @@
     "time": "time-after-hours",
     "symbol": "WOR",
     "name": "Worthington Enterprises, Inc.",
-    "marketCap": "$2,894,993,150",
+    "marketCap": "$2,893,515,260",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.70",
     "noOfEsts": "2"
@@ -27,9 +27,9 @@
     "time": "time-not-supplied",
     "symbol": "OGI",
     "name": "Organigram Global Inc.",
-    "marketCap": "$91,941,952",
+    "marketCap": "$89,181,008",
     "fiscalQuarterEnding": "Sep/2026",
-    "epsForecast": "$0.02",
+    "epsForecast": "$0.05",
     "noOfEsts": "2"
   },
   {
@@ -38,7 +38,7 @@
     "time": "time-not-supplied",
     "symbol": "CSPI",
     "name": "CSP Inc.",
-    "marketCap": "$87,903,224",
+    "marketCap": "$87,399,192",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -49,7 +49,7 @@
     "time": "time-after-hours",
     "symbol": "GNSS",
     "name": "Genasys Inc.",
-    "marketCap": "$67,857,592",
+    "marketCap": "$66,946,752",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "$0",
     "noOfEsts": "2"
@@ -60,7 +60,7 @@
     "time": "time-not-supplied",
     "symbol": "NMTC",
     "name": "NeuroOne Medical Technologies Corporation",
-    "marketCap": "$9,014,705",
+    "marketCap": "$7,375,668",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"

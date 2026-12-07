@@ -5,7 +5,7 @@
     "time": "time-not-supplied",
     "symbol": "VALU",
     "name": "Value Line, Inc.",
-    "marketCap": "$368,622,624",
+    "marketCap": "$370,686,688",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -16,10 +16,10 @@
     "time": "time-not-supplied",
     "symbol": "CSBR",
     "name": "Champions Oncology, Inc.",
-    "marketCap": "$65,834,832",
+    "marketCap": "$64,164,604",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
-    "noOfEsts": "N/A"
+    "noOfEsts": "2"
   },
   {
     "lastYearRptDt": "12/15/2025",
@@ -27,7 +27,7 @@
     "time": "time-not-supplied",
     "symbol": "HYFT",
     "name": "MindWalk Holdings Corp.",
-    "marketCap": "$33,934,900",
+    "marketCap": "$30,680,804",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.05)",
     "noOfEsts": "1"
@@ -38,8 +38,19 @@
     "time": "time-not-supplied",
     "symbol": "ARKR",
     "name": "Ark Restaurants Corp.",
-    "marketCap": "$15,217,983",
+    "marketCap": "$16,588,322",
     "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "($0.04)",
+    "time": "time-not-supplied",
+    "symbol": "IHT",
+    "name": "InnSuites Hospitality Trust",
+    "marketCap": "$10,997,833",
+    "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
   },
@@ -49,19 +60,19 @@
     "time": "time-not-supplied",
     "symbol": "HSCS",
     "name": "HeartSciences Inc.",
-    "marketCap": "$11,450,408",
+    "marketCap": "$10,543,445",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.74)",
     "noOfEsts": "2"
   },
   {
     "lastYearRptDt": "N/A",
-    "lastYearEPS": "($0.04)",
+    "lastYearEPS": "N/A",
     "time": "time-not-supplied",
-    "symbol": "IHT",
-    "name": "InnSuites Hospitality Trust",
-    "marketCap": "$10,124,561",
-    "fiscalQuarterEnding": "Oct/2026",
+    "symbol": "INHD",
+    "name": "Inno Holdings Inc.",
+    "marketCap": "$6,581,712",
+    "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
   },
@@ -71,21 +82,10 @@
     "time": "time-not-supplied",
     "symbol": "NCPL",
     "name": "Netcapital Inc.",
-    "marketCap": "$8,244,461",
+    "marketCap": "$6,151,823",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
-  },
-  {
-    "lastYearRptDt": "N/A",
-    "lastYearEPS": "N/A",
-    "time": "time-not-supplied",
-    "symbol": "INHD",
-    "name": "Inno Holdings Inc.",
-    "marketCap": "$6,674,849",
-    "fiscalQuarterEnding": "Sep/2026",
-    "epsForecast": "",
-    "noOfEsts": "N/A"
   },
   {
     "lastYearRptDt": "12/15/2025",
