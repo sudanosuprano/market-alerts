@@ -1224,3 +1224,11 @@
 2026-12-07 16:04:08 NEW 2 headlines
 2026-12-07 16:07:08 NEW 8 headlines
 2026-12-07 16:07:14 ALERT [8] OIL: Spate of tanker attacks near Fujairah threatens Gulf crude exports | https://www.bloomberg.com/news/articles/2026-12-07/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade | pub=2026-12-07T04:57:55Z
+2026-12-07 16:10:08 NEW 3 headlines
+2026-12-07 16:13:07 NEW 1 headlines
+2026-12-07 16:25:09 NEW 1 headlines
+2026-12-07 16:28:08 NEW 1 headlines
+2026-12-07 16:31:09 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-07 16:34:08 NEW 1 headlines
+2026-12-07 16:37:09 NEW 2 headlines
+2026-12-07 16:40:09 NEW 1 headlines
