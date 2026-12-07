@@ -1574,3 +1574,9 @@
 2026-12-08 08:41:00 NEW 3 headlines
 2026-12-08 08:44:01 NEW 6 headlines
 2026-12-08 08:44:06 ALERT [8] Nvidia board asked top lawyer Tim Teter if he'd resign if Huang was reinstated as CEO | https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back | pub=2026-12-07T21:42:01Z
+2026-12-08 08:47:01 NEW 2 headlines
+2026-12-08 08:50:02 NEW 5 headlines
+2026-12-08 08:53:01 NEW 4 headlines
+2026-12-08 08:56:01 NEW 4 headlines
+2026-12-08 08:59:01 NEW 4 headlines
+2026-12-08 08:59:07 ALERT [8] Nvidia GC Teter contradicts Huang on Megaspeed sales block, transcript shows | https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html | pub=2026-12-07T21:57:37Z
