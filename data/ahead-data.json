@@ -3,7 +3,7 @@
     "lower": 3.75,
     "upper": 4.0,
     "effr": 3.89,
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-04",
     "lastChange": {
       "effective": "2026-09-17",
       "bps": 25,
@@ -28,7 +28,7 @@
       "source": "CME Group video, 'A 94.6% hike probability sets the stage for the Fed and CPI'"
     }
   },
-  "generated": "2026-12-07T16:24:39.9755603+00:00",
+  "generated": "2026-12-07T18:10:42.5770521+00:00",
   "eventsUpdated": "2026-12-06",
   "weeks": [
     "2026-12-14",
