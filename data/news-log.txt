@@ -1527,3 +1527,16 @@
 2026-12-08 06:44:02 NEW 4 headlines
 2026-12-08 06:47:01 NEW 5 headlines
 2026-12-08 06:47:08 ALERT [8] Vance defends urging Nvidia board to rehire Huang; says Huang not federal probe target | https://www.bloomberg.com/news/articles/2026-12-07/vance-says-huang-not-facing-probe-amid-questions-on-ceo-s-return | pub=2026-12-07T19:28:17Z
+2026-12-08 06:50:01 NEW 4 headlines
+2026-12-08 06:53:01 NEW 3 headlines
+2026-12-08 06:56:02 NEW 7 headlines
+2026-12-08 06:59:01 NEW 7 headlines
+2026-12-08 07:02:02 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-08 07:02:02 NEW 3 headlines
+2026-12-08 07:05:02 NEW 3 headlines
+2026-12-08 07:08:03 NEW 2 headlines
+2026-12-08 07:11:03 NEW 3 headlines
+2026-12-08 07:14:02 NEW 4 headlines
+2026-12-08 07:17:02 NEW 2 headlines
+2026-12-08 07:20:02 NEW 2 headlines
+2026-12-08 07:20:09 NOTE [7] Top House Judiciary Democrat probes Musk's SpaceX and QTS data centers | https://www.bloomberg.com/news/articles/2026-12-07/musk-probed-on-spacex-data-center-plans-by-key-house-democrat | pub=2026-12-07T19:30:15Z
