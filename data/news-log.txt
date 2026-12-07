@@ -1524,3 +1524,6 @@
 2026-12-08 06:38:01 NEW 3 headlines
 2026-12-08 06:41:01 NEW 4 headlines
 2026-12-08 06:41:09 NOTE [7] House Judiciary Dem probes Musk's SpaceX, Blackstone-owned QTS on data center plans | https://www.bloomberg.com/news/articles/2026-12-07/musk-probed-on-spacex-data-center-plans-by-key-house-democrat | pub=2026-12-07T19:30:15Z
+2026-12-08 06:44:02 NEW 4 headlines
+2026-12-08 06:47:01 NEW 5 headlines
+2026-12-08 06:47:08 ALERT [8] Vance defends urging Nvidia board to rehire Huang; says Huang not federal probe target | https://www.bloomberg.com/news/articles/2026-12-07/vance-says-huang-not-facing-probe-amid-questions-on-ceo-s-return | pub=2026-12-07T19:28:17Z
