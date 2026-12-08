@@ -1667,3 +1667,14 @@
 2026-12-08 13:11:20 NEW 2 headlines
 2026-12-08 13:14:17 NEW 2 headlines
 2026-12-08 13:17:16 NEW 3 headlines
+2026-12-08 13:20:16 NEW 3 headlines
+2026-12-08 13:23:16 NEW 2 headlines
+2026-12-08 13:26:16 NEW 3 headlines
+2026-12-08 13:29:16 NEW 2 headlines
+2026-12-08 13:32:16 NEW 3 headlines
+2026-12-08 13:35:15 NEW 2 headlines
+2026-12-08 13:38:16 NEW 3 headlines
+2026-12-08 13:41:15 NEW 1 headlines
+2026-12-08 13:44:14 NEW 2 headlines
+2026-12-08 13:47:14 NEW 4 headlines
+2026-12-08 13:47:20 NOTE [7] OIL: Qatari LNG tanker on fire in Strait of Hormuz after attack | https://www.bloomberg.com/news/articles/2026-12-08/qatari-lng-tanker-caught-fire-in-strait-of-hormuz-after-attack | pub=2026-12-08T02:40:54Z
