@@ -2101,3 +2101,8 @@
 2026-12-09 08:18:23 NEW 9 headlines
 2026-12-09 08:21:23 NEW 9 headlines
 2026-12-09 08:21:29 ALERT [8] S&P reviewing Nvidia's AA credit rating as Huang governance scrutiny weighs on bonds | https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html | pub=2026-12-08T21:17:10Z
+2026-12-09 08:24:23 NEW 8 headlines
+2026-12-09 08:27:23 NEW 7 headlines
+2026-12-09 08:30:23 NEW 9 headlines
+2026-12-09 08:33:22 NEW 9 headlines
+2026-12-09 08:33:29 NOTE [7] House GOP and Senate lack a stopgap funding deal, raising shutdown risk | https://www.bloomberg.com/news/videos/2026-12-08/balance-of-power-early-edition-12-8-2026-video | pub=2026-12-08T21:09:43Z
