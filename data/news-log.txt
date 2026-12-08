@@ -1843,3 +1843,14 @@
 2026-12-08 22:08:59 NEW 2 headlines
 2026-12-08 22:11:59 NEW 7 headlines
 2026-12-08 22:12:06 ALERT [8] Trump faced up to $104M Nvidia-linked stock losses before helping reinstate Huang | https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html | pub=2026-12-08T11:00:01Z
+2026-12-08 22:15:00 NEW 4 headlines
+2026-12-08 22:17:59 NEW 2 headlines
+2026-12-08 22:20:59 NEW 3 headlines
+2026-12-08 22:24:00 NEW 1 headlines
+2026-12-08 22:27:00 NEW 1 headlines
+2026-12-08 22:29:59 NEW 3 headlines
+2026-12-08 22:32:59 NEW 3 headlines
+2026-12-08 22:36:00 NEW 3 headlines
+2026-12-08 22:39:00 NEW 3 headlines
+2026-12-08 22:42:00 NEW 3 headlines
+2026-12-08 22:45:00 NEW 4 headlines
