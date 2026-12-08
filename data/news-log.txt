@@ -2023,3 +2023,7 @@
 2026-12-09 04:45:25 NEW 4 headlines
 2026-12-09 04:48:24 NEW 5 headlines
 2026-12-09 04:48:33 NOTE [7] Nvidia made 'non-public' agreement with China, top lawyer tells Congress | https://news.google.com/rss/articles/CBMiekFVX3lxTE5ja0QyVTlXT1FKZy0wOFdKRUlvZjRmUlZyZGE5QkM5aWgzMklqU045TFBlSHlpUFlWZ20tNjVPR3hGeUhHVk1neWRleURoNUlETlhNaDhYN1k1SkRQZVJTSDFxRVBiYnVDU2RValVWNkJoVzNHWmFKZUhR?oc=5 | pub=2026-12-08T15:13:18Z
+2026-12-09 04:51:24 NEW 4 headlines
+2026-12-09 04:54:24 NEW 2 headlines
+2026-12-09 04:57:25 NEW 6 headlines
+2026-12-09 04:57:32 NOTE [7] House GOP unveils stopgap to avert shutdown, leaving out Iran military-action limits | https://www.bloomberg.com/news/articles/2026-12-08/house-gop-offers-stopgap-to-avert-shutdown-omits-iran-war-limit | pub=2026-12-08T17:30:42Z
