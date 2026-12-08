@@ -1880,3 +1880,14 @@
 2026-12-08 23:51:00 NEW 5 headlines
 2026-12-08 23:54:00 NEW 7 headlines
 2026-12-08 23:54:05 NOTE [7] JPM's Herr expects a 25bp Fed rate hike this week; debate is over dissents and size | https://www.bloomberg.com/news/videos/2026-12-08/jpm-s-herr-watching-for-dissents-in-fomc-rate-decision-video | pub=2026-12-08T12:51:30Z
+2026-12-08 23:57:02 NEW 7 headlines
+2026-12-09 00:00:00 NEW 4 headlines
+2026-12-09 00:03:00 NEW 9 headlines
+2026-12-09 00:06:00 NEW 4 headlines
+2026-12-09 00:08:59 NEW 5 headlines
+2026-12-09 00:11:59 NEW 5 headlines
+2026-12-09 00:14:59 NEW 5 headlines
+2026-12-09 00:17:59 NEW 8 headlines
+2026-12-09 00:20:59 NEW 7 headlines
+2026-12-09 00:23:59 NEW 5 headlines
+2026-12-09 00:26:59 NEW 5 headlines
