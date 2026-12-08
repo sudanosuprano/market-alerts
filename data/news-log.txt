@@ -1906,3 +1906,10 @@
 2026-12-09 01:06:01 NEW 4 headlines
 2026-12-09 01:09:02 NEW 7 headlines
 2026-12-09 01:09:07 NOTE [7] Qatar blames Iran for LNG tanker attack; Gulf shipping risks mount | https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_markets_main | pub=2026-12-08T14:05:00Z
+2026-12-09 01:12:01 NEW 7 headlines
+2026-12-09 01:15:01 NEW 5 headlines
+2026-12-09 01:18:04 NEW 6 headlines
+2026-12-09 01:21:01 NEW 6 headlines
+2026-12-09 01:24:02 NEW 4 headlines
+2026-12-09 01:27:01 NEW 5 headlines
+2026-12-09 01:27:08 ALERT [8] OIL: Near-daily Iran attacks on shipping near Hormuz test Gulf oil recovery | https://www.bloomberg.com/news/articles/2026-12-08/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas | pub=2026-12-08T14:17:41Z

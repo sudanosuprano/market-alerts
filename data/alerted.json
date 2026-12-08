@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-04T22:33:51",
-    "score": 9,
-    "headline": "Nvidia board probes CEO Huang and ex-sales chief Puri for violations; Huang a subject"
-  },
-  {
     "time": "2026-12-04T23:18:56",
     "score": 9,
     "headline": "Huang's security clearance revoked after his resignation from Nvidia (NYT Politics)"
@@ -248,5 +243,10 @@
     "time": "2026-12-08T11:12:06",
     "score": 8,
     "headline": "Trump faced up to $104M Nvidia-linked stock losses before helping reinstate Huang"
+  },
+  {
+    "time": "2026-12-08T14:27:08",
+    "score": 8,
+    "headline": "OIL: Near-daily Iran attacks on shipping near Hormuz test Gulf oil recovery"
   }
 ]
