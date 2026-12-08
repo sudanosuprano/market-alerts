@@ -1761,3 +1761,9 @@
 2026-12-08 17:56:32 NEW 3 headlines
 2026-12-08 17:59:32 NEW 3 headlines
 2026-12-08 18:02:32 NEW 2 headlines
+2026-12-08 18:05:33 NEW 1 headlines
+2026-12-08 18:08:33 NEW 2 headlines
+2026-12-08 18:11:32 NEW 3 headlines
+2026-12-08 18:14:32 NEW 4 headlines
+2026-12-08 18:17:33 NEW 2 headlines
+2026-12-08 18:17:39 NOTE [7] OIL: Japanese-controlled supertankers U-turn from Fujairah after recent attacks | https://www.bloomberg.com/news/articles/2026-12-08/oil-supertankers-bound-for-fujairah-u-turn-after-recent-attacks | pub=2026-12-08T07:04:37Z
