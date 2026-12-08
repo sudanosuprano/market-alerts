@@ -1808,3 +1808,14 @@
 2026-12-08 20:11:36 NEW 1 headlines
 2026-12-08 20:14:36 NEW 2 headlines
 2026-12-08 20:14:39 ALERT [8] Nvidia pledged extra $20M to White House ballroom weeks before China chip sales approval | https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWU9TZ1pmUmtqSEh5bmtQQ2g0UE5rY293MW5VcFhKODhOQTVrSkFFNDZMWmJTcWxSZ0pudlRaQWVJSm9UbzJzOHotYlI4VFVNci1IckRnbXhVSm1maU9JUFZsakl1Qllja1YwWGU4cHBSemR4WGIzMmttbHphZzc0LXN0T2lXZjFXdGtLWVRoa3RzaFp1MFBHQ05xWG5wbjdKUjNremNZa2MtZXFuODRndV9XVm9JNVo5ZmVOLVlDUzI2Z192Y0d6d2k2Xy1GZC1TWlE4djlPSzhPbWZMZE5sU0RnVVVZWWJMb2xOUzdR?oc=5 | pub=2026-12-08T06:30:20Z
+2026-12-08 20:17:35 NEW 1 headlines
+2026-12-08 20:20:36 NEW 1 headlines
+2026-12-08 20:23:36 NEW 2 headlines
+2026-12-08 20:26:36 NEW 3 headlines
+2026-12-08 20:29:35 NEW 3 headlines
+2026-12-08 20:32:36 NEW 2 headlines
+2026-12-08 20:35:36 NEW 2 headlines
+2026-12-08 20:38:36 NEW 1 headlines
+2026-12-08 20:41:35 NEW 3 headlines
+2026-12-08 20:44:36 NEW 2 headlines
+2026-12-08 20:47:36 NEW 1 headlines
