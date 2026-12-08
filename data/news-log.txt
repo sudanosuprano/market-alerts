@@ -1968,3 +1968,5 @@
 2026-12-09 03:08:59 NEW 8 headlines
 2026-12-09 03:11:59 NEW 8 headlines
 2026-12-09 03:12:06 NOTE [7] Bessent: Iran 'in a depression'; warns of 'devastating response' if it hits US forces | https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html | pub=2026-12-08T16:09:45Z
+2026-12-09 03:15:28 NEW 7 headlines
+2026-12-09 03:15:37 NOTE [7] OIL: Bessent warns Iran may retaliate to sanctions/blockade; vows 'devastating response' | https://www.bloomberg.com/news/articles/2026-12-08/bessent-hints-us-moves-spur-iran-retaliation-risk-gives-warning | pub=2026-12-08T15:59:44Z
