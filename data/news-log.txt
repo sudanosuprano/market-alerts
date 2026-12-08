@@ -1924,3 +1924,7 @@
 2026-12-09 01:48:00 NEW 7 headlines
 2026-12-09 01:51:00 NEW 7 headlines
 2026-12-09 01:51:07 ALERT [8] NYT: Executives at an Nvidia customer were in contact with China's spy agency (new revelation) | https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html | pub=2026-12-08T14:48:19Z
+2026-12-09 01:54:00 NEW 6 headlines
+2026-12-09 01:57:00 NEW 6 headlines
+2026-12-09 02:00:00 NEW 8 headlines
+2026-12-09 02:00:07 ALERT [8] Trump publicly defends Nvidia as chip stocks stabilize after four-day slide | https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5 | pub=2026-12-08T14:46:22Z
