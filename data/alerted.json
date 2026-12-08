@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-04T22:06:51",
-    "score": 8,
-    "headline": "Nvidia delays 10-Q; WSJ says filing held up by material weaknesses in internal controls"
-  },
-  {
     "time": "2026-12-04T22:21:53",
     "score": 8,
     "headline": "Nvidia delays 10-Q, probes ex-sales chief over relationship with customer"
@@ -248,5 +243,10 @@
     "time": "2026-12-08T03:14:19",
     "score": 8,
     "headline": "Nvidia rushes to meet earnings deadline as directors weigh a further delay (Semafor)"
+  },
+  {
+    "time": "2026-12-08T09:14:40",
+    "score": 8,
+    "headline": "Nvidia pledged extra $20M to White House ballroom weeks before China chip sales approval"
   }
 ]
