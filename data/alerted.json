@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-04T18:12:15",
-    "score": 8,
-    "headline": "Crawford wants Nvidia CEO Huang before the full Intel Committee"
-  },
-  {
     "time": "2026-12-04T19:24:17",
     "score": 8,
     "headline": "Rep. Meeks: Huang held high-level security clearance until November, not just earlier"
@@ -248,5 +243,10 @@
     "time": "2026-12-08T00:05:22",
     "score": 8,
     "headline": "Teter told lawmakers Nvidia gave China assurances to win 2020 Mellanox approval"
+  },
+  {
+    "time": "2026-12-08T00:38:22",
+    "score": 8,
+    "headline": "Nvidia's GC told lawmakers he can't explain Huang taking personal devices to China"
   }
 ]

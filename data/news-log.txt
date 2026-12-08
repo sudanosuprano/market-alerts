@@ -1625,3 +1625,16 @@
 2026-12-08 11:02:17 NEW 4 headlines
 2026-12-08 11:05:16 NEW 2 headlines
 2026-12-08 11:05:22 ALERT [8] Teter told lawmakers Nvidia gave China assurances to win 2020 Mellanox approval | https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm | pub=2026-12-07T23:44:44Z
+2026-12-08 11:08:20 NEW 3 headlines
+2026-12-08 11:11:17 NEW 3 headlines
+2026-12-08 11:14:18 NEW 3 headlines
+2026-12-08 11:17:16 NEW 3 headlines
+2026-12-08 11:20:17 NEW 3 headlines
+2026-12-08 11:23:17 NEW 2 headlines
+2026-12-08 11:26:20 NEW 4 headlines
+2026-12-08 11:29:17 NEW 4 headlines
+2026-12-08 11:32:17 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-08 11:32:17 NEW 2 headlines
+2026-12-08 11:35:16 NEW 4 headlines
+2026-12-08 11:38:16 NEW 2 headlines
+2026-12-08 11:38:22 ALERT [8] Nvidia's GC told lawmakers he can't explain Huang taking personal devices to China | https://news.google.com/rss/articles/CBMixAFBVV95cUxPU0hRXzdZQmRiRzg3M25wS0tlaTI5WlVhSDUxazZyakllUWw3eGZoOGpGUlU3dDhEVzJjWGNxMi03NW5uTU0wa29jR1p4ZFNMajhDbVdXeDhkUGRNODhxYW5pczk4WjZWRXU1TGViZzY5d1lSd3hLR0hPb2ZvOVhBb0NKelBFRnJkclpBdUhGdXRDWHFtbjNwUG54a3dickJOdjUyV3NhT0FnRTF1U3NDZVdLRjNqZjVIaGpMNl82Z3RmdVBr?oc=5 | pub=2026-12-07T22:23:12Z
