@@ -1,11 +1,22 @@
 [
   {
+    "lastYearRptDt": "1/08/2026",
+    "lastYearEPS": "$1.20",
+    "time": "time-pre-market",
+    "symbol": "RPM",
+    "name": "RPM International Inc.",
+    "marketCap": "$13,685,640,200",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$1.26",
+    "noOfEsts": "8"
+  },
+  {
     "lastYearRptDt": "1/06/2026",
     "lastYearEPS": "$1.18",
     "time": "time-not-supplied",
     "symbol": "AIR",
     "name": "AAR Corp.",
-    "marketCap": "$4,507,780,600",
+    "marketCap": "$4,335,347,700",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.39",
     "noOfEsts": "1"
@@ -16,7 +27,7 @@
     "time": "time-not-supplied",
     "symbol": "PENG",
     "name": "Penguin Solutions, Inc.",
-    "marketCap": "$2,655,008,770",
+    "marketCap": "$2,467,703,550",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.88",
     "noOfEsts": "1"
@@ -27,7 +38,7 @@
     "time": "time-not-supplied",
     "symbol": "ANGO",
     "name": "AngioDynamics, Inc.",
-    "marketCap": "$462,598,944",
+    "marketCap": "$456,290,784",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "($0.11)",
     "noOfEsts": "2"

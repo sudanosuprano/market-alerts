@@ -5,9 +5,20 @@
     "time": "time-pre-market",
     "symbol": "AYI",
     "name": "Acuity Inc.",
-    "marketCap": "$9,824,465,900",
+    "marketCap": "$9,584,526,300",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$4.75",
+    "noOfEsts": "4"
+  },
+  {
+    "lastYearRptDt": "1/08/2026",
+    "lastYearEPS": "$1.84",
+    "time": "time-pre-market",
+    "symbol": "CMC",
+    "name": "Commercial Metals Company",
+    "marketCap": "$6,599,015,400",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$1.65",
     "noOfEsts": "4"
   }
 ]

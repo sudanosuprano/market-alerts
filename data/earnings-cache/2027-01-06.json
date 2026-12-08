@@ -5,7 +5,7 @@
     "time": "time-not-supplied",
     "symbol": "STZ",
     "name": "Constellation Brands Inc",
-    "marketCap": "$24,924,629,000",
+    "marketCap": "$24,772,350,000",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$2.74",
     "noOfEsts": "8"
@@ -16,7 +16,7 @@
     "time": "time-not-supplied",
     "symbol": "JEF",
     "name": "Jefferies Financial Group Inc.",
-    "marketCap": "$9,816,080,400",
+    "marketCap": "$9,600,190,500",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.79",
     "noOfEsts": "2"
@@ -38,7 +38,7 @@
     "time": "time-not-supplied",
     "symbol": "MSM",
     "name": "MSC Industrial Direct Company, Inc.",
-    "marketCap": "$6,775,047,700",
+    "marketCap": "$6,568,372,200",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.28",
     "noOfEsts": "3"
@@ -49,7 +49,7 @@
     "time": "time-not-supplied",
     "symbol": "ACI",
     "name": "Albertsons Companies, Inc.",
-    "marketCap": "$5,833,982,000",
+    "marketCap": "$5,979,831,800",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.61",
     "noOfEsts": "4"
@@ -60,7 +60,7 @@
     "time": "time-after-hours",
     "symbol": "PSMT",
     "name": "PriceSmart, Inc.",
-    "marketCap": "$5,387,387,900",
+    "marketCap": "$5,338,366,500",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "",
     "noOfEsts": "8"
@@ -71,7 +71,7 @@
     "time": "time-not-supplied",
     "symbol": "APLD",
     "name": "Applied Digital Corporation",
-    "marketCap": "$4,381,589,500",
+    "marketCap": "$3,985,462,530",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "($0.44)",
     "noOfEsts": "5"
@@ -82,7 +82,7 @@
     "time": "time-not-supplied",
     "symbol": "AZZ",
     "name": "AZZ Inc.",
-    "marketCap": "$3,911,804,930",
+    "marketCap": "$3,810,366,720",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.82",
     "noOfEsts": "4"
@@ -93,7 +93,7 @@
     "time": "time-not-supplied",
     "symbol": "UNF",
     "name": "Unifirst Corporation",
-    "marketCap": "$3,662,741,500",
+    "marketCap": "$3,576,101,890",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$2.28",
     "noOfEsts": "1"
@@ -101,10 +101,10 @@
   {
     "lastYearRptDt": "N/A",
     "lastYearEPS": "$2.13",
-    "time": "time-not-supplied",
+    "time": "time-pre-market",
     "symbol": "CALM",
     "name": "Cal-Maine Foods, Inc.",
-    "marketCap": "$3,176,321,790",
+    "marketCap": "$3,136,617,730",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "",
     "noOfEsts": "8"
@@ -115,10 +115,21 @@
     "time": "time-not-supplied",
     "symbol": "RGC",
     "name": "Regencell Bioscience Holdings Limited",
-    "marketCap": "$2,633,146,110",
+    "marketCap": "$2,464,545,280",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "8"
+  },
+  {
+    "lastYearRptDt": "12/17/2025",
+    "lastYearEPS": "$0.38",
+    "time": "time-after-hours",
+    "symbol": "WS",
+    "name": "Worthington Steel, Inc.",
+    "marketCap": "$1,936,011,390",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$0.99",
+    "noOfEsts": "2"
   },
   {
     "lastYearRptDt": "1/07/2026",
@@ -126,7 +137,7 @@
     "time": "time-not-supplied",
     "symbol": "APOG",
     "name": "Apogee Enterprises, Inc.",
-    "marketCap": "$1,002,257,410",
+    "marketCap": "$973,943,870",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.81",
     "noOfEsts": "2"
@@ -137,7 +148,7 @@
     "time": "time-not-supplied",
     "symbol": "KRUS",
     "name": "Kura Sushi USA, Inc.",
-    "marketCap": "$284,032,320",
+    "marketCap": "$252,189,584",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "($0.25)",
     "noOfEsts": "2"
@@ -148,7 +159,7 @@
     "time": "time-not-supplied",
     "symbol": "RELL",
     "name": "Richardson Electronics, Ltd.",
-    "marketCap": "$248,441,600",
+    "marketCap": "$241,300,768",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.15",
     "noOfEsts": "2"
@@ -159,7 +170,7 @@
     "time": "time-not-supplied",
     "symbol": "PCYO",
     "name": "Pure Cycle Corporation",
-    "marketCap": "$231,162,928",
+    "marketCap": "$227,060,864",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "",
     "noOfEsts": "5"
@@ -170,7 +181,7 @@
     "time": "time-not-supplied",
     "symbol": "SAR",
     "name": "Saratoga Investment Corp",
-    "marketCap": "$158,708,304",
+    "marketCap": "$156,841,152",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.50",
     "noOfEsts": "3"
@@ -181,7 +192,7 @@
     "time": "time-not-supplied",
     "symbol": "FC",
     "name": "Franklin Covey Company",
-    "marketCap": "$137,272,560",
+    "marketCap": "$136,479,072",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.14",
     "noOfEsts": "4"
@@ -192,7 +203,7 @@
     "time": "time-not-supplied",
     "symbol": "RGP",
     "name": "Resources Connection, Inc.",
-    "marketCap": "$81,895,072",
+    "marketCap": "$72,525,720",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "($0.23)",
     "noOfEsts": "2"
