@@ -1940,3 +1940,5 @@
 2026-12-09 02:17:58 NEW 5 headlines
 2026-12-09 02:20:59 NEW 11 headlines
 2026-12-09 02:21:07 NOTE [7] OIL: Bessent threatens 'devastating' response if Iran attacks; 'no oil on the water' | https://www.bloomberg.com/news/videos/2026-12-08/bessent-threatens-devastating-response-if-iran-attacks-video | pub=2026-12-08T15:02:30Z
+2026-12-09 02:23:59 NEW 9 headlines
+2026-12-09 02:24:08 ALERT [8] Tesla-SpaceX merger: Ives says $430-450/share offer could revive stalled deal talks | https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFNpcjRFMjVHM1FNaS1xbWNISUtROXZWOFFBelpiYUtyaFlFR05ybXRTWGd2b1F2V3JxZ2VXbGxaN2ZjSVpWZUg1bmRsNk84ZTJ4Njh2YndlSG9KXzNUUnUyRnFQZGxNclMtcURvSzhwYkpmU043Yk1oM0lXN2RXbnVQeXEybDI3aWtWdVdIbDdhaTI4a3VIRA?oc=5 | pub=2026-12-08T12:33:30Z

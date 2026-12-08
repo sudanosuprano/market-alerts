@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-05T01:18:48",
-    "score": 8,
-    "headline": "House releases transcript of Huang's closed-door testimony on Nvidia scandal"
-  },
-  {
     "time": "2026-12-05T01:36:53",
     "score": 8,
     "headline": "Huang House testimony: deleted messages, call from VP Vance, meeting with 'Alice'"
@@ -248,5 +243,10 @@
     "time": "2026-12-08T15:00:07",
     "score": 8,
     "headline": "Trump publicly defends Nvidia as chip stocks stabilize after four-day slide"
+  },
+  {
+    "time": "2026-12-08T15:24:08",
+    "score": 8,
+    "headline": "Tesla-SpaceX merger: Ives says $430-450/share offer could revive stalled deal talks"
   }
 ]
