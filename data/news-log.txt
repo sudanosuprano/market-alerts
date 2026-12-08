@@ -1964,3 +1964,7 @@
 2026-12-09 03:00:03 NOTE [7] Fed survey sees another Fed hike by spring after December hike; inflation broad | https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html | pub=2026-12-08T14:32:57Z
 2026-12-09 03:02:57 NEW 8 headlines
 2026-12-09 03:03:04 NOTE [7] Fed survey: most expect another rate hike by spring after December hike | https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html | pub=2026-12-08T14:32:57Z
+2026-12-09 03:05:59 NEW 9 headlines
+2026-12-09 03:08:59 NEW 8 headlines
+2026-12-09 03:11:59 NEW 8 headlines
+2026-12-09 03:12:06 NOTE [7] Bessent: Iran 'in a depression'; warns of 'devastating response' if it hits US forces | https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html | pub=2026-12-08T16:09:45Z
