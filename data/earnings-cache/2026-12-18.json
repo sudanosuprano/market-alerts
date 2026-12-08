@@ -5,7 +5,7 @@
     "time": "time-not-supplied",
     "symbol": "PAYX",
     "name": "Paychex, Inc.",
-    "marketCap": "$41,044,550,000",
+    "marketCap": "$41,396,969,000",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.29",
     "noOfEsts": "7"
@@ -16,7 +16,7 @@
     "time": "time-not-supplied",
     "symbol": "CCL",
     "name": "Carnival Corporation Ltd.",
-    "marketCap": "$39,531,536,000",
+    "marketCap": "$39,020,585,000",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.22",
     "noOfEsts": "7"
@@ -27,7 +27,7 @@
     "time": "time-pre-market",
     "symbol": "DRI",
     "name": "Darden Restaurants, Inc.",
-    "marketCap": "$27,604,684,800",
+    "marketCap": "$27,508,512,800",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$2.28",
     "noOfEsts": "11"
@@ -38,29 +38,18 @@
     "time": "time-not-supplied",
     "symbol": "LW",
     "name": "Lamb Weston Holdings, Inc.",
-    "marketCap": "$7,182,494,700",
+    "marketCap": "$7,245,873,700",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.87",
     "noOfEsts": "5"
   },
   {
     "lastYearRptDt": "12/19/2025",
-    "lastYearEPS": "$0.45",
-    "time": "time-not-supplied",
-    "symbol": "CAG",
-    "name": "ConAgra Brands, Inc.",
-    "marketCap": "$7,060,916,200",
-    "fiscalQuarterEnding": "Nov/2026",
-    "epsForecast": "$0.34",
-    "noOfEsts": "6"
-  },
-  {
-    "lastYearRptDt": "12/19/2025",
     "lastYearEPS": "$0.38",
-    "time": "time-not-supplied",
+    "time": "time-pre-market",
     "symbol": "WGO",
     "name": "Winnebago Industries, Inc.",
-    "marketCap": "$852,294,530",
+    "marketCap": "$879,062,210",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.30",
     "noOfEsts": "4"
@@ -71,7 +60,7 @@
     "time": "time-not-supplied",
     "symbol": "OTLK",
     "name": "Outlook Therapeutics, Inc.",
-    "marketCap": "$113,933,456",
+    "marketCap": "$104,585,072",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.08)",
     "noOfEsts": "3"
@@ -82,7 +71,7 @@
     "time": "time-not-supplied",
     "symbol": "BDL",
     "name": "Flanigan's Enterprises, Inc.",
-    "marketCap": "$84,940,168",
+    "marketCap": "$84,624,200",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "3"
@@ -93,7 +82,7 @@
     "time": "time-not-supplied",
     "symbol": "BRN",
     "name": "Barnwell Industries, Inc.",
-    "marketCap": "$11,390,114",
+    "marketCap": "$11,258,762",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "11"
@@ -104,10 +93,10 @@
     "time": "time-not-supplied",
     "symbol": "YCBD",
     "name": "cbdMD, Inc.",
-    "marketCap": "$5,686,972",
+    "marketCap": "$5,239,592",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "3"
+    "noOfEsts": "11"
   },
   {
     "lastYearRptDt": "N/A",
@@ -115,9 +104,9 @@
     "time": "time-not-supplied",
     "symbol": "SGRX",
     "name": "SANGRIX INC.",
-    "marketCap": "$1,254,864",
+    "marketCap": "$1,099,943",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "3"
+    "noOfEsts": "11"
   }
 ]

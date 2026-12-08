@@ -28,7 +28,7 @@
       "source": "CME Group video, 'A 94.6% hike probability sets the stage for the Fed and CPI'"
     }
   },
-  "generated": "2026-12-08T00:08:24.0235942+00:00",
+  "generated": "2026-12-08T01:28:15.0959856+00:00",
   "eventsUpdated": "2026-12-06",
   "weeks": [
     "2026-12-14",
@@ -123,7 +123,7 @@
       "day": "2026-12-14",
       "symbol": "ORCL",
       "name": "Oracle Corporation",
-      "capB": 326.0,
+      "capB": 295.0,
       "tag": "NQ",
       "time": "AMC"
     },
@@ -131,7 +131,7 @@
       "day": "2026-12-17",
       "symbol": "MU",
       "name": "Micron Technology, Inc.",
-      "capB": 862.0,
+      "capB": 824.0,
       "tag": "NQ",
       "time": "AMC"
     },
@@ -139,7 +139,7 @@
       "day": "2026-12-17",
       "symbol": "ACN",
       "name": "Accenture plc",
-      "capB": 167.0,
+      "capB": 172.0,
       "tag": "",
       "time": "BMO"
     },
@@ -147,15 +147,15 @@
       "day": "2026-12-17",
       "symbol": "CTAS",
       "name": "Cintas Corporation",
-      "capB": 87.0,
+      "capB": 88.0,
       "tag": "",
-      "time": "TBC"
+      "time": "BMO"
     },
     {
       "day": "2026-12-17",
       "symbol": "NKE",
       "name": "Nike, Inc.",
-      "capB": 54.0,
+      "capB": 52.0,
       "tag": "",
       "time": "AMC"
     },
