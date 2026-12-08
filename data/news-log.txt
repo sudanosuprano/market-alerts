@@ -1979,3 +1979,8 @@
 2026-12-09 03:33:25 NEW 1 headlines
 2026-12-09 03:36:26 NEW 3 headlines
 2026-12-09 03:36:31 ALERT [8] US indictment alleges Megaspeed's Chinese CEO diverted Nvidia AI chips to China | https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5 | pub=2026-12-08T16:05:00Z
+2026-12-09 03:39:25 NEW 2 headlines
+2026-12-09 03:42:25 NEW 1 headlines
+2026-12-09 03:45:25 NEW 1 headlines
+2026-12-09 03:48:25 NEW 3 headlines
+2026-12-09 03:48:32 NOTE [7] OIL: Bessent warns Iran of 'devastating response' if it attacks amid sanctions, blockade | https://www.bloomberg.com/news/videos/2026-12-08/bessent-threatens-devastating-response-if-iran-attacks-video-mxexgaz4 | pub=2026-12-08T16:42:15Z
