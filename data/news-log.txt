@@ -2115,3 +2115,18 @@
 2026-12-09 08:48:21 NEW 9 headlines
 2026-12-09 08:51:22 NEW 9 headlines
 2026-12-09 08:54:21 NEW 6 headlines
+2026-12-09 08:57:49 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 08:57:49 NEW 9 headlines
+2026-12-09 09:00:44 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:00:44 NEW 3 headlines
+2026-12-09 09:03:47 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:03:47 NEW 2 headlines
+2026-12-09 09:06:46 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:06:46 NEW 1 headlines
+2026-12-09 09:09:48 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:09:48 NEW 4 headlines
+2026-12-09 09:12:45 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:12:45 NEW 1 headlines
+2026-12-09 09:15:49 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:15:49 NEW 3 headlines
+2026-12-09 09:15:57 NOTE [7] Lutnick's patent office overhaul under scrutiny; his Nvidia decisions also in spotlight | https://www.bloomberg.com/features/2026-lutnick-patent-office-overhaul/ | pub=2026-12-08T22:00:17Z
