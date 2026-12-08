@@ -2130,3 +2130,25 @@
 2026-12-09 09:15:49 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
 2026-12-09 09:15:49 NEW 3 headlines
 2026-12-09 09:15:57 NOTE [7] Lutnick's patent office overhaul under scrutiny; his Nvidia decisions also in spotlight | https://www.bloomberg.com/features/2026-lutnick-patent-office-overhaul/ | pub=2026-12-08T22:00:17Z
+2026-12-09 09:18:46 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:18:46 NEW 4 headlines
+2026-12-09 09:21:47 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:21:47 NEW 3 headlines
+2026-12-09 09:24:46 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:24:46 NEW 2 headlines
+2026-12-09 09:27:46 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:27:46 NEW 1 headlines
+2026-12-09 09:30:49 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:30:49 NEW 1 headlines
+2026-12-09 09:33:46 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:33:46 NEW 2 headlines
+2026-12-09 09:36:47 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:36:47 NEW 1 headlines
+2026-12-09 09:39:44 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:39:44 NEW 3 headlines
+2026-12-09 09:42:47 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:42:47 NEW 2 headlines
+2026-12-09 09:45:47 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:45:47 NEW 1 headlines
+2026-12-09 09:48:49 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 09:48:49 NEW 1 headlines
