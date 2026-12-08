@@ -1831,3 +1831,9 @@
 2026-12-08 21:17:37 NEW 4 headlines
 2026-12-08 21:20:36 NEW 2 headlines
 2026-12-08 21:23:37 NEW 1 headlines
+2026-12-08 21:33:01 NEW 1 headlines
+2026-12-08 21:36:00 NEW 1 headlines
+2026-12-08 21:44:59 NEW 1 headlines
+2026-12-08 21:56:59 NEW 2 headlines
+2026-12-08 21:59:58 NEW 2 headlines
+2026-12-08 22:00:04 ALERT [8] OIL: Iran declares national holiday to save fuel as US port blockade squeezes supplies | https://www.bloomberg.com/news/articles/2026-12-08/iran-declares-national-holiday-to-save-fuel-under-us-blockade | pub=2026-12-08T10:48:56Z
