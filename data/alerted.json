@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-05T21:04:58",
-    "score": 8,
-    "headline": "Fed and Bank of Canada expected to start a year-end round of rate hikes"
-  },
-  {
     "time": "2026-12-06T02:47:24",
     "score": 8,
     "headline": "CIA chief broadly confirms Alice Huang's ties to Chinese intelligence"
@@ -248,5 +243,10 @@
     "time": "2026-12-08T21:36:29",
     "score": 8,
     "headline": "Republicans with 2028 ambitions split publicly over the Nvidia scandal"
+  },
+  {
+    "time": "2026-12-08T21:42:27",
+    "score": 8,
+    "headline": "House and Senate far apart as US government shutdown looms within days"
   }
 ]
