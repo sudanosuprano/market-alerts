@@ -1902,3 +1902,7 @@
 2026-12-09 00:54:00 NEW 7 headlines
 2026-12-09 00:57:01 NEW 7 headlines
 2026-12-09 01:00:01 NEW 5 headlines
+2026-12-09 01:03:01 NEW 4 headlines
+2026-12-09 01:06:01 NEW 4 headlines
+2026-12-09 01:09:02 NEW 7 headlines
+2026-12-09 01:09:07 NOTE [7] Qatar blames Iran for LNG tanker attack; Gulf shipping risks mount | https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_markets_main | pub=2026-12-08T14:05:00Z
