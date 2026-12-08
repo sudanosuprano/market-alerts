@@ -40,8 +40,8 @@
     "name": "Nike, Inc.",
     "marketCap": "$51,599,630,000",
     "fiscalQuarterEnding": "Nov/2026",
-    "epsForecast": "$0.34",
-    "noOfEsts": "12"
+    "epsForecast": "$0.36",
+    "noOfEsts": "11"
   },
   {
     "lastYearRptDt": "12/18/2025",
@@ -63,7 +63,7 @@
     "marketCap": "$51,223,884,000",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
-    "noOfEsts": "1"
+    "noOfEsts": "N/A"
   },
   {
     "lastYearRptDt": "12/17/2025",
@@ -165,6 +165,17 @@
     "noOfEsts": "2"
   },
   {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "N/A",
+    "time": "time-pre-market",
+    "symbol": "ARQQ",
+    "name": "Arqit Quantum Inc.",
+    "marketCap": "$416,265,664",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "N/A"
+  },
+  {
     "lastYearRptDt": "12/18/2025",
     "lastYearEPS": "$0.34",
     "time": "time-pre-market",
@@ -177,6 +188,17 @@
   },
   {
     "lastYearRptDt": "N/A",
+    "lastYearEPS": "N/A",
+    "time": "time-after-hours",
+    "symbol": "FWDI",
+    "name": "Forward Industries, Inc.",
+    "marketCap": "$268,749,984",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "$0.02",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "N/A",
     "lastYearEPS": "($0.03)",
     "time": "time-not-supplied",
     "symbol": "UXIN",
@@ -184,7 +206,7 @@
     "marketCap": "$179,932,848",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "1"
+    "noOfEsts": "N/A"
   },
   {
     "lastYearRptDt": "12/18/2025",

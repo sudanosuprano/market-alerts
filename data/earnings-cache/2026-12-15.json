@@ -22,6 +22,17 @@
     "noOfEsts": "2"
   },
   {
+    "lastYearRptDt": "12/09/2025",
+    "lastYearEPS": "$0.21",
+    "time": "time-pre-market",
+    "symbol": "VNCE",
+    "name": "Vince Holding Corp.",
+    "marketCap": "$129,835,832",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "$0.36",
+    "noOfEsts": "2"
+  },
+  {
     "lastYearRptDt": "12/16/2025",
     "lastYearEPS": "($0.20)",
     "time": "time-not-supplied",

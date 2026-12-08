@@ -33,6 +33,28 @@
     "noOfEsts": "5"
   },
   {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "$0.05",
+    "time": "time-not-supplied",
+    "symbol": "CURR",
+    "name": "Currenc Group Inc.",
+    "marketCap": "$272,844,992",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "$0.35",
+    "time": "time-not-supplied",
+    "symbol": "HTT",
+    "name": "High Templar Tech Limited",
+    "marketCap": "$217,396,912",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "2"
+  },
+  {
     "lastYearRptDt": "12/09/2025",
     "lastYearEPS": "($1.14)",
     "time": "time-after-hours",
@@ -45,14 +67,47 @@
   },
   {
     "lastYearRptDt": "N/A",
-    "lastYearEPS": "($0.08)",
+    "lastYearEPS": "N/A",
     "time": "time-not-supplied",
-    "symbol": "VIRC",
-    "name": "Virco Manufacturing Corporation",
-    "marketCap": "$93,479,424",
-    "fiscalQuarterEnding": "Oct/2026",
+    "symbol": "AIV",
+    "name": "Apartment Investment and Management Company",
+    "marketCap": "$198,384,880",
+    "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "10"
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "11/24/2025",
+    "lastYearEPS": "$1.32",
+    "time": "time-not-supplied",
+    "symbol": "GDEV",
+    "name": "GDEV Inc.",
+    "marketCap": "$139,940,272",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "$1.33",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "11/24/2025",
+    "lastYearEPS": "($0.10)",
+    "time": "time-not-supplied",
+    "symbol": "LOT",
+    "name": "Lotus Technology Inc.",
+    "marketCap": "$120,777,104",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "N/A"
+  },
+  {
+    "lastYearRptDt": "11/10/2025",
+    "lastYearEPS": "$0.03",
+    "time": "time-not-supplied",
+    "symbol": "CBAT",
+    "name": "CBAK Energy Technology Limited",
+    "marketCap": "$86,341,040",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "N/A"
   },
   {
     "lastYearRptDt": "N/A",
@@ -63,6 +118,28 @@
     "marketCap": "$62,295,856",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "10"
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "$40",
+    "time": "time-not-supplied",
+    "symbol": "GDC",
+    "name": "GD Culture Group Limited",
+    "marketCap": "$3,008,655",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "$1",
+    "time": "time-not-supplied",
+    "symbol": "IPST",
+    "name": "IP Strategy Holdings, Inc.",
+    "marketCap": "$1,324,690",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "2"
   }
 ]
