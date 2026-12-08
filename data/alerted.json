@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-05T10:49:17",
-    "score": 8,
-    "headline": "US employers unexpectedly cut jobs in November; prior months revised down"
-  },
-  {
     "time": "2026-12-05T14:19:32",
     "score": 8,
     "headline": "NYT: Huang met Alice Huang after May China trip; WH lawyers guided his team"
@@ -248,5 +243,10 @@
     "time": "2026-12-08T19:03:29",
     "score": 8,
     "headline": "DOJ charges 3 people with smuggling Nvidia chips into China; none work for Nvidia"
+  },
+  {
+    "time": "2026-12-08T21:21:29",
+    "score": 8,
+    "headline": "S&P reviewing Nvidia's AA credit rating as Huang governance scrutiny weighs on bonds"
   }
 ]

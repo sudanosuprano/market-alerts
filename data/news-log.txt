@@ -2098,3 +2098,6 @@
 2026-12-09 08:09:23 NEW 10 headlines
 2026-12-09 08:12:23 NEW 8 headlines
 2026-12-09 08:15:23 NEW 9 headlines
+2026-12-09 08:18:23 NEW 9 headlines
+2026-12-09 08:21:23 NEW 9 headlines
+2026-12-09 08:21:29 ALERT [8] S&P reviewing Nvidia's AA credit rating as Huang governance scrutiny weighs on bonds | https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html | pub=2026-12-08T21:17:10Z
