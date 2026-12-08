@@ -1972,3 +1972,10 @@
 2026-12-09 03:15:37 NOTE [7] OIL: Bessent warns Iran may retaliate to sanctions/blockade; vows 'devastating response' | https://www.bloomberg.com/news/articles/2026-12-08/bessent-hints-us-moves-spur-iran-retaliation-risk-gives-warning | pub=2026-12-08T15:59:44Z
 2026-12-09 03:18:26 NEW 3 headlines
 2026-12-09 03:18:30 NOTE [7] Bessent lays out next phase of Iran sanctions, warns of 'devastating response' to attacks on US and allies | https://www.bloomberg.com/news/videos/2026-12-08/bessent-lays-out-next-phase-of-iran-sanctions-campaign-video | pub=2026-12-08T16:10:35Z
+2026-12-09 03:21:26 NEW 2 headlines
+2026-12-09 03:24:25 NEW 1 headlines
+2026-12-09 03:27:26 NEW 1 headlines
+2026-12-09 03:30:25 NEW 2 headlines
+2026-12-09 03:33:25 NEW 1 headlines
+2026-12-09 03:36:26 NEW 3 headlines
+2026-12-09 03:36:31 ALERT [8] US indictment alleges Megaspeed's Chinese CEO diverted Nvidia AI chips to China | https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5 | pub=2026-12-08T16:05:00Z
