@@ -1678,3 +1678,10 @@
 2026-12-08 13:44:14 NEW 2 headlines
 2026-12-08 13:47:14 NEW 4 headlines
 2026-12-08 13:47:20 NOTE [7] OIL: Qatari LNG tanker on fire in Strait of Hormuz after attack | https://www.bloomberg.com/news/articles/2026-12-08/qatari-lng-tanker-caught-fire-in-strait-of-hormuz-after-attack | pub=2026-12-08T02:40:54Z
+2026-12-08 13:50:14 NEW 2 headlines
+2026-12-08 13:53:15 NEW 3 headlines
+2026-12-08 13:56:15 NEW 3 headlines
+2026-12-08 13:59:15 NEW 1 headlines
+2026-12-08 14:08:14 NEW 1 headlines
+2026-12-08 14:14:14 NEW 2 headlines
+2026-12-08 14:14:19 ALERT [8] Nvidia rushes to meet earnings deadline as directors weigh a further delay (Semafor) | https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWNDQ3g1OUpMd3NaQXJyRUE5V0E4X3VOZWN5LWNGOUVYdUJBU1BPZHNLVU1MZjRmeEN3ZExIRUthZVNGQ1Z6Qk5YYm56TGYxRnlxclJFRU9sRVJMaGU2WTFFdFlRenVyUGxKLTVCMk9rN1h3MVlKczRkSTJMNkx4WGUzX1VPYlZCdUNoNURfRDBMTmwtc2tTWF9majAzb2lkbUUzUUs2dUtoN0txaFY3WjNyc3pRLXJYY1VqTg?oc=5 | pub=2026-12-08T02:22:00Z
