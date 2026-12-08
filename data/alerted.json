@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-04T17:00:14",
-    "score": 8,
-    "headline": "Trump says he told Republicans to do what they want on Nvidia CEO Huang"
-  },
-  {
     "time": "2026-12-04T18:12:15",
     "score": 8,
     "headline": "Crawford wants Nvidia CEO Huang before the full Intel Committee"
@@ -248,5 +243,10 @@
     "time": "2026-12-07T23:35:22",
     "score": 8,
     "headline": "Nvidia blocked several Super Micro sales over smuggled-chip concerns, per GC testimony"
+  },
+  {
+    "time": "2026-12-08T00:05:22",
+    "score": 8,
+    "headline": "Teter told lawmakers Nvidia gave China assurances to win 2020 Mellanox approval"
   }
 ]
