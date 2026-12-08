@@ -1984,3 +1984,14 @@
 2026-12-09 03:45:25 NEW 1 headlines
 2026-12-09 03:48:25 NEW 3 headlines
 2026-12-09 03:48:32 NOTE [7] OIL: Bessent warns Iran of 'devastating response' if it attacks amid sanctions, blockade | https://www.bloomberg.com/news/videos/2026-12-08/bessent-threatens-devastating-response-if-iran-attacks-video-mxexgaz4 | pub=2026-12-08T16:42:15Z
+2026-12-09 03:51:25 NEW 2 headlines
+2026-12-09 03:54:24 NEW 3 headlines
+2026-12-09 03:57:25 NEW 4 headlines
+2026-12-09 04:00:25 NEW 2 headlines
+2026-12-09 04:03:25 NEW 5 headlines
+2026-12-09 04:06:25 NEW 6 headlines
+2026-12-09 04:09:25 NEW 3 headlines
+2026-12-09 04:12:26 NEW 6 headlines
+2026-12-09 04:15:25 NEW 3 headlines
+2026-12-09 04:18:26 NEW 5 headlines
+2026-12-09 04:21:31 NEW 4 headlines
