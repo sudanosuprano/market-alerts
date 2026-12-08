@@ -1837,3 +1837,6 @@
 2026-12-08 21:56:59 NEW 2 headlines
 2026-12-08 21:59:58 NEW 2 headlines
 2026-12-08 22:00:04 ALERT [8] OIL: Iran declares national holiday to save fuel as US port blockade squeezes supplies | https://www.bloomberg.com/news/articles/2026-12-08/iran-declares-national-holiday-to-save-fuel-under-us-blockade | pub=2026-12-08T10:48:56Z
+2026-12-08 22:02:59 NEW 1 headlines
+2026-12-08 22:05:59 NEW 5 headlines
+2026-12-08 22:06:05 ALERT [8] Hegseth drafts order to halt Ukraine aid and pull US troops from Europe | https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=rss_markets_main | pub=2026-12-08T11:01:00Z

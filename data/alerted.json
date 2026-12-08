@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-04T22:21:53",
-    "score": 8,
-    "headline": "Huang to testify at closed-door House Intelligence hearing Dec. 10"
-  },
-  {
     "time": "2026-12-04T22:30:53",
     "score": 8,
     "headline": "Nvidia says senior leaders 'failed to set an appropriate tone'; 10-Q delay, stock slides"
@@ -248,5 +243,10 @@
     "time": "2026-12-08T11:00:04",
     "score": 8,
     "headline": "OIL: Iran declares national holiday to save fuel as US port blockade squeezes supplies"
+  },
+  {
+    "time": "2026-12-08T11:06:05",
+    "score": 8,
+    "headline": "Hegseth drafts order to halt Ukraine aid and pull US troops from Europe"
   }
 ]
