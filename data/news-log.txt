@@ -1645,3 +1645,7 @@
 2026-12-08 11:53:16 NEW 2 headlines
 2026-12-08 11:56:16 NEW 2 headlines
 2026-12-08 11:56:19 ALERT [8] Nvidia's GC says he wonders if Huang's affair colored his decisions (new testimony-based revelation) | https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html | pub=2026-12-08T00:51:50Z
+2026-12-08 11:59:16 NEW 3 headlines
+2026-12-08 12:05:16 NEW 3 headlines
+2026-12-08 12:11:16 NEW 4 headlines
+2026-12-08 12:11:23 NOTE [7] Meta ends confidentiality agreements for data center projects | https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html | pub=2026-12-08T01:06:58Z
