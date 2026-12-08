@@ -2038,3 +2038,9 @@
 2026-12-09 05:24:24 NEW 4 headlines
 2026-12-09 05:27:24 NEW 5 headlines
 2026-12-09 05:30:24 NEW 3 headlines
+2026-12-09 05:33:25 NEW 6 headlines
+2026-12-09 05:36:24 NEW 3 headlines
+2026-12-09 05:39:27 NEW 6 headlines
+2026-12-09 05:42:23 NEW 3 headlines
+2026-12-09 05:45:24 NEW 7 headlines
+2026-12-09 05:45:29 ALERT [8] Investor sues Nvidia board for damages caused by rehiring Jensen Huang | https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVVob2JETE1NRjQ0eVYwdTBQSlZfcTBCWHJZNHRhMGxBbTREOXk1Q2hydWhrQjYxLU5WbzlIUEk2ck5pUWgxamZfX01yWUkyVm1YcWh0WlFmcHJUaFQ4NHBkSlNSVTFGWng2SUtqVW1rNDlJRWdKOVo1MTVUMzFwMFhzRTFxUGZGVmpWTkZqZ0t3SnYxMGJvVA?oc=5 | pub=2026-12-08T17:05:00Z
