@@ -1913,3 +1913,7 @@
 2026-12-09 01:24:02 NEW 4 headlines
 2026-12-09 01:27:01 NEW 5 headlines
 2026-12-09 01:27:08 ALERT [8] OIL: Near-daily Iran attacks on shipping near Hormuz test Gulf oil recovery | https://www.bloomberg.com/news/articles/2026-12-08/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas | pub=2026-12-08T14:17:41Z
+2026-12-09 01:30:01 NEW 3 headlines
+2026-12-09 01:33:01 NEW 5 headlines
+2026-12-09 01:36:01 NEW 4 headlines
+2026-12-09 01:36:10 NOTE [7] Nvidia gaining Tuesday; Trump reportedly defends company amid chip-sector rally | https://news.google.com/rss/articles/CBMioAFBVV95cUxQVEozN0k1bDBEUnVWVUpEeVF0d1lsWk8tejJyUVZiV3lIS0tfdlRfeG1iRDNmamhmSVVFM280YmJIajRnWUtOSG1jUDRidjdGNEVJT2JUaDhzcDJ6WDJTa0paeWNiQWE0akZHV0h4aWQyakg5T1lDUE1jRGdIMnRkaERLVGFDX2xQcl81TUNTcy1tNGdya2E5MUlGVXpFVURK?oc=5 | pub=2026-12-08T12:59:56Z
