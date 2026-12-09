@@ -2647,3 +2647,8 @@
 2026-12-10 06:46:24 NEW 1 headlines
 2026-12-10 06:49:25 NEW 3 headlines
 2026-12-10 06:49:28 ALERT [9] PRICE: ES +0.55% in 15 min (7,232.75)
+2026-12-10 06:52:25 NEW 3 headlines
+2026-12-10 06:55:24 NEW 7 headlines
+2026-12-10 06:58:24 NEW 3 headlines
+2026-12-10 07:01:24 NEW 2 headlines
+2026-12-10 07:01:28 NOTE [7] Warsh says he did not get one of the White House emails urging Fed action before the rate vote | https://www.bloomberg.com/news/videos/2026-12-09/warsh-says-he-didn-t-receive-emails-from-white-house-video | pub=2026-12-09T19:57:07Z
