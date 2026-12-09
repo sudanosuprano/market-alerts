@@ -5,7 +5,7 @@
     "time": "time-after-hours",
     "symbol": "ORCL",
     "name": "Oracle Corporation",
-    "marketCap": "$286,650,171,000",
+    "marketCap": "$293,846,680,000",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.56",
     "noOfEsts": "10"
@@ -16,7 +16,7 @@
     "time": "time-after-hours",
     "symbol": "ABVX",
     "name": "Abivax SA",
-    "marketCap": "$6,598,132,200",
+    "marketCap": "$6,304,087,000",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($1.27)",
     "noOfEsts": "2"
@@ -27,7 +27,7 @@
     "time": "time-after-hours",
     "symbol": "KMTS",
     "name": "Kestra Medical Technologies, Ltd.",
-    "marketCap": "$1,640,331,780",
+    "marketCap": "$1,684,407,550",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.61)",
     "noOfEsts": "5"
@@ -38,7 +38,7 @@
     "time": "time-not-supplied",
     "symbol": "CURR",
     "name": "Currenc Group Inc.",
-    "marketCap": "$303,161,088",
+    "marketCap": "$276,213,440",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -49,7 +49,7 @@
     "time": "time-not-supplied",
     "symbol": "HTT",
     "name": "High Templar Tech Limited",
-    "marketCap": "$214,291,232",
+    "marketCap": "$218,949,744",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -60,9 +60,9 @@
     "time": "time-after-hours",
     "symbol": "PLAY",
     "name": "Dave & Buster's Entertainment, Inc.",
-    "marketCap": "$198,534,672",
+    "marketCap": "$202,714,352",
     "fiscalQuarterEnding": "Oct/2026",
-    "epsForecast": "($1.46)",
+    "epsForecast": "($1.50)",
     "noOfEsts": "2"
   },
   {
@@ -71,10 +71,21 @@
     "time": "time-not-supplied",
     "symbol": "AIV",
     "name": "Apartment Investment and Management Company",
-    "marketCap": "$188,173,888",
+    "marketCap": "$185,256,464",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "N/A"
+  },
+  {
+    "lastYearRptDt": "12/10/2025",
+    "lastYearEPS": "$0.06",
+    "time": "time-after-hours",
+    "symbol": "ELVA",
+    "name": "Electrovaya Inc.",
+    "marketCap": "$181,755,488",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "$0",
+    "noOfEsts": "4"
   },
   {
     "lastYearRptDt": "11/24/2025",
@@ -82,7 +93,7 @@
     "time": "time-not-supplied",
     "symbol": "GDEV",
     "name": "GDEV Inc.",
-    "marketCap": "$147,018,960",
+    "marketCap": "$144,477,888",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "$1.33",
     "noOfEsts": "1"
@@ -93,7 +104,7 @@
     "time": "time-not-supplied",
     "symbol": "LOT",
     "name": "Lotus Technology Inc.",
-    "marketCap": "$126,234,872",
+    "marketCap": "$125,592,784",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -104,21 +115,43 @@
     "time": "time-not-supplied",
     "symbol": "CBAT",
     "name": "CBAK Energy Technology Limited",
-    "marketCap": "$84,222,408",
+    "marketCap": "$83,335,952",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
   },
   {
     "lastYearRptDt": "N/A",
-    "lastYearEPS": "($0.80)",
-    "time": "time-not-supplied",
-    "symbol": "COE",
-    "name": "51Talk Online Education Group",
-    "marketCap": "$58,451,176",
-    "fiscalQuarterEnding": "Sep/2026",
+    "lastYearEPS": "$0.02",
+    "time": "time-after-hours",
+    "symbol": "CSBR",
+    "name": "Champions Oncology, Inc.",
+    "marketCap": "$64,930,124",
+    "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "N/A"
+  },
+  {
+    "lastYearRptDt": "12/12/2025",
+    "lastYearEPS": "$0.07",
+    "time": "time-pre-market",
+    "symbol": "ZDGE",
+    "name": "Zedge, Inc.",
+    "marketCap": "$37,720,376",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "$0.02",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "12/15/2025",
+    "lastYearEPS": "($0.05)",
+    "time": "time-after-hours",
+    "symbol": "HYFT",
+    "name": "MindWalk Holdings Corp.",
+    "marketCap": "$26,532,304",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "($0.05)",
+    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "N/A",
@@ -126,7 +159,7 @@
     "time": "time-not-supplied",
     "symbol": "GDC",
     "name": "GD Culture Group Limited",
-    "marketCap": "$3,038,209",
+    "marketCap": "$2,718,529",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -137,7 +170,7 @@
     "time": "time-not-supplied",
     "symbol": "IPST",
     "name": "IP Strategy Holdings, Inc.",
-    "marketCap": "$1,354,469",
+    "marketCap": "$1,324,591",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"

@@ -1,11 +1,22 @@
 [
   {
+    "lastYearRptDt": "12/19/2025",
+    "lastYearEPS": "$1.26",
+    "time": "time-pre-market",
+    "symbol": "PAYX",
+    "name": "Paychex, Inc.",
+    "marketCap": "$41,222,537,000",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$1.29",
+    "noOfEsts": "7"
+  },
+  {
     "lastYearRptDt": "12/23/2025",
     "lastYearEPS": "($0.41)",
     "time": "time-not-supplied",
     "symbol": "DRUG",
     "name": "Bright Minds Biosciences Inc.",
-    "marketCap": "$327,482,368",
+    "marketCap": "$318,546,560",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.79)",
     "noOfEsts": "2"
@@ -16,7 +27,7 @@
     "time": "time-not-supplied",
     "symbol": "LMNR",
     "name": "Limoneira Co",
-    "marketCap": "$178,781,584",
+    "marketCap": "$180,413,472",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.08",
     "noOfEsts": "2"
@@ -27,7 +38,7 @@
     "time": "time-not-supplied",
     "symbol": "CTOR",
     "name": "Citius Oncology, Inc. ",
-    "marketCap": "$50,209,848",
+    "marketCap": "$48,601,276",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -38,10 +49,10 @@
     "time": "time-not-supplied",
     "symbol": "CTXR",
     "name": "Citius Pharmaceuticals, Inc.",
-    "marketCap": "$15,620,512",
+    "marketCap": "$14,827,133",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.41)",
-    "noOfEsts": "2"
+    "noOfEsts": "7"
   },
   {
     "lastYearRptDt": "N/A",
@@ -52,7 +63,7 @@
     "marketCap": "$13,830,844",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "7"
   },
   {
     "lastYearRptDt": "N/A",
@@ -60,7 +71,7 @@
     "time": "time-not-supplied",
     "symbol": "TRIB",
     "name": "Trinity Biotech plc",
-    "marketCap": "$3,903,034",
+    "marketCap": "$4,081,923",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -71,9 +82,9 @@
     "time": "time-not-supplied",
     "symbol": "YYAI",
     "name": "AiRWA Inc.",
-    "marketCap": "$2,947,547",
+    "marketCap": "$3,280,653",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "7"
   }
 ]
