@@ -2518,3 +2518,6 @@
 2026-12-10 01:43:22 ALERT [9] PRICE: QQQ (NQ proxy) +0.90% in 15 min (652.74)
 2026-12-10 01:46:12 NEW 12 headlines
 2026-12-10 01:46:23 NOTE [7] Dutch government pushes back on US MATCH Act forcing allies to align chip export curbs | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T14:41:00Z
+2026-12-10 01:49:12 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-10 01:49:12 NEW 12 headlines
+2026-12-10 01:49:21 NOTE [7] Dutch govt pushes back on US MATCH Act export-control push; ASML at risk | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T14:41:00Z
