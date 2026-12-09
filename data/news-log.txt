@@ -2705,3 +2705,5 @@
 2026-12-10 08:43:23 NEW 9 headlines
 2026-12-10 08:46:22 NEW 9 headlines
 2026-12-10 08:46:30 NOTE [7] Nvidia files its delayed 10-Q after missing last week's filing deadline | https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html | pub=2026-12-09T21:42:59Z
+2026-12-10 08:49:22 NEW 10 headlines
+2026-12-10 08:49:29 NOTE [7] Nvidia files its overdue 10-Q with the SEC ahead of the final Wednesday deadline | https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline | pub=2026-12-09T21:44:32Z
