@@ -2698,3 +2698,5 @@
 2026-12-10 08:34:24 NEW 9 headlines
 2026-12-10 08:34:32 NOTE [7] Broadcom beats earnings and guides strong as AI chip sales soar 245% | https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html | pub=2026-12-09T21:31:05Z
 2026-12-10 08:34:32 ALERT [8] Nvidia gets new 10-Q filing deadline after asking for more time on scandal | https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ?oc=5 | pub=2026-12-09T19:32:00Z
+2026-12-10 08:37:24 NEW 7 headlines
+2026-12-10 08:37:31 ALERT [8] Broadcom beats on earnings, strong guidance; AI chip sales up 245% amid AI selloff | https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html | pub=2026-12-09T21:36:27Z
