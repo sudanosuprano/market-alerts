@@ -1,20 +1,5 @@
 [
   {
-    "time": "2026-12-06T14:42:18",
-    "score": 8,
-    "headline": "DOJ's Blanche: no evidence Nvidia or CEO Huang committed crimes"
-  },
-  {
-    "time": "2026-12-06T16:45:22",
-    "score": 8,
-    "headline": "GOP lawmakers press Commerce Sec. Lutnick to answer on China chip export controls"
-  },
-  {
-    "time": "2026-12-06T17:48:23",
-    "score": 8,
-    "headline": "GOP Rep. Moolenaar: Huang 'certainly didn't tell us the whole truth' on Nvidia probe"
-  },
-  {
     "time": "2026-12-06T19:00:48",
     "score": 8,
     "headline": "Trump demands a 'giant' Fed rate cut days before an expected hike, pressuring the Fed chair"
@@ -248,5 +233,20 @@
     "time": "2026-12-09T04:04:00",
     "score": 8,
     "headline": "Defense bill in year-end megadeal would crack down on Nvidia and other China chip sales"
+  },
+  {
+    "time": "2026-12-09T13:28:22",
+    "score": 9,
+    "headline": "Weekly mortgage demand stalls ahead of Fed interest rate decision"
+  },
+  {
+    "time": "2026-12-09T13:28:22",
+    "score": 9,
+    "headline": "Sterling Torn Between Fed, BOE Rate-Hike Bets"
+  },
+  {
+    "time": "2026-12-09T13:28:22",
+    "score": 9,
+    "headline": "Fed rate decision live updates: Interest rates and 2027 outlook in focus - CNBC"
   }
 ]

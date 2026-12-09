@@ -2459,3 +2459,9 @@
 2026-12-10 00:22:19 NOTE [7] Dutch govt pushes back on US MATCH Act forcing allies to match chip export controls | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
 2026-12-10 00:25:12 NEW 8 headlines
 2026-12-10 00:25:21 NOTE [7] Dutch govt pushes back on US MATCH Act; ASML seen as surprise loser of Nvidia scandal | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
+2026-12-10 00:28:12 NEW 11 headlines
+2026-12-10 00:28:22 CLAUDE_ERROR: claude exit 1 : Error: Reached max turns (1)
+
+2026-12-10 00:28:22 ALERT [9] Weekly mortgage demand stalls ahead of Fed interest rate decision | https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html | pub=2026-12-09T12:00:02Z
+2026-12-10 00:28:22 ALERT [9] Sterling Torn Between Fed, BOE Rate-Hike Bets | https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main | pub=2026-12-09T11:25:00Z
+2026-12-10 00:28:22 ALERT [9] Fed rate decision live updates: Interest rates and 2027 outlook in focus - CNBC | https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE?oc=5 | pub=2026-12-09T12:03:00Z
