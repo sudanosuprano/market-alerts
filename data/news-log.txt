@@ -2733,3 +2733,5 @@
 2026-12-10 09:37:21 NEW 10 headlines
 2026-12-10 09:40:22 NEW 12 headlines
 2026-12-10 09:40:28 NOTE [7] Warren's next target is AI companies; suggests jail for AI executives who 'put people at risk' | https://news.google.com/rss/articles/CBMikAFBVV95cUxORXBSTEFrbHFLai1fSlNmTGt5aU9IcWc5T01rSGZDNnNyVmtWZVU2MG5JTExObWxFS2dlUGdWUUp0ajJ6QloxYnQ5azJyelBFT2dXYnJKN0g1X191c19JSGYxTzJncmtjOV80eGc3VHRTWjliYWtkb25wMDRvZ1J3b1k0TjB0TW1XaUhCN0pXaHE?oc=5 | pub=2026-12-09T21:05:00Z
+2026-12-10 09:43:21 NEW 10 headlines
+2026-12-10 09:43:28 NOTE [7] Warren turns to AI companies, suggests jail for AI execs who 'put people at risk' | https://news.google.com/rss/articles/CBMikAFBVV95cUxORXBSTEFrbHFLai1fSlNmTGt5aU9IcWc5T01rSGZDNnNyVmtWZVU2MG5JTExObWxFS2dlUGdWUUp0ajJ6QloxYnQ5azJyelBFT2dXYnJKN0g1X191c19JSGYxTzJncmtjOV80eGc3VHRTWjliYWtkb25wMDRvZ1J3b1k0TjB0TW1XaUhCN0pXaHE?oc=5 | pub=2026-12-09T21:05:00Z
