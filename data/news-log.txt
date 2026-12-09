@@ -2521,3 +2521,7 @@
 2026-12-10 01:49:12 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
 2026-12-10 01:49:12 NEW 12 headlines
 2026-12-10 01:49:21 NOTE [7] Dutch govt pushes back on US MATCH Act export-control push; ASML at risk | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T14:41:00Z
+2026-12-10 01:52:13 NEW 12 headlines
+2026-12-10 01:55:12 NEW 14 headlines
+2026-12-10 01:55:23 NOTE [7] Fed report flags $3T+ obligations at seven big tech firms incl. Nvidia, Oracle | https://www.bloomberg.com/news/videos/2026-12-09/robinhood-cio-urges-selectivity-as-fed-flags-ai-risks-video | pub=2026-12-09T14:49:22Z
+2026-12-10 01:55:23 NOTE [7] Dutch govt pushes back on US MATCH Act export-control alignment; ASML exposed | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T14:41:00Z
