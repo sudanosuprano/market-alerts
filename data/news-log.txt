@@ -2504,3 +2504,6 @@
 2026-12-10 01:22:22 ALERT [8] White House presses Fed to avoid another hike; Trump disapproves of 'peak hawkishness' | https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html | pub=2026-12-09T12:11:58Z
 2026-12-10 01:25:11 NEW 9 headlines
 2026-12-10 01:25:21 NOTE [7] Dutch government pushes back on US MATCH Act, which seeks to align allied chip export controls | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
+2026-12-10 01:28:11 NEW 10 headlines
+2026-12-10 01:31:11 NEW 10 headlines
+2026-12-10 01:31:19 NOTE [7] Dutch government pushes back on US MATCH Act, which pressures ASML's China sales | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
