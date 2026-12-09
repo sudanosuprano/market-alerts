@@ -2488,3 +2488,6 @@
 2026-12-10 00:58:20 NOTE [7] Dutch government pushes back on US MATCH Act, which would force allies to align export controls | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
 2026-12-10 01:01:12 NEW 8 headlines
 2026-12-10 01:01:19 NOTE [7] Dutch government pushes back against US MATCH Act to force allied export-control alignment | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
+2026-12-10 01:04:12 NEW 8 headlines
+2026-12-10 01:07:11 NEW 9 headlines
+2026-12-10 01:07:18 NOTE [7] Dutch government pushes back on Washington's MATCH Act, which would force allies to align chip export controls | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
