@@ -2217,3 +2217,18 @@
 2026-12-09 11:24:49 NEW 3 headlines
 2026-12-09 11:27:52 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
 2026-12-09 11:27:52 NEW 3 headlines
+2026-12-09 11:30:50 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 11:30:50 NEW 3 headlines
+2026-12-09 11:33:50 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 11:33:50 NEW 3 headlines
+2026-12-09 11:36:51 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 11:36:51 NEW 4 headlines
+2026-12-09 11:39:47 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 11:39:47 NEW 2 headlines
+2026-12-09 11:42:47 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 11:42:47 NEW 3 headlines
+2026-12-09 11:45:50 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 11:45:50 NEW 3 headlines
+2026-12-09 11:48:49 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 11:48:49 NEW 3 headlines
+2026-12-09 11:48:54 ALERT [8] Congress fast-tracks export controls to block Nvidia, ASML AI chip sales | https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing | pub=2026-12-09T00:12:17Z
