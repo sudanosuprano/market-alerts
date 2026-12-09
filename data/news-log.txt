@@ -2297,3 +2297,10 @@
 2026-12-09 14:09:41 NEW 2 headlines
 2026-12-09 14:12:41 NEW 3 headlines
 2026-12-09 14:12:47 NOTE [7] Trump wrote directly to Fed officials to push for lower rates | https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html | pub=2026-12-09T03:09:29Z
+2026-12-09 14:15:41 NEW 3 headlines
+2026-12-09 14:18:41 NEW 4 headlines
+2026-12-09 14:21:41 NEW 3 headlines
+2026-12-09 14:24:41 NEW 2 headlines
+2026-12-09 14:27:41 NEW 2 headlines
+2026-12-09 14:30:41 NEW 4 headlines
+2026-12-09 14:30:47 NOTE [7] Trump aide Natalie Harp emailed Fed board members demanding interest-rate cuts | https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblFGWXhtSmF0emNqcHpzd042d1dlUE5GOVdSS1pzdDRRdUMwRm1Pall5QlNEQ0JQUjdIbnNkMGF6MjQ0cTNRdWxsNVpxX0VG?oc=5 | pub=2026-12-09T02:55:00Z
