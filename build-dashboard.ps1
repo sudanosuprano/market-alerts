@@ -16,6 +16,8 @@ if ($Refresh) {
 $aheadFile = Join-Path $dataDir 'ahead-data.json'
 $ahead = if (Test-Path $aheadFile) { [IO.File]::ReadAllText($aheadFile).TrimStart([char]0xFEFF) } else { 'null' }
 
+$resultsFile = Join-Path $dataDir 'event-results.json'
+$results = if (Test-Path $resultsFile) { [IO.File]::ReadAllText($resultsFile).TrimStart([char]0xFEFF) } else { '{}' }
 $movesFile = Join-Path $dataDir 'event-moves.json'
 $moves = if (Test-Path $movesFile) { [IO.File]::ReadAllText($movesFile).TrimStart([char]0xFEFF) } else { 'null' }
 
@@ -46,13 +48,15 @@ $reports = Get-ChildItem (Join-Path $root 'reports') -Filter '*-weekly.md' -Erro
 $reportHref = if ($reports) { 'reports/' + $reports.Name } else { '' }
 
 $template = [IO.File]::ReadAllText((Join-Path $root 'dashboard-template.html'))
-$html = $template.Replace('/*WEEK_DATA*/null', $week).Replace('/*AHEAD_DATA*/null', $ahead).Replace('/*MOVES_DATA*/null', $moves).Replace('/*NEWS_DATA*/[]', $newsJson).Replace('/*REPORT_HREF*/', $reportHref).Replace('/*BUILT_AT*/', [DateTimeOffset]::UtcNow.ToString('o'))
+$html = $template.Replace('/*WEEK_DATA*/null', $week).Replace('/*AHEAD_DATA*/null', $ahead).Replace('/*MOVES_DATA*/null', $moves).Replace('/*RESULTS_DATA*/{}', $results).Replace('/*NEWS_DATA*/[]', $newsJson).Replace('/*REPORT_HREF*/', $reportHref).Replace('/*BUILT_AT*/', [DateTimeOffset]::UtcNow.ToString('o'))
 [IO.File]::WriteAllText((Join-Path $root 'dashboard.html'), $html, (New-Object Text.UTF8Encoding $false))
 
 # On GitHub: also publish to docs\ (served by GitHub Pages) with the latest Sunday report next to it
 if ($env:GITHUB_ACTIONS -eq 'true') {
   $docs = Join-Path $root 'docs'; New-Item -ItemType Directory -Force (Join-Path $docs 'reports') | Out-Null
   [IO.File]::WriteAllText((Join-Path $docs 'index.html'), $html, (New-Object Text.UTF8Encoding $false))
+  # The page polls this for fresh release results
+  [IO.File]::WriteAllText((Join-Path $docs 'event-results.json'), $results, (New-Object Text.UTF8Encoding $false))
   if ($reports) { Copy-Item $reports.FullName (Join-Path $docs "reports/$($reports.Name)") -Force }
   if (-not (Test-Path (Join-Path $docs '.nojekyll'))) { New-Item -ItemType File (Join-Path $docs '.nojekyll') | Out-Null }
 }

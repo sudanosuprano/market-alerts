@@ -88,6 +88,10 @@ foreach ($src in $feeds.Keys) {
 $keys = @($seen.Keys); if ($keys.Count -gt 4000) { $keys = $keys[-4000..-1] }
 if (-not $Backfill) { ConvertTo-Json -InputObject $keys -Compress | Out-File $seenFile -Encoding utf8 }  # backfill must not hide fresh stories from the live watcher
 
+# Hand this run's new headlines to event-results.ps1 (reads release results out of them)
+$workDir = Join-Path $dataDir 'claude-work'; New-Item -ItemType Directory -Force $workDir | Out-Null
+ConvertTo-Json -InputObject @($new | Select-Object source, title, summary, link, @{ n = 'pub'; e = { if ($_.pub) { $_.pub.ToString('o') } } }) -Depth 3 | Out-File (Join-Path $workDir 'last-headlines.json') -Encoding utf8
+
 if ($firstRun) { Write-Log "FIRST_RUN: stored $($keys.Count) existing headlines, no alerts sent."; return }
 if ($new.Count -eq 0) { return }
 Write-Log "NEW $($new.Count) headlines"

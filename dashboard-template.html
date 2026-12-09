@@ -124,6 +124,12 @@
   .cd-small .cd-clock { font-size: 17px; }
   .cd-small .cc { margin-right: 6px; }
   .cd-live .cd-clock { color: var(--red-text); }
+  .cd-result { flex: 1 1 240px; font-size: 16px; font-weight: 700; color: var(--text); }
+  .cd-result.waiting { font-size: 13px; font-weight: 400; color: var(--muted); }
+  .cd-result small { display: block; font-size: 11px; font-weight: 400; color: var(--dim); margin-top: 3px; }
+  .cd-verdict { margin-left: 8px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 2px 7px; border-radius: 6px; background: var(--gold-soft); color: var(--gold-ink); vertical-align: 2px; }
+  .cd-small .cd-result { font-size: 13px; flex-basis: 100%; }
+  .ev-result { font-size: 12px; font-weight: 700; color: var(--gold-ink); margin-top: 3px; }
   .hide-med .cd-small.med { display: none; }
   .hide-nonusd .cd-small[data-cc]:not([data-cc="USD"]) { display: none; }
   @media (max-width: 700px) { .cd-big { gap: 12px; } .cd-clock { font-size: 28px; } .cd-move { border-left: 0; padding-left: 0; } }
@@ -324,6 +330,7 @@ const NEWS = /*NEWS_DATA*/[];
 const AHEAD = /*AHEAD_DATA*/null;
 const BUILT = "/*BUILT_AT*/";
 const MOVES = /*MOVES_DATA*/null;
+const RESULTS = /*RESULTS_DATA*/{};
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -394,6 +401,7 @@ function render() {
   $('flags').innerHTML = flags.join('');
 
   // Day columns
+  const shownRes = new Set();
   $('week').innerHTML = WEEK.days.map(day => {
     const ev = WEEK.events.filter(e => e.day === day).sort((a, b) => a.sort - b.sort);
     const er = WEEK.earnings.filter(e => e.day === day).sort((a, b) => (a.tag === 'MAG7' ? 0 : a.tag === 'NQ' ? 1 : 2) - (b.tag === 'MAG7' ? 0 : b.tag === 'NQ' ? 1 : 2) || b.capB - a.capB);
@@ -411,6 +419,7 @@ function render() {
         <div>
           <div class="ev-time">${fmtT(e.sort * 1000)}<small>${fmtT(e.sort * 1000, otherTz())} ${TZS[otherTz()].short}</small></div>
           <div class="ev-title"><span class="cc">${esc(e.country)}</span>${esc(e.title)}</div>
+          ${(() => { const k = e.sort + '|' + e.country, r = RES[k]; if (!r || shownRes.has(k)) return ''; shownRes.add(k); return `<div class="ev-result">${esc(r.text)}</div>`; })()}
           <div class="ev-meta"><span class="sess ${sessCls}">${esc(e.session)}</span>${fp ? `<span>${fp}</span>` : ''}</div>
         </div></div>`;
     }).join('') : `<div class="empty">${WEEK.ffStale ? 'Feed not updated yet' : 'No red folder events'}</div>`;
@@ -466,7 +475,8 @@ function renderFed() {
     $('fedWhen').innerHTML = `${fmtDayT(f.next.utc, TZ, { weekday: 'short', day: 'numeric', month: 'short' })}, ${fmtT(f.next.utc)} <span style="font-weight:400;color:var(--dim);font-size:11px">${TZS[TZ].label}</span>${f.next.sep ? '<span class="dp" title="New projections and dot plot">DOT PLOT</span>' : ''}`;
     const ms = new Date(f.next.utc) - Date.now();
     const d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5);
-    $('fedCount').innerHTML = ms > 0 ? `in <b>${d}d ${h}h</b> · 2pm ET statement, 2:30 presser` : '<b>Decision out now</b>';
+    const fr = RES[(new Date(f.next.utc).getTime() / 1000) + '|USD'];
+    $('fedCount').innerHTML = ms > 0 ? `in <b>${d}d ${h}h</b> · 2pm ET statement, 2:30 presser` : `<b>${fr ? esc(fr.text) : 'Decision out now'}</b>`;
   }
   const o = f.outlook;
   if (o && o.text) { $('fedOutlook').hidden = false; $('fedOutlook').textContent = `Market pricing: ${o.text} (${o.source || 'source'}, checked ${fmtDate(o.updated)})`; }
@@ -559,10 +569,12 @@ const BIG = [
   { key: 'fomc', name: 'FOMC', re: /FOMC|Federal Funds Rate/i },
   { key: 'nfp', name: 'NFP · Jobs report', re: /Non-Farm|NFP/i }
 ];
-const AFTER_MS = 3 * 60000;
+// Cards stay up after release with the result: big ones 60 min, the rest 20 min
+const AFTER_BIG = 60 * 60000, AFTER_SMALL = 20 * 60000;
+let RES = RESULTS || {};
 function countdownGroups() {
   const all = [];
-  for (const e of (WEEK && WEEK.events) || []) all.push({ t: e.sort * 1000, title: e.title, cc: e.country, impact: e.impact });
+  for (const e of (WEEK && WEEK.events) || []) all.push({ t: e.sort * 1000, title: e.title, cc: e.country, impact: e.impact, fc: e.forecast, pv: e.previous });
   // Backups when the ForexFactory feed is late: the Sunday list of big US releases, and the Fed card's next meeting
   for (const e of (AHEAD && AHEAD.events) || []) all.push({ t: e.sort * 1000, title: e.title, cc: 'USD', impact: 'High', backup: true });
   const fed = AHEAD && AHEAD.fed && AHEAD.fed.next;
@@ -571,20 +583,18 @@ function countdownGroups() {
   for (const e of all) {
     if (!e.t) continue;
     const big = e.cc === 'USD' ? BIG.find(b => b.re.test(e.title)) : null;
-    // Backups only count if the feed has nothing for that release time
     const k = e.t + '|' + (big ? big.key : e.cc);
-    if (!groups.has(k)) groups.set(k, { t: e.t, big, cc: e.cc, impact: e.impact, titles: [], backupOnly: true });
+    if (!groups.has(k)) groups.set(k, { t: e.t, big, cc: e.cc, impact: e.impact, titles: [], fcs: [], rkey: (e.t / 1000) + '|' + e.cc, backupOnly: true });
     const g = groups.get(k);
     if (e.backup && !g.backupOnly) continue;   // the feed already has it
     if (!e.backup) g.backupOnly = false;
     if (e.impact === 'High') g.impact = 'High';
-    if (!g.titles.includes(e.title)) g.titles.push(e.title);
+    if (!g.titles.includes(e.title)) { g.titles.push(e.title); if (e.fc || e.pv) g.fcs.push(`${e.title}: ${e.fc ? 'fcst ' + e.fc : ''}${e.fc && e.pv ? ', ' : ''}${e.pv ? 'prev ' + e.pv : ''}`); }
   }
   // Drop backup entries when the feed already has that release (same type, same trading day)
   const list = [...groups.values()];
   return list.filter(g => !g.backupOnly || !list.some(o => o !== g && !o.backupOnly && o.big === g.big && Math.abs(o.t - g.t) < 36e5 && (g.big || o.cc === g.cc)));
-}
-function fmtLeft(ms, withHours) {
+}function fmtLeft(ms, withHours) {
   const s = Math.max(0, Math.floor(ms / 1000));
   const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
   const p = n => String(n).padStart(2, '0');
@@ -597,36 +607,58 @@ function movesHtml(key) {
     <span style="color:var(--muted)">· usually ${m.lowPts.toLocaleString()}–${m.highPts.toLocaleString()}, biggest ${m.maxPts.toLocaleString()} · last time ${m.lastPts.toLocaleString()}</span>
     <small>High–low range ${esc(m.window)} over the last ${m.n} ${label}, scaled to today's price. History, not a forecast.</small></div>`;
 }
+function resultHtml(g, big) {
+  const r = RES[g.rkey];
+  if (r) return `<div class="cd-result">${esc(r.text)}${r.verdict ? `<span class="cd-verdict">${esc(r.verdict)}</span>` : ''}<small>${r.src === 'Fed statement' ? 'From the Fed statement' : 'From the headlines'} · ${fmtT(r.t, TZ)}</small></div>`;
+  const fc = g.fcs.length ? `<small>${esc(g.fcs.slice(0, big ? 3 : 2).join(' · '))}</small>` : '';
+  return `<div class="cd-result waiting">Waiting for the numbers… usually 1–5 min${fc}</div>`;
+}
 function renderCountdown() {
   const now = Date.now(), today = nyTradingDay();
-  const groups = countdownGroups().filter(g => g.t > now - AFTER_MS).sort((a, b) => a.t - b.t);
+  const all = countdownGroups().sort((a, b) => a.t - b.t);
+  const groups = all.filter(g => g.t > now - (g.big ? AFTER_BIG : AFTER_SMALL));
   const html = [], shownBig = new Set();
   for (const g of groups) {
     const left = g.t - now, live = left <= 0;
     const when = `${fmtT(g.t, TZ, true)} ${TZS[TZ].label} · ${fmtT(g.t, otherTz())} ${TZS[otherTz()].short}`;
     const titles = esc(g.titles.slice(0, 3).join(', ') + (g.titles.length > 3 ? ` +${g.titles.length - 3} more` : ''));
+    const ago = Math.max(0, Math.round(-left / 60000));
     if (g.big && nyTradingDay(g.t) === today) {
-      if (shownBig.has(g.big.key)) continue;   // statement first, then the press conference
+      if (shownBig.has(g.big.key)) continue;   // one card per release type (the presser shows inside the statement card)
       shownBig.add(g.big.key);
+      const next = live ? all.find(o => o.big === g.big && o.t > now && o.t - g.t < 3 * 36e5) : null;
       html.push(`<div class="cd-big ${live ? 'cd-live' : ''}">
         <div><div class="cd-name">${g.big.name}</div><div class="cd-title">${titles}</div></div>
-        <div><div class="cd-clock">${live ? 'OUT NOW' : fmtLeft(left, true)}</div><div class="cd-when">${when}</div></div>
+        <div><div class="cd-clock">${live ? `OUT ${ago}m ago` : fmtLeft(left, true)}</div><div class="cd-when">${when}</div>
+          ${next ? `<div class="cd-when">${esc(next.titles[0])} in <b>${fmtLeft(next.t - now)}</b></div>` : ''}</div>
+        ${live ? resultHtml(g, true) : ''}
         ${movesHtml(g.big.key)}</div>`);
     } else if (left <= 36e5) {
       html.push(`<div class="cd-small ${g.impact === 'High' ? '' : 'med'} ${live ? 'cd-live' : ''}" data-cc="${esc(g.cc)}">
-        <span class="cd-clock">${live ? 'OUT NOW' : fmtLeft(left)}</span>
+        <span class="cd-clock">${live ? `OUT ${ago}m ago` : fmtLeft(left)}</span>
         <span><span class="cc">${esc(g.cc)}</span>${titles}</span>
-        <span class="cd-when" style="margin:0">${when}</span></div>`);
+        <span class="cd-when" style="margin:0">${when}</span>
+        ${live ? resultHtml(g, false) : ''}</div>`);
     }
   }
-  const box = $('countdowns'), next = html.join('');
-  if (box.dataset.html !== next) { box.innerHTML = next; box.dataset.html = next; }
+  const box = $('countdowns'), nextHtml = html.join('');
+  if (box.dataset.html !== nextHtml) { box.innerHTML = nextHtml; box.dataset.html = nextHtml; }
 }
-
+// While a release is fresh, fetch new results every 20s (the page itself only reloads every 5 min)
+async function pollResults() {
+  const now = Date.now();
+  const fresh = countdownGroups().some(g => g.t <= now && g.t > now - (g.big ? AFTER_BIG : AFTER_SMALL));
+  if (!fresh || location.protocol === 'file:') return;
+  try {
+    const r = await fetch('event-results.json?t=' + now, { cache: 'no-store' });
+    if (r.ok) { RES = await r.json(); renderCountdown(); render(); }
+  } catch (e) { /* offline or not published yet */ }
+}
 render();
 renderCountdown();
 setInterval(() => { $('clock') && render(); }, 60000);
 setInterval(renderCountdown, 1000);
+setInterval(pollResults, 20000);
 </script>
 </body>
 </html>

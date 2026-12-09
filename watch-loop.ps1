@@ -20,14 +20,19 @@ while ((Get-Date) -lt $end) {
   $before = if (Test-Path $log) { (Get-Item $log).Length } else { 0 }
   try { & (Join-Path $root 'news-watch.ps1') } catch { Write-Host "watch error: $($_.Exception.Message)" }
   try { & (Join-Path $root 'price-watch.ps1') } catch { Write-Host "price error: $($_.Exception.Message)" }
+  # Release results (FOMC from the Fed statement, others from headlines). Hot = a big release is due or waiting.
+  $res = @{ changed = $false; hot = $false }
+  try { $res = & (Join-Path $root 'event-results.ps1') | Select-Object -Last 1 } catch { Write-Host "results error: $($_.Exception.Message)" }
+  if ($res.changed) { try { & (Join-Path $root 'build-dashboard.ps1') } catch {} }
   $added = ''
   if ((Test-Path $log) -and (Get-Item $log).Length -gt $before) {
     $fs = [IO.File]::OpenRead($log); $fs.Position = $before
     $added = (New-Object IO.StreamReader($fs)).ReadToEnd(); $fs.Close()
     Write-Host $added.TrimEnd()
   }
-  if ($added -match ' (ALERT|NOTE) ' -or ((Get-Date) - $lastSave).TotalMinutes -ge 30) { Save-State }
-  $wait = $EverySeconds - ((Get-Date) - $started).TotalSeconds
+  if ($res.changed -or $added -match ' (ALERT|NOTE) ' -or ((Get-Date) - $lastSave).TotalMinutes -ge 30) { Save-State }
+  $every = if ($res.hot) { 60 } else { $EverySeconds }   # every minute around big releases
+  $wait = $every - ((Get-Date) - $started).TotalSeconds
   if ($wait -gt 0) { Start-Sleep -Seconds ([int]$wait) }
 }
 Save-State
