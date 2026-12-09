@@ -28,7 +28,7 @@
       "source": "CME Group video, 'A 94.6% hike probability sets the stage for the Fed and CPI'"
     }
   },
-  "generated": "2026-12-09T01:28:56.6959724+00:00",
+  "generated": "2026-12-09T03:27:09.7173143+00:00",
   "eventsUpdated": "2026-12-06",
   "weeks": [
     "2026-12-14",
@@ -123,7 +123,7 @@
       "day": "2026-12-14",
       "symbol": "ORCL",
       "name": "Oracle Corporation",
-      "capB": 295.0,
+      "capB": 287.0,
       "tag": "NQ",
       "time": "AMC"
     },
@@ -131,7 +131,7 @@
       "day": "2026-12-17",
       "symbol": "MU",
       "name": "Micron Technology, Inc.",
-      "capB": 824.0,
+      "capB": 768.0,
       "tag": "NQ",
       "time": "AMC"
     },
@@ -139,7 +139,7 @@
       "day": "2026-12-17",
       "symbol": "ACN",
       "name": "Accenture plc",
-      "capB": 172.0,
+      "capB": 166.0,
       "tag": "",
       "time": "BMO"
     },
@@ -147,7 +147,7 @@
       "day": "2026-12-17",
       "symbol": "CTAS",
       "name": "Cintas Corporation",
-      "capB": 88.0,
+      "capB": 87.0,
       "tag": "",
       "time": "BMO"
     },
@@ -155,25 +155,9 @@
       "day": "2026-12-17",
       "symbol": "NKE",
       "name": "Nike, Inc.",
-      "capB": 52.0,
+      "capB": 51.0,
       "tag": "",
       "time": "AMC"
-    },
-    {
-      "day": "2026-12-17",
-      "symbol": "HEI",
-      "name": "Heico Corporation",
-      "capB": 51.0,
-      "tag": "",
-      "time": "TBC"
-    },
-    {
-      "day": "2026-12-17",
-      "symbol": "HEI.A",
-      "name": "Heico Corporation",
-      "capB": 51.0,
-      "tag": "",
-      "time": "TBC"
     }
   ],
   "opex": [

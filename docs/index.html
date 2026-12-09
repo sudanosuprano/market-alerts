@@ -299,7 +299,7 @@
 
 <script>
 const WEEK = {
-  "generated": "2026-12-09T01:28:44.9936108+00:00",
+  "generated": "2026-12-09T03:24:44.2963110+00:00",
   "mode": "weekly",
   "title": "Week of Mon 7 Dec 2026 (NY time)",
   "days": [
@@ -678,7 +678,9 @@ const WEEK = {
     "day": "2026-12-18",
     "quad": true
   },
-  "warnings": [],
+  "warnings": [
+    "FF_CACHE: live feed failed (Response status code does not indicate success: 429 (Too Many Requests).); using cached copy from 12/09/2026 03:24:36."
+  ],
   "ffStale": false
 }
 ;
@@ -1764,7 +1766,7 @@ const AHEAD = {
       "source": "CME Group video, 'A 94.6% hike probability sets the stage for the Fed and CPI'"
     }
   },
-  "generated": "2026-12-09T01:28:56.6959724+00:00",
+  "generated": "2026-12-09T03:27:09.7173143+00:00",
   "eventsUpdated": "2026-12-06",
   "weeks": [
     "2026-12-14",
@@ -1859,7 +1861,7 @@ const AHEAD = {
       "day": "2026-12-14",
       "symbol": "ORCL",
       "name": "Oracle Corporation",
-      "capB": 295.0,
+      "capB": 287.0,
       "tag": "NQ",
       "time": "AMC"
     },
@@ -1867,7 +1869,7 @@ const AHEAD = {
       "day": "2026-12-17",
       "symbol": "MU",
       "name": "Micron Technology, Inc.",
-      "capB": 824.0,
+      "capB": 768.0,
       "tag": "NQ",
       "time": "AMC"
     },
@@ -1875,7 +1877,7 @@ const AHEAD = {
       "day": "2026-12-17",
       "symbol": "ACN",
       "name": "Accenture plc",
-      "capB": 172.0,
+      "capB": 166.0,
       "tag": "",
       "time": "BMO"
     },
@@ -1883,7 +1885,7 @@ const AHEAD = {
       "day": "2026-12-17",
       "symbol": "CTAS",
       "name": "Cintas Corporation",
-      "capB": 88.0,
+      "capB": 87.0,
       "tag": "",
       "time": "BMO"
     },
@@ -1891,25 +1893,9 @@ const AHEAD = {
       "day": "2026-12-17",
       "symbol": "NKE",
       "name": "Nike, Inc.",
-      "capB": 52.0,
+      "capB": 51.0,
       "tag": "",
       "time": "AMC"
-    },
-    {
-      "day": "2026-12-17",
-      "symbol": "HEI",
-      "name": "Heico Corporation",
-      "capB": 51.0,
-      "tag": "",
-      "time": "TBC"
-    },
-    {
-      "day": "2026-12-17",
-      "symbol": "HEI.A",
-      "name": "Heico Corporation",
-      "capB": 51.0,
-      "tag": "",
-      "time": "TBC"
     }
   ],
   "opex": [
@@ -1964,7 +1950,7 @@ const AHEAD = {
   "warnings": []
 }
 ;
-const BUILT = "2026-12-09T03:12:47.1188869+00:00";
+const BUILT = "2026-12-09T03:27:09.7504467+00:00";
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
