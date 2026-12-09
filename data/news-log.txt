@@ -2677,3 +2677,16 @@
 2026-12-10 07:52:28 ALERT [9] PRICE: QQQ (NQ proxy) +0.90% in 15 min (649.72)
 2026-12-10 07:55:25 NEW 6 headlines
 2026-12-10 07:55:31 NOTE [7] Warsh says he did not receive Trump's email urging cuts, as Fed hikes 25bp | https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcWtHemVhaVpzM29JT201Sk53UVFsZl9jc29hdkRVNmZ0Wkx1N2RPNkxPbUNmZGNtZG9ocWdZZ3FZQk9nSE9vak16WllCdHYwTTlGTWdtZmNfYkJ4c2liMWVIcGhpU3F4bFcwaHJuV1ctc0N2akJVakVEQmF0VkdHb2F5VHZKZFIwQ2tCUVlBQTVBQXJRYVVXR0d1d2NCMkZDd21IQlFRcC1kalBXWTJBc25SWkN1YXJWbFJUVml3LUxUNTdIMU9JVnVsRVdNUUR4UDhMc2lBVFBFdWxL?oc=5 | pub=2026-12-09T20:38:43Z
+2026-12-10 07:58:25 NEW 6 headlines
+2026-12-10 08:01:26 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-10 08:01:26 NEW 4 headlines
+2026-12-10 08:04:24 NEW 6 headlines
+2026-12-10 08:07:24 NEW 4 headlines
+2026-12-10 08:10:24 NEW 3 headlines
+2026-12-10 08:13:24 NEW 5 headlines
+2026-12-10 08:16:24 NEW 3 headlines
+2026-12-10 08:19:24 NEW 6 headlines
+2026-12-10 08:22:25 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-10 08:22:25 NEW 6 headlines
+2026-12-10 08:22:34 NOTE [7] Broadcom guides current-quarter revenue above estimates on strong AI chip demand | https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads | pub=2026-12-09T21:18:03Z
+2026-12-10 08:22:34 NOTE [7] Nvidia's quarterly filing is delayed; investors await it | https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?mod=rss_markets_main | pub=2026-12-09T21:20:00Z
