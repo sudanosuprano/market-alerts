@@ -2364,3 +2364,15 @@
 2026-12-09 18:45:56 NOTE [7] Houthis injure 13 in strike on Riyadh's Kingdom Tower, latest Saudi attack | https://www.bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13 | pub=2026-12-09T05:26:20Z
 2026-12-09 20:22:12 NEW 27 headlines
 2026-12-09 20:22:22 NOTE [7] Houthi strike hits Kingdom Tower in Riyadh, escalating Gulf attacks | https://www.bloomberg.com/news/videos/2026-12-09/horizons-middle-east-africa-12-9-2026-video | pub=2026-12-09T07:32:42Z
+2026-12-09 20:25:10 NEW 5 headlines
+2026-12-09 20:28:10 NEW 1 headlines
+2026-12-09 20:31:11 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-09 20:31:11 NEW 6 headlines
+2026-12-09 20:34:10 NEW 1 headlines
+2026-12-09 20:40:11 NEW 1 headlines
+2026-12-09 20:43:11 NEW 1 headlines
+2026-12-09 20:46:11 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-09 20:46:11 NEW 1 headlines
+2026-12-09 20:49:11 NEW 3 headlines
+2026-12-09 20:52:11 NEW 1 headlines
+2026-12-09 20:55:11 NEW 1 headlines
