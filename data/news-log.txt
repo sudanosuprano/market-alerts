@@ -2449,3 +2449,6 @@
 2026-12-10 00:07:13 NEW 7 headlines
 2026-12-10 00:10:13 NEW 7 headlines
 2026-12-10 00:10:19 NOTE [7] Dutch government pushes back on US MATCH Act; ASML seen as surprise loser of Nvidia scandal | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
+2026-12-10 00:13:13 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-10 00:13:13 NEW 10 headlines
+2026-12-10 00:13:23 NOTE [7] Dutch government pushes back on US MATCH Act forcing allies to align chip export controls | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
