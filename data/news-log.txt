@@ -2607,3 +2607,8 @@
 2026-12-10 05:25:35 NEW 7 headlines
 2026-12-10 05:28:34 NEW 9 headlines
 2026-12-10 05:31:34 NEW 9 headlines
+2026-12-10 05:34:35 NEW 9 headlines
+2026-12-10 05:37:35 NEW 8 headlines
+2026-12-10 05:40:34 NEW 10 headlines
+2026-12-10 05:40:42 NOTE [7] Hawley introduces bill for one-year moratorium on AI data center development | https://www.bloomberg.com/news/articles/2026-12-09/gop-senator-hawley-presses-for-moratorium-on-ai-data-centers | pub=2026-12-09T18:30:22Z
+2026-12-10 05:40:42 NOTE [7] House advances shutdown patch as Senate mulls rival plan before Friday funding lapse | https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html | pub=2026-12-09T18:39:03Z
