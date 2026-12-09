@@ -1,15 +1,5 @@
 [
   {
-    "time": "2026-12-07T19:14:07",
-    "score": 8,
-    "headline": "Vance says Huang hearing shows Congress should strengthen chip export controls"
-  },
-  {
-    "time": "2026-12-07T19:47:08",
-    "score": 8,
-    "headline": "Vance defends urging Nvidia board to rehire Huang; says Huang not federal probe target"
-  },
-  {
     "time": "2026-12-07T20:50:09",
     "score": 8,
     "headline": "Raskin digs into Musk on data center NDAs; congressional Democrats step up scrutiny of Musk"
@@ -248,5 +238,15 @@
     "time": "2026-12-09T22:22:27",
     "score": 8,
     "headline": "Nvidia cuts Jensen Huang's pay to $1, pays retention bonuses to other executives"
+  },
+  {
+    "time": "2026-12-09T22:31:35",
+    "score": 8,
+    "headline": "Nvidia says it was subpoenaed over Megaspeed; filing flags material weaknesses"
+  },
+  {
+    "time": "2026-12-09T22:31:35",
+    "score": 8,
+    "headline": "OIL: US asks shippers to move more crude via Hormuz despite Iran attacks"
   }
 ]

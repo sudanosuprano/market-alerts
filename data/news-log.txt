@@ -2724,3 +2724,8 @@
 2026-12-10 09:19:29 ALERT [8] Nvidia warns of potentially 'material' fines over Taiwan chip deliveries to one unidentified customer | https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline | pub=2026-12-09T21:44:32Z
 2026-12-10 09:22:22 NEW 10 headlines
 2026-12-10 09:22:27 ALERT [8] Nvidia cuts Jensen Huang's pay to $1, pays retention bonuses to other executives | https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=rss_markets_main | pub=2026-12-09T22:18:00Z
+2026-12-10 09:25:21 NEW 13 headlines
+2026-12-10 09:28:21 NEW 9 headlines
+2026-12-10 09:31:21 NEW 13 headlines
+2026-12-10 09:31:35 ALERT [8] Nvidia says it was subpoenaed over Megaspeed; filing flags material weaknesses | https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1 | pub=2026-12-09T22:29:12Z
+2026-12-10 09:31:35 ALERT [8] OIL: US asks shippers to move more crude via Hormuz despite Iran attacks | https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1 | pub=2026-12-09T20:46:57Z
