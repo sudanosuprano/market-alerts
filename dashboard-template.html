@@ -108,6 +108,26 @@
   label.toggle { font-size: 12px; color: var(--muted); display: flex; gap: 6px; align-items: center; cursor: pointer; user-select: none; }
   label.toggle input { accent-color: var(--gold); }
 
+  /* Countdowns: FOMC / NFP all day, everything else in the last hour */
+  .cds { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; }
+  .cds:empty { display: none; }
+  .cd-big { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; padding: 14px 18px; border-radius: 12px; background: linear-gradient(90deg, var(--panel-2), var(--panel)); border: 1px solid var(--gold); box-shadow: 0 0 24px var(--gold-glow); }
+  .cd-name { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-ink); font-weight: 800; }
+  .cd-title { font-size: 13px; color: var(--muted); margin-top: 2px; }
+  .cd-clock { font-size: 34px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--gold-ink); line-height: 1; }
+  .cd-when { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .cd-move { font-size: 13px; color: var(--text); flex: 1 1 260px; border-left: 1px solid var(--line); padding-left: 18px; }
+  .cd-move b { color: var(--gold-ink); font-size: 18px; }
+  .cd-move small { display: block; color: var(--dim); font-size: 11px; margin-top: 3px; }
+  .cd-small { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding: 8px 12px; border-radius: 8px; background: var(--panel); border-left: 3px solid var(--red); font-size: 13px; }
+  .cd-small.med { border-left-color: var(--orange); }
+  .cd-small .cd-clock { font-size: 17px; }
+  .cd-small .cc { margin-right: 6px; }
+  .cd-live .cd-clock { color: var(--red-text); }
+  .hide-med .cd-small.med { display: none; }
+  .hide-nonusd .cd-small[data-cc]:not([data-cc="USD"]) { display: none; }
+  @media (max-width: 700px) { .cd-big { gap: 12px; } .cd-clock { font-size: 28px; } .cd-move { border-left: 0; padding-left: 0; } }
+
   .flags { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
   .flag { font-size: 13px; padding: 8px 12px; border-radius: 8px; background: var(--panel); border-left: 3px solid var(--edge); }
   .flag.warn { border-left-color: var(--orange); color: var(--warn-text); }
@@ -265,6 +285,7 @@
   </div>
 </header>
 
+<div class="cds" id="countdowns"></div>
 <div class="flags" id="flags"></div>
 
 <div class="layout">
@@ -302,6 +323,7 @@ const WEEK = /*WEEK_DATA*/null;
 const NEWS = /*NEWS_DATA*/[];
 const AHEAD = /*AHEAD_DATA*/null;
 const BUILT = "/*BUILT_AT*/";
+const MOVES = /*MOVES_DATA*/null;
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -314,9 +336,9 @@ function ago(iso) {
   return Math.round(h / 24) + 'd ago';
 }
 // Current NY trading day: from 6pm ET it's already the next day's session
-function nyTradingDay() {
+function nyTradingDay(t = Date.now()) {
   const parts = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hour12: false })
-    .formatToParts(new Date()).map(p => [p.type, p.value]));
+    .formatToParts(new Date(t)).map(p => [p.type, p.value]));
   const d = new Date(`${parts.year}-${parts.month}-${parts.day}T12:00:00`);
   if (+parts.hour >= 18) d.setDate(d.getDate() + 1);
   while (d.getDay() === 0 || d.getDay() === 6) d.setDate(d.getDate() + 1);
@@ -531,8 +553,80 @@ for (const [id, cls, def, hideWhenOff] of [['tMed', 'hide-med', true, true], ['t
   const apply = () => { document.body.classList.toggle(cls, hideWhenOff ? !el.checked : el.checked); localStorage.setItem(id, el.checked ? '1' : '0'); };
   el.addEventListener('change', apply); apply();
 }
+// ---- Countdowns: FOMC and NFP get a big card all trading day; any other red/orange event gets a
+// small countdown in its last hour. Each stays up 3 minutes after release ("OUT NOW").
+const BIG = [
+  { key: 'fomc', name: 'FOMC', re: /FOMC|Federal Funds Rate/i },
+  { key: 'nfp', name: 'NFP · Jobs report', re: /Non-Farm|NFP/i }
+];
+const AFTER_MS = 3 * 60000;
+function countdownGroups() {
+  const all = [];
+  for (const e of (WEEK && WEEK.events) || []) all.push({ t: e.sort * 1000, title: e.title, cc: e.country, impact: e.impact });
+  // Backups when the ForexFactory feed is late: the Sunday list of big US releases, and the Fed card's next meeting
+  for (const e of (AHEAD && AHEAD.events) || []) all.push({ t: e.sort * 1000, title: e.title, cc: 'USD', impact: 'High', backup: true });
+  const fed = AHEAD && AHEAD.fed && AHEAD.fed.next;
+  if (fed) all.push({ t: +new Date(fed.utc), title: 'FOMC rate decision', cc: 'USD', impact: 'High', backup: true });
+  const groups = new Map();
+  for (const e of all) {
+    if (!e.t) continue;
+    const big = e.cc === 'USD' ? BIG.find(b => b.re.test(e.title)) : null;
+    // Backups only count if the feed has nothing for that release time
+    const k = e.t + '|' + (big ? big.key : e.cc);
+    if (!groups.has(k)) groups.set(k, { t: e.t, big, cc: e.cc, impact: e.impact, titles: [], backupOnly: true });
+    const g = groups.get(k);
+    if (e.backup && !g.backupOnly) continue;   // the feed already has it
+    if (!e.backup) g.backupOnly = false;
+    if (e.impact === 'High') g.impact = 'High';
+    if (!g.titles.includes(e.title)) g.titles.push(e.title);
+  }
+  // Drop backup entries when the feed already has that release (same type, same trading day)
+  const list = [...groups.values()];
+  return list.filter(g => !g.backupOnly || !list.some(o => o !== g && !o.backupOnly && o.big === g.big && Math.abs(o.t - g.t) < 36e5 && (g.big || o.cc === g.cc)));
+}
+function fmtLeft(ms, withHours) {
+  const s = Math.max(0, Math.floor(ms / 1000));
+  const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
+  const p = n => String(n).padStart(2, '0');
+  return withHours || h ? `${h}:${p(m)}:${p(sec)}` : `${p(m)}:${p(sec)}`;
+}
+function movesHtml(key) {
+  const m = MOVES && MOVES[key]; if (!m) return '';
+  const label = key === 'fomc' ? 'FOMCs' : 'jobs reports';
+  return `<div class="cd-move">Typical NQ move: <b>~${m.medianPts.toLocaleString()} pts</b>
+    <span style="color:var(--muted)">· usually ${m.lowPts.toLocaleString()}–${m.highPts.toLocaleString()}, biggest ${m.maxPts.toLocaleString()} · last time ${m.lastPts.toLocaleString()}</span>
+    <small>High–low range ${esc(m.window)} over the last ${m.n} ${label}, scaled to today's price. History, not a forecast.</small></div>`;
+}
+function renderCountdown() {
+  const now = Date.now(), today = nyTradingDay();
+  const groups = countdownGroups().filter(g => g.t > now - AFTER_MS).sort((a, b) => a.t - b.t);
+  const html = [], shownBig = new Set();
+  for (const g of groups) {
+    const left = g.t - now, live = left <= 0;
+    const when = `${fmtT(g.t, TZ, true)} ${TZS[TZ].label} · ${fmtT(g.t, otherTz())} ${TZS[otherTz()].short}`;
+    const titles = esc(g.titles.slice(0, 3).join(', ') + (g.titles.length > 3 ? ` +${g.titles.length - 3} more` : ''));
+    if (g.big && nyTradingDay(g.t) === today) {
+      if (shownBig.has(g.big.key)) continue;   // statement first, then the press conference
+      shownBig.add(g.big.key);
+      html.push(`<div class="cd-big ${live ? 'cd-live' : ''}">
+        <div><div class="cd-name">${g.big.name}</div><div class="cd-title">${titles}</div></div>
+        <div><div class="cd-clock">${live ? 'OUT NOW' : fmtLeft(left, true)}</div><div class="cd-when">${when}</div></div>
+        ${movesHtml(g.big.key)}</div>`);
+    } else if (left <= 36e5) {
+      html.push(`<div class="cd-small ${g.impact === 'High' ? '' : 'med'} ${live ? 'cd-live' : ''}" data-cc="${esc(g.cc)}">
+        <span class="cd-clock">${live ? 'OUT NOW' : fmtLeft(left)}</span>
+        <span><span class="cc">${esc(g.cc)}</span>${titles}</span>
+        <span class="cd-when" style="margin:0">${when}</span></div>`);
+    }
+  }
+  const box = $('countdowns'), next = html.join('');
+  if (box.dataset.html !== next) { box.innerHTML = next; box.dataset.html = next; }
+}
+
 render();
+renderCountdown();
 setInterval(() => { $('clock') && render(); }, 60000);
+setInterval(renderCountdown, 1000);
 </script>
 </body>
 </html>

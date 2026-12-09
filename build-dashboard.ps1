@@ -10,10 +10,14 @@ $root = $PSScriptRoot
 $dataDir = Join-Path $root 'data'
 if ($Refresh) {
   & (Join-Path $root 'gather-data.ps1') -Mode weekly -Week current -Quiet
+  try { & (Join-Path $root 'event-moves.ps1') | Out-Null } catch { Write-Warning "event-moves failed: $($_.Exception.Message)" }
   try { & (Join-Path $root 'gather-ahead.ps1') } catch { Write-Warning "gather-ahead failed: $($_.Exception.Message)" }
 }
 $aheadFile = Join-Path $dataDir 'ahead-data.json'
 $ahead = if (Test-Path $aheadFile) { [IO.File]::ReadAllText($aheadFile).TrimStart([char]0xFEFF) } else { 'null' }
+
+$movesFile = Join-Path $dataDir 'event-moves.json'
+$moves = if (Test-Path $movesFile) { [IO.File]::ReadAllText($movesFile).TrimStart([char]0xFEFF) } else { 'null' }
 
 $weekFile = Join-Path $dataDir 'week-current-data.json'
 $week = if (Test-Path $weekFile) { [IO.File]::ReadAllText($weekFile).TrimStart([char]0xFEFF) } else { 'null' }
@@ -42,7 +46,7 @@ $reports = Get-ChildItem (Join-Path $root 'reports') -Filter '*-weekly.md' -Erro
 $reportHref = if ($reports) { 'reports/' + $reports.Name } else { '' }
 
 $template = [IO.File]::ReadAllText((Join-Path $root 'dashboard-template.html'))
-$html = $template.Replace('/*WEEK_DATA*/null', $week).Replace('/*AHEAD_DATA*/null', $ahead).Replace('/*NEWS_DATA*/[]', $newsJson).Replace('/*REPORT_HREF*/', $reportHref).Replace('/*BUILT_AT*/', [DateTimeOffset]::UtcNow.ToString('o'))
+$html = $template.Replace('/*WEEK_DATA*/null', $week).Replace('/*AHEAD_DATA*/null', $ahead).Replace('/*MOVES_DATA*/null', $moves).Replace('/*NEWS_DATA*/[]', $newsJson).Replace('/*REPORT_HREF*/', $reportHref).Replace('/*BUILT_AT*/', [DateTimeOffset]::UtcNow.ToString('o'))
 [IO.File]::WriteAllText((Join-Path $root 'dashboard.html'), $html, (New-Object Text.UTF8Encoding $false))
 
 # On GitHub: also publish to docs\ (served by GitHub Pages) with the latest Sunday report next to it
