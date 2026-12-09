@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-07T17:04:46",
-    "score": 8,
-    "headline": "Investor sues Nvidia directors for reinstating Huang as CEO after affair revelations"
-  },
-  {
     "time": "2026-12-07T17:13:49",
     "score": 8,
     "headline": "Nvidia hires Russell Reynolds to find its first-ever chief compliance officer"
@@ -248,5 +243,10 @@
     "time": "2026-12-09T22:07:30",
     "score": 8,
     "headline": "Nvidia files delayed 10-Q after five-day lag over internal-controls concerns"
+  },
+  {
+    "time": "2026-12-09T22:16:30",
+    "score": 8,
+    "headline": "Nvidia discloses SEC, DOJ, Commerce and multiple state probes tied to Megaspeed"
   }
 ]
