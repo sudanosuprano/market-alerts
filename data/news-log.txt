@@ -2624,5 +2624,5 @@
 2026-12-10 06:01:34 NEW 9 headlines
 2026-12-10 06:01:43 NOTE [7] Warren launches fresh push to regulate AI and Big Tech, citing Huang grilling | https://www.bloomberg.com/news/articles/2026-12-09/warren-to-blast-big-tech-gods-in-fresh-push-to-regulate-ai | pub=2026-12-09T18:48:41Z
 2026-12-10 06:01:43 ALERT [8] Fed releases Dec 8-9 FOMC economic projections and dot plot for 2027 path | https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm | pub=2026-12-09T19:00:00Z
-2026-12-10 06:04:35 NEW 12 headlines
-2026-12-10 06:04:42 ALERT [8] Fed raises rates 25bp; projects two more hikes in 2027, signaling urgency | https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027 | pub=2026-12-09T19:00:01Z
+2026-12-10 06:10:28 NEW 17 headlines
+2026-12-10 06:10:36 ALERT [8] Fed raises rates 25bp and penciles in 50bp more hikes for 2027 | https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027 | pub=2026-12-09T19:00:01Z
