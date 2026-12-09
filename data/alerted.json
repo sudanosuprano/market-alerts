@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-07T20:50:09",
-    "score": 8,
-    "headline": "Raskin digs into Musk on data center NDAs; congressional Democrats step up scrutiny of Musk"
-  },
-  {
     "time": "2026-12-07T21:08:05",
     "score": 8,
     "headline": "Nvidia GC Tim Teter left lawmakers with more questions on export compliance, transcript shows"
@@ -248,5 +243,10 @@
     "time": "2026-12-09T22:31:35",
     "score": 8,
     "headline": "OIL: US asks shippers to move more crude via Hormuz despite Iran attacks"
+  },
+  {
+    "time": "2026-12-09T22:49:31",
+    "score": 8,
+    "headline": "Nvidia 10-Q discloses multiple securities lawsuits tied to Megaspeed"
   }
 ]
