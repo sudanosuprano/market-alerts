@@ -2693,3 +2693,5 @@
 2026-12-10 08:25:24 NEW 7 headlines
 2026-12-10 08:28:24 NEW 5 headlines
 2026-12-10 08:28:28 NOTE [7] Broadcom beats earnings and guides strong as AI chip sales rise 245%, amid an AI-spending selloff | https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html | pub=2026-12-09T21:26:42Z
+2026-12-10 08:31:24 NEW 8 headlines
+2026-12-10 08:31:31 NOTE [7] Broadcom beats earnings, issues strong guidance as AI chip sales jump 245% | https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html | pub=2026-12-09T21:31:05Z
