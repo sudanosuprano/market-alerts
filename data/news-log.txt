@@ -2702,3 +2702,6 @@
 2026-12-10 08:37:31 ALERT [8] Broadcom beats on earnings, strong guidance; AI chip sales up 245% amid AI selloff | https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html | pub=2026-12-09T21:36:27Z
 2026-12-10 08:40:23 NEW 9 headlines
 2026-12-10 08:40:28 ALERT [9] PRICE: QQQ (NQ proxy) -1.44% in 15 min (644.00)
+2026-12-10 08:43:23 NEW 9 headlines
+2026-12-10 08:46:22 NEW 9 headlines
+2026-12-10 08:46:30 NOTE [7] Nvidia files its delayed 10-Q after missing last week's filing deadline | https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html | pub=2026-12-09T21:42:59Z
