@@ -2584,3 +2584,14 @@
 2026-12-10 04:22:39 NOTE [7] Nvidia shares turn positive ahead of deadline to file its delayed 10-Q | https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-surveillance-12-9-2026-video | pub=2026-12-09T16:25:40Z
 2026-12-10 04:25:32 NEW 7 headlines
 2026-12-10 04:25:38 NOTE [7] Nvidia's quarterly report is delayed; markets await its filing deadline | https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1 | pub=2026-12-09T17:22:42Z
+2026-12-10 04:28:34 NEW 6 headlines
+2026-12-10 04:31:33 NEW 6 headlines
+2026-12-10 04:34:33 NEW 7 headlines
+2026-12-10 04:37:33 NEW 4 headlines
+2026-12-10 04:40:34 NEW 5 headlines
+2026-12-10 04:43:33 NEW 8 headlines
+2026-12-10 04:46:34 NEW 6 headlines
+2026-12-10 04:49:33 NEW 8 headlines
+2026-12-10 04:52:33 NEW 6 headlines
+2026-12-10 04:55:33 NEW 7 headlines
+2026-12-10 04:58:33 NEW 6 headlines
