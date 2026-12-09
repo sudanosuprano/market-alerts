@@ -2280,3 +2280,14 @@
 2026-12-09 13:24:41 NEW 4 headlines
 2026-12-09 13:27:41 NEW 4 headlines
 2026-12-09 13:30:41 NEW 5 headlines
+2026-12-09 13:33:41 NEW 4 headlines
+2026-12-09 13:36:41 NEW 4 headlines
+2026-12-09 13:39:41 NEW 6 headlines
+2026-12-09 13:42:41 NEW 4 headlines
+2026-12-09 13:45:41 NEW 3 headlines
+2026-12-09 13:48:41 NEW 3 headlines
+2026-12-09 13:51:41 NEW 3 headlines
+2026-12-09 13:54:40 NEW 5 headlines
+2026-12-09 13:57:41 NEW 6 headlines
+2026-12-09 14:00:42 NEW 5 headlines
+2026-12-09 14:00:48 NOTE [7] Trump aide Natalie Harp emailed Fed governors demanding interest-rate cuts | https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html | pub=2026-12-09T02:57:24Z
