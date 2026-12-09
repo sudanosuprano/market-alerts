@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-07T19:02:10",
-    "score": 8,
-    "headline": "Trump threatens troop moves, Ukraine aid cuts if government funding lapses by week's end"
-  },
-  {
     "time": "2026-12-07T19:14:07",
     "score": 8,
     "headline": "Vance says Huang hearing shows Congress should strengthen chip export controls"
@@ -248,5 +243,10 @@
     "time": "2026-12-09T22:19:29",
     "score": 8,
     "headline": "Nvidia warns of potentially 'material' fines over Taiwan chip deliveries to one unidentified customer"
+  },
+  {
+    "time": "2026-12-09T22:22:27",
+    "score": 8,
+    "headline": "Nvidia cuts Jensen Huang's pay to $1, pays retention bonuses to other executives"
   }
 ]
