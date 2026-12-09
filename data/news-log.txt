@@ -2790,3 +2790,6 @@
 2026-12-10 10:49:26 NOTE [7] China's worst credit selloff in years; doubts on local govts rescuing state-backed firms | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
 2026-12-10 10:52:20 NEW 18 headlines
 2026-12-10 10:52:28 NOTE [7] China's worst credit stress in years; doubts on local govts rescuing state-backed firms | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
+2026-12-10 10:55:20 NEW 19 headlines
+2026-12-10 10:55:29 NOTE [7] China credit selloff, worst in years, sparks contagion fears over local govt bailouts | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
+2026-12-10 10:55:29 ALERT [8] Nvidia reviews security-clearance compliance after Huang's congressional testimony scandal | https://www.bloomberg.com/news/articles/2026-12-09/nvidia-reviews-security-clearance-compliance-after-huang-scandal | pub=2026-12-09T23:03:50Z

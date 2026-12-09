@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-07T23:32:24",
-    "score": 8,
-    "headline": "Teter transcript: Nvidia GC was surprised by Huang's non-answers to lawmakers"
-  },
-  {
     "time": "2026-12-07T23:35:22",
     "score": 8,
     "headline": "Nvidia blocked several Super Micro sales over smuggled-chip concerns, per GC testimony"
@@ -248,5 +243,10 @@
     "time": "2026-12-09T23:43:28",
     "score": 8,
     "headline": "Rubio says US agencies differ over chip exports and Nvidia-linked spy scandal"
+  },
+  {
+    "time": "2026-12-09T23:55:29",
+    "score": 8,
+    "headline": "Nvidia reviews security-clearance compliance after Huang's congressional testimony scandal"
   }
 ]
