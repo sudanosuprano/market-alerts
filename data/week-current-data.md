@@ -1,6 +1,6 @@
 # Market data pack: weekly
 Week of Mon 7 Dec 2026 (NY time)
-Generated Wed 9 Dec 2:24PM local (Australia/Sydney). Local times first, NY time in brackets.
+Generated Wed 9 Dec 4:44PM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
 - Tue 8 Dec 12:30AM (Mon 8:30AM ET) **EUR** ECB President-Designate Hernandez de Cos Speaks
@@ -49,4 +49,4 @@ Next ES/NQ roll date: Thu 10 Dec 2026
 None in this window.
 
 ## Warnings
-- FF_CACHE: live feed failed (Response status code does not indicate success: 429 (Too Many Requests).); using cached copy from 12/09/2026 03:24:36.
+None. All sources loaded.

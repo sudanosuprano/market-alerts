@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T03:24:44.2963110+00:00",
+  "generated": "2026-12-09T05:44:47.8036939+00:00",
   "mode": "weekly",
   "title": "Week of Mon 7 Dec 2026 (NY time)",
   "days": [
@@ -378,8 +378,6 @@
     "day": "2026-12-18",
     "quad": true
   },
-  "warnings": [
-    "FF_CACHE: live feed failed (Response status code does not indicate success: 429 (Too Many Requests).); using cached copy from 12/09/2026 03:24:36."
-  ],
+  "warnings": [],
   "ffStale": false
 }
