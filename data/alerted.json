@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-07T14:37:51",
-    "score": 8,
-    "headline": "NYT: How Jensen Huang avoids taxes on billions in Nvidia shares"
-  },
-  {
     "time": "2026-12-07T15:07:47",
     "score": 8,
     "headline": "Senate GOP's Budd says Lutnick's Commerce Dept 'went badly wrong' on Nvidia; probe must continue"
@@ -248,5 +243,10 @@
     "time": "2026-12-09T21:37:31",
     "score": 8,
     "headline": "Broadcom beats on earnings, strong guidance; AI chip sales up 245% amid AI selloff"
+  },
+  {
+    "time": "2026-12-09T22:01:28",
+    "score": 8,
+    "headline": "Nvidia files overdue 10-Q with SEC ahead of final Wednesday deadline"
   }
 ]
