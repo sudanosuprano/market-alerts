@@ -2481,3 +2481,6 @@
 2026-12-10 00:52:12 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
 2026-12-10 00:52:12 NEW 8 headlines
 2026-12-10 00:52:18 NOTE [7] Dutch government pushes back on US MATCH Act, which would force allies to align chip export controls | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
+2026-12-10 00:55:12 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-10 00:55:12 NEW 9 headlines
+2026-12-10 00:55:21 ALERT [8] Megaspeed disowns exec Sam Shao, named in DOJ Nvidia chip smuggling probe | https://www.bloomberg.com/news/articles/2026-12-09/megaspeed-says-it-never-authorized-sam-shao-to-act-on-its-behalf | pub=2026-12-09T13:37:04Z
