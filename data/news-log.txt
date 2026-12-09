@@ -2352,3 +2352,5 @@
 
 2026-12-09 18:30:52 NEW 2 headlines
 2026-12-09 18:30:57 NOTE [7] Houthis injure 13 in strike on Riyadh's Kingdom Tower, latest Saudi attack | https://www.bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13 | pub=2026-12-09T05:26:20Z
+2026-12-09 18:33:51 NEW 1 headlines
+2026-12-09 18:33:56 NOTE [7] Houthis injure 13 in strike on Riyadh's Kingdom Tower, latest Saudi-Houthi escalation | https://www.bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13 | pub=2026-12-09T05:26:20Z
