@@ -2252,3 +2252,8 @@
 2026-12-09 12:15:50 NEW 4 headlines
 2026-12-09 12:18:51 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
 2026-12-09 12:18:51 NEW 4 headlines
+2026-12-09 12:21:49 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 12:21:49 NEW 3 headlines
+2026-12-09 12:24:48 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 12:24:48 NEW 8 headlines
+2026-12-09 12:24:53 NOTE [7] Trump sharply criticizes the Fed a day before its expected 25bp hike to 4-4.25% | https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike | pub=2026-12-09T01:09:50Z
