@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-07T23:26:23",
-    "score": 8,
-    "headline": "Sen. Reed: Huang and Teter showed a 'deliberate strategy' to avoid knowing facts; Lutnick accountable"
-  },
-  {
     "time": "2026-12-07T23:32:24",
     "score": 8,
     "headline": "Teter transcript: Nvidia GC was surprised by Huang's non-answers to lawmakers"
@@ -248,5 +243,10 @@
     "time": "2026-12-09T23:19:30",
     "score": 8,
     "headline": "Warren shifts to AI companies, cites Nvidia, suggests jail time for AI executives"
+  },
+  {
+    "time": "2026-12-09T23:43:28",
+    "score": 8,
+    "headline": "Rubio says US agencies differ over chip exports and Nvidia-linked spy scandal"
   }
 ]
