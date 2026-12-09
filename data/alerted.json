@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-07T12:52:45",
-    "score": 8,
-    "headline": "Tesla and SpaceX call off merger talks, the largest deal of all time; TSLA slides"
-  },
-  {
     "time": "2026-12-07T13:22:47",
     "score": 8,
     "headline": "Huang faces more House Intelligence hearings this week; EU to launch tariff measures"
@@ -248,5 +243,10 @@
     "time": "2026-12-09T19:01:43",
     "score": 8,
     "headline": "Fed releases Dec 8-9 FOMC economic projections and dot plot for 2027 path"
+  },
+  {
+    "time": "2026-12-09T19:04:42",
+    "score": 8,
+    "headline": "Fed raises rates 25bp; projects two more hikes in 2027, signaling urgency"
   }
 ]
