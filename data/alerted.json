@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-07T06:01:44",
-    "score": 8,
-    "headline": "OIL: Spate of attacks on tankers near Fujairah threatens Persian Gulf oil exports"
-  },
-  {
     "time": "2026-12-07T10:07:36",
     "score": 8,
     "headline": "NYT analysis: dozens of SE Asia data centers with deep China ties, many backed by US money, built on Nvidia chips"
@@ -248,5 +243,10 @@
     "time": "2026-12-09T14:43:22",
     "score": 8,
     "headline": "Huang due at House Intel Committee closed-door hearing on Chinese espionage risks"
+  },
+  {
+    "time": "2026-12-09T15:43:35",
+    "score": 8,
+    "headline": "Meta investigated for blocking rival AI assistants from using WhatsApp"
   }
 ]
