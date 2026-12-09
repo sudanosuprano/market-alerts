@@ -2616,3 +2616,5 @@
 2026-12-10 05:43:41 NOTE [7] Rubio calls for thorough US review of AI chip diversion to China | https://www.bloomberg.com/news/articles/2026-12-09/rubio-calls-for-thorough-review-of-ai-chip-diversion-to-china | pub=2026-12-09T18:30:25Z
 2026-12-10 05:46:34 NEW 8 headlines
 2026-12-10 05:46:41 NOTE [7] House passes shutdown stopgap; Senate stalls over limits on Iran military action | https://www.bloomberg.com/news/articles/2026-12-09/house-passes-shutdown-stopgap-while-iran-war-fight-stalls-senate | pub=2026-12-09T18:38:50Z
+2026-12-10 05:49:34 NEW 9 headlines
+2026-12-10 05:49:39 ALERT [8] Rubio calls for review and enforcement on AI chip diversion to China | https://www.bloomberg.com/news/articles/2026-12-09/rubio-calls-for-thorough-review-of-ai-chip-diversion-to-china | pub=2026-12-09T18:30:25Z
