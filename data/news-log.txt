@@ -2614,3 +2614,5 @@
 2026-12-10 05:40:42 NOTE [7] House advances shutdown patch as Senate mulls rival plan before Friday funding lapse | https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html | pub=2026-12-09T18:39:03Z
 2026-12-10 05:43:36 NEW 6 headlines
 2026-12-10 05:43:41 NOTE [7] Rubio calls for thorough US review of AI chip diversion to China | https://www.bloomberg.com/news/articles/2026-12-09/rubio-calls-for-thorough-review-of-ai-chip-diversion-to-china | pub=2026-12-09T18:30:25Z
+2026-12-10 05:46:34 NEW 8 headlines
+2026-12-10 05:46:41 NOTE [7] House passes shutdown stopgap; Senate stalls over limits on Iran military action | https://www.bloomberg.com/news/articles/2026-12-09/house-passes-shutdown-stopgap-while-iran-war-fight-stalls-senate | pub=2026-12-09T18:38:50Z
