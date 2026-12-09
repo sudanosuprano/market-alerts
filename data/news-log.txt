@@ -2618,3 +2618,9 @@
 2026-12-10 05:46:41 NOTE [7] House passes shutdown stopgap; Senate stalls over limits on Iran military action | https://www.bloomberg.com/news/articles/2026-12-09/house-passes-shutdown-stopgap-while-iran-war-fight-stalls-senate | pub=2026-12-09T18:38:50Z
 2026-12-10 05:49:34 NEW 9 headlines
 2026-12-10 05:49:39 ALERT [8] Rubio calls for review and enforcement on AI chip diversion to China | https://www.bloomberg.com/news/articles/2026-12-09/rubio-calls-for-thorough-review-of-ai-chip-diversion-to-china | pub=2026-12-09T18:30:25Z
+2026-12-10 05:52:34 NEW 5 headlines
+2026-12-10 05:55:34 NEW 6 headlines
+2026-12-10 05:58:35 NEW 7 headlines
+2026-12-10 06:01:34 NEW 9 headlines
+2026-12-10 06:01:43 NOTE [7] Warren launches fresh push to regulate AI and Big Tech, citing Huang grilling | https://www.bloomberg.com/news/articles/2026-12-09/warren-to-blast-big-tech-gods-in-fresh-push-to-regulate-ai | pub=2026-12-09T18:48:41Z
+2026-12-10 06:01:43 ALERT [8] Fed releases Dec 8-9 FOMC economic projections and dot plot for 2027 path | https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm | pub=2026-12-09T19:00:00Z
