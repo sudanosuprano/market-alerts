@@ -2664,3 +2664,10 @@
 2026-12-10 07:25:23 NEW 6 headlines
 2026-12-10 07:25:30 NOTE [7] Nvidia faces a critical SEC deadline; details not given in the preview | https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-open-interest-12-9-2026-video | pub=2026-12-09T19:53:00Z
 2026-12-10 07:25:31 ALERT [9] PRICE: QQQ (NQ proxy) -0.77% in 15 min (644.42)
+2026-12-10 07:28:24 NEW 5 headlines
+2026-12-10 07:31:24 NEW 3 headlines
+2026-12-10 07:34:24 NEW 4 headlines
+2026-12-10 07:37:24 NEW 3 headlines
+2026-12-10 07:40:24 NEW 4 headlines
+2026-12-10 07:43:24 NEW 3 headlines
+2026-12-10 07:43:28 NOTE [7] Apollo's Rowan says a 'whole wave' of insurers will collapse (private credit/insurance stress) | https://news.google.com/rss/articles/CBMisAFBVV95cUxOMnRyUXlTZ0VBNXdjUnZycFJ5NThmYVdRck82MUlDeVd5MkhIMmROOWk1Z0JQamRmUVROdUl1VnFHVDBQNUdyZkhzcUNCUlVsT3BZNWE0d2RnNUp6NEZ1c1cwbjVDQ1VGb05ON2F1UGNfSFVEaHFIcWU2RDU5VndDaEZvR3AzTDJoVHVfNFlJWklDZzlVLU5HQjBaMGR6N0F5ZlM5LV9YZHV6a3k3MS1iVw?oc=5 | pub=2026-12-09T18:34:56Z
