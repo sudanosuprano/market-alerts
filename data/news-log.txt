@@ -2293,3 +2293,7 @@
 2026-12-09 14:00:48 NOTE [7] Trump aide Natalie Harp emailed Fed governors demanding interest-rate cuts | https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html | pub=2026-12-09T02:57:24Z
 2026-12-09 14:03:41 NEW 4 headlines
 2026-12-09 14:03:49 NOTE [7] Trump aide Natalie Harp emailed Fed governors demanding rate cuts as Fed nears hike | https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html | pub=2026-12-09T03:01:08Z
+2026-12-09 14:06:41 NEW 3 headlines
+2026-12-09 14:09:41 NEW 2 headlines
+2026-12-09 14:12:41 NEW 3 headlines
+2026-12-09 14:12:47 NOTE [7] Trump wrote directly to Fed officials to push for lower rates | https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html | pub=2026-12-09T03:09:29Z
