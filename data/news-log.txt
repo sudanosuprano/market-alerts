@@ -2457,3 +2457,5 @@
 2026-12-10 00:19:18 NOTE [7] Dutch government pushes back on US MATCH Act, which would force allies to align export controls; ASML seen exposed | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
 2026-12-10 00:22:13 NEW 7 headlines
 2026-12-10 00:22:19 NOTE [7] Dutch govt pushes back on US MATCH Act forcing allies to match chip export controls | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
+2026-12-10 00:25:12 NEW 8 headlines
+2026-12-10 00:25:21 NOTE [7] Dutch govt pushes back on US MATCH Act; ASML seen as surprise loser of Nvidia scandal | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
