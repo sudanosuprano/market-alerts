@@ -2652,3 +2652,9 @@
 2026-12-10 06:58:24 NEW 3 headlines
 2026-12-10 07:01:24 NEW 2 headlines
 2026-12-10 07:01:28 NOTE [7] Warsh says he did not get one of the White House emails urging Fed action before the rate vote | https://www.bloomberg.com/news/videos/2026-12-09/warsh-says-he-didn-t-receive-emails-from-white-house-video | pub=2026-12-09T19:57:07Z
+2026-12-10 07:04:24 NEW 4 headlines
+2026-12-10 07:07:24 NEW 2 headlines
+2026-12-10 07:10:23 NEW 3 headlines
+2026-12-10 07:13:24 NEW 7 headlines
+2026-12-10 07:13:31 NOTE [7] Warsh: Fed not behind the curve; inflation too high, labor largely in balance | https://www.bloomberg.com/news/videos/2026-12-09/warsh-says-fed-is-not-behind-the-curve-on-rates-video | pub=2026-12-09T20:07:03Z
+2026-12-10 07:13:31 NOTE [7] Warsh says he never got Trump's email urging rate cuts before the vote | https://www.bloomberg.com/news/articles/2026-12-09/warsh-says-he-did-not-receive-emails-from-white-house | pub=2026-12-09T19:48:49Z
