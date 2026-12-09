@@ -2776,3 +2776,5 @@
 2026-12-10 10:31:26 NOTE [7] China credit selloff, worst in years; doubts on local govts rescuing state-backed firms | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
 2026-12-10 10:34:20 NEW 14 headlines
 2026-12-10 10:34:27 NOTE [7] China credit stress: biggest selloff in years, doubts over local govt rescues of SOEs | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
+2026-12-10 10:37:20 NEW 15 headlines
+2026-12-10 10:37:27 NOTE [7] China credit selloff, worst in years; contagion fears as local govts may balk at bailouts | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
