@@ -2527,3 +2527,9 @@
 2026-12-10 01:55:23 NOTE [7] Dutch govt pushes back on US MATCH Act export-control alignment; ASML exposed | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T14:41:00Z
 2026-12-10 01:58:12 NEW 17 headlines
 2026-12-10 02:01:12 NEW 14 headlines
+2026-12-10 02:04:31 NEW 16 headlines
+2026-12-10 02:07:31 NEW 6 headlines
+2026-12-10 02:10:30 NEW 2 headlines
+2026-12-10 02:13:30 NEW 1 headlines
+2026-12-10 02:16:30 NEW 2 headlines
+2026-12-10 02:16:35 NOTE [7] Nvidia's quarterly report is delayed; investors await its filing deadline as Nasdaq rebounds | https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1 | pub=2026-12-09T15:13:39Z
