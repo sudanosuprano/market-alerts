@@ -2472,3 +2472,5 @@
 2026-12-10 00:37:18 NOTE [7] Sen. Warren reportedly turning next to AI companies after her Nvidia push (WSJ exclusive) | https://news.google.com/rss/articles/CBMikAFBVV95cUxORXBSTEFrbHFLai1fSlNmTGt5aU9IcWc5T01rSGZDNnNyVmtWZVU2MG5JTExObWxFS2dlUGdWUUp0ajJ6QloxYnQ5azJyelBFT2dXYnJKN0g1X191c19JSGYxTzJncmtjOV80eGc3VHRTWjliYWtkb25wMDRvZ1J3b1k0TjB0TW1XaUhCN0pXaHE?oc=5 | pub=2026-12-09T11:00:00Z
 2026-12-10 00:40:12 NEW 9 headlines
 2026-12-10 00:40:20 NOTE [7] Dutch government opposes US MATCH Act pushing allies to align chip export controls | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
+2026-12-10 00:43:12 NEW 7 headlines
+2026-12-10 00:43:18 NOTE [7] Dutch government opposes US MATCH Act forcing allies to match chip export controls | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
