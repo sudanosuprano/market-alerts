@@ -2786,3 +2786,5 @@
 2026-12-10 10:46:20 NEW 16 headlines
 2026-12-10 10:46:27 NOTE [7] China's worst credit selloff in years; fears of contagion as local-government rescues doubted | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
 2026-12-10 10:46:27 NOTE [7] CPI due Thursday; headline expected to fall 0.1% | https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html | pub=2026-12-09T21:38:45Z
+2026-12-10 10:49:20 NEW 17 headlines
+2026-12-10 10:49:26 NOTE [7] China's worst credit selloff in years; doubts on local govts rescuing state-backed firms | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
