@@ -695,6 +695,12 @@ const WEEK = {
 ;
 const NEWS = [
   {
+    "t": "2026-12-10T06:23:28.0000000+00:00",
+    "score": 9,
+    "text": "PRICE: NQ -0.75% in 15 min (26,609.25)",
+    "link": null
+  },
+  {
     "t": "2026-12-10T06:17:29.0000000+00:00",
     "score": 9,
     "text": "PRICE: ES -0.51% in 15 min (7,213.25)",
@@ -744,8 +750,8 @@ const NEWS = [
   },
   {
     "t": "2026-12-09T18:30:25.0000000+00:00",
-    "score": 7,
-    "text": "Rubio calls for thorough US review of AI chip diversion to China",
+    "score": 8,
+    "text": "Rubio calls for review and enforcement on AI chip diversion to China",
     "link": "https://www.bloomberg.com/news/articles/2026-12-09/rubio-calls-for-thorough-review-of-ai-chip-diversion-to-china"
   },
   {
@@ -810,8 +816,8 @@ const NEWS = [
   },
   {
     "t": "2026-12-09T12:11:58.0000000+00:00",
-    "score": 8,
-    "text": "White House presses Fed to avoid another hike; Trump disapproves of 'peak hawkishness'",
+    "score": 7,
+    "text": "White House presses Fed to avoid another rate hike, pushing back on hawkishness",
     "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html"
   },
   {
@@ -1183,7 +1189,7 @@ const NEWS = [
   {
     "t": "2026-12-07T19:30:15.0000000+00:00",
     "score": 7,
-    "text": "Top House Judiciary Democrat probes Musk's SpaceX and QTS data centers",
+    "text": "House Judiciary Dem probes Musk's SpaceX, Blackstone-owned QTS on data center plans",
     "link": "https://www.bloomberg.com/news/articles/2026-12-07/musk-probed-on-spacex-data-center-plans-by-key-house-democrat"
   },
   {
@@ -2111,7 +2117,7 @@ const AHEAD = {
   "warnings": []
 }
 ;
-const BUILT = "2026-12-09T19:23:28.7100780+00:00";
+const BUILT = "2026-12-09T19:31:30.5011901+00:00";
 const MOVES = {
     "updated":  "2026-12-09T18:43:34.4164762Z",
     "price":  26807.75,
@@ -2138,12 +2144,18 @@ const MOVES = {
     "note":  "High-low range of NQ futures in that window on past release days, scaled to today\u0027s price. History, not a forecast."
 };
 const RESULTS = {
-    "1796842800|USD":  {
-                           "text":  "Fed HIKED 0.25 to 4.00-4.25%",
-                           "verdict":  "hiked",
-                           "src":  "Fed statement",
-                           "t":  "2026-12-09T19:09:32.3219473+00:00"
-                       }
+  "1796842800|USD": {
+    "text": "Fed HIKED 0.25 to 4.00-4.25%",
+    "verdict": "hiked",
+    "src": "Fed statement",
+    "t": "2026-12-09T19:09:32.3219473+00:00"
+  },
+  "1796844600|USD": {
+    "text": "Fed raised rates per headline (no rate level given); forecast n/a",
+    "verdict": "hike",
+    "src": "headlines",
+    "t": "2026-12-09T19:31:30.4309300+00:00"
+  }
 };
 
 const $ = id => document.getElementById(id);
