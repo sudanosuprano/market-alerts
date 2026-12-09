@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-06T23:54:50",
-    "score": 8,
-    "headline": "DOJ opens criminal probe of Alice Huang (Megaspeed) for possible foreign-agent crimes"
-  },
-  {
     "time": "2026-12-07T02:52:09",
     "score": 8,
     "headline": "OIL: US disables tanker trying to run Iran blockade; Hormuz peace talks stall"
@@ -248,5 +243,10 @@
     "time": "2026-12-09T13:55:21",
     "score": 8,
     "headline": "Megaspeed disowns exec Sam Shao, named in DOJ Nvidia chip smuggling probe"
+  },
+  {
+    "time": "2026-12-09T14:22:22",
+    "score": 8,
+    "headline": "White House presses Fed to avoid another hike; Trump disapproves of 'peak hawkishness'"
   }
 ]
