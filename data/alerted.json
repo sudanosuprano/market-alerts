@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-07T17:13:49",
-    "score": 8,
-    "headline": "Nvidia hires Russell Reynolds to find its first-ever chief compliance officer"
-  },
-  {
     "time": "2026-12-07T19:02:10",
     "score": 8,
     "headline": "Trump threatens troop moves, Ukraine aid cuts if government funding lapses by week's end"
@@ -248,5 +243,10 @@
     "time": "2026-12-09T22:16:30",
     "score": 8,
     "headline": "Nvidia discloses SEC, DOJ, Commerce and multiple state probes tied to Megaspeed"
+  },
+  {
+    "time": "2026-12-09T22:19:29",
+    "score": 8,
+    "headline": "Nvidia warns of potentially 'material' fines over Taiwan chip deliveries to one unidentified customer"
   }
 ]
