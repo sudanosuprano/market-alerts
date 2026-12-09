@@ -2441,3 +2441,11 @@
 2026-12-09 23:49:13 NEW 7 headlines
 2026-12-09 23:52:13 NEW 9 headlines
 2026-12-09 23:52:19 NOTE [7] White House presses Fed to avoid another rate hike ahead of its decision | https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html | pub=2026-12-09T12:11:58Z
+2026-12-09 23:55:12 NEW 9 headlines
+2026-12-09 23:58:13 NEW 8 headlines
+2026-12-10 00:01:13 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-10 00:01:13 NEW 12 headlines
+2026-12-10 00:04:13 NEW 10 headlines
+2026-12-10 00:07:13 NEW 7 headlines
+2026-12-10 00:10:13 NEW 7 headlines
+2026-12-10 00:10:19 NOTE [7] Dutch government pushes back on US MATCH Act; ASML seen as surprise loser of Nvidia scandal | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
