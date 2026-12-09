@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-06T13:36:21",
-    "score": 8,
-    "headline": "Sen. Rounds wants answers on an 18-month Commerce delay in probe of Nvidia chip diversion"
-  },
-  {
     "time": "2026-12-06T14:42:18",
     "score": 8,
     "headline": "DOJ's Blanche: no evidence Nvidia or CEO Huang committed crimes"
@@ -248,5 +243,10 @@
     "time": "2026-12-09T04:00:59",
     "score": 8,
     "headline": "Trump reportedly emailed Fed governors directly urging rate cuts, escalating pressure on the Fed"
+  },
+  {
+    "time": "2026-12-09T04:04:00",
+    "score": 8,
+    "headline": "Defense bill in year-end megadeal would crack down on Nvidia and other China chip sales"
   }
 ]

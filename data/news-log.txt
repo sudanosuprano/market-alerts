@@ -2310,3 +2310,5 @@
 2026-12-09 14:40:00 NOTE [7] NYT: Trump aide Natalie Harp emailed Fed board members demanding rate cuts | https://news.google.com/rss/articles/CBMirwFBVV95cUxNMk0wQ1A3MXplX0lNQklyM2tyeXo0dWgtOFZPS2xyX1dNWEpBY0pjb3I1aHhxSFZWaUVvLUYtbllsd0w1LVEwaHNlSy1fUkZBOW8wRXd4c1RXNlNTM0NROS1VMzdtSWF5Qlh0OF9xejRKSXBMOEdTQ0lrMUpNclNxcXN1emd0TTBvLWlESFFmWG1FdkRHUVFpUTlxTFhqUER4Vk5jbTBXUnRBYzBUZmt3?oc=5 | pub=2026-12-09T03:09:29Z
 2026-12-09 15:00:53 NEW 2 headlines
 2026-12-09 15:00:58 ALERT [8] Trump reportedly emailed Fed governors directly urging rate cuts, escalating pressure on the Fed | https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike | pub=2026-12-09T01:09:50Z
+2026-12-09 15:03:54 NEW 1 headlines
+2026-12-09 15:04:00 ALERT [8] Defense bill in year-end megadeal would crack down on Nvidia and other China chip sales | https://news.google.com/rss/articles/CBMijgFBVV95cUxOSFpWbkRXTHVnME9JTUVYRHIzc1ZMeGVoNFQtd2FFTXM3V05ETFE1bjR5aVJJQzRhbE9XUDdKWFRzTjdqU241S2VHdVVHMVI3Wm1tMzhWVG1LZXhoamRJRFRVYkpWdTBqcVdUc3YyemFGa2NiRE00NGc3YmxsS0JHdkZZY2R5RUxXNzYyLTJB?oc=5 | pub=2026-12-09T01:19:39Z
