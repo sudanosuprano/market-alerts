@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-07T02:52:09",
-    "score": 8,
-    "headline": "OIL: US disables tanker trying to run Iran blockade; Hormuz peace talks stall"
-  },
-  {
     "time": "2026-12-07T06:01:44",
     "score": 8,
     "headline": "OIL: Spate of attacks on tankers near Fujairah threatens Persian Gulf oil exports"
@@ -248,5 +243,10 @@
     "time": "2026-12-09T14:22:22",
     "score": 8,
     "headline": "White House presses Fed to avoid another hike; Trump disapproves of 'peak hawkishness'"
+  },
+  {
+    "time": "2026-12-09T14:43:22",
+    "score": 8,
+    "headline": "Huang due at House Intel Committee closed-door hearing on Chinese espionage risks"
   }
 ]
