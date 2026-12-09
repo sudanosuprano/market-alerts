@@ -2783,3 +2783,6 @@
 2026-12-10 10:43:19 NEW 17 headlines
 2026-12-10 10:43:28 NOTE [7] China's worst credit stress in years; doubts local govts will rescue state-backed firms | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
 2026-12-10 10:43:28 ALERT [8] Rubio says US agencies differ over chip exports and Nvidia-linked spy scandal | https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html | pub=2026-12-09T23:37:31Z
+2026-12-10 10:46:20 NEW 16 headlines
+2026-12-10 10:46:27 NOTE [7] China's worst credit selloff in years; fears of contagion as local-government rescues doubted | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
+2026-12-10 10:46:27 NOTE [7] CPI due Thursday; headline expected to fall 0.1% | https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html | pub=2026-12-09T21:38:45Z
