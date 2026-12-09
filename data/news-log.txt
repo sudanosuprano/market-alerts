@@ -2312,3 +2312,10 @@
 2026-12-09 15:00:58 ALERT [8] Trump reportedly emailed Fed governors directly urging rate cuts, escalating pressure on the Fed | https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike | pub=2026-12-09T01:09:50Z
 2026-12-09 15:03:54 NEW 1 headlines
 2026-12-09 15:04:00 ALERT [8] Defense bill in year-end megadeal would crack down on Nvidia and other China chip sales | https://news.google.com/rss/articles/CBMijgFBVV95cUxOSFpWbkRXTHVnME9JTUVYRHIzc1ZMeGVoNFQtd2FFTXM3V05ETFE1bjR5aVJJQzRhbE9XUDdKWFRzTjdqU241S2VHdVVHMVI3Wm1tMzhWVG1LZXhoamRJRFRVYkpWdTBqcVdUc3YyemFGa2NiRE00NGc3YmxsS0JHdkZZY2R5RUxXNzYyLTJB?oc=5 | pub=2026-12-09T01:19:39Z
+2026-12-09 15:06:54 NEW 1 headlines
+2026-12-09 15:09:54 NEW 1 headlines
+2026-12-09 15:12:53 NEW 1 headlines
+2026-12-09 15:15:54 NEW 1 headlines
+2026-12-09 15:30:53 NEW 1 headlines
+2026-12-09 15:33:53 NEW 1 headlines
+2026-12-09 15:36:53 NEW 1 headlines
