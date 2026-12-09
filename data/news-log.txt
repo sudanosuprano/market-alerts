@@ -2232,3 +2232,23 @@
 2026-12-09 11:48:49 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
 2026-12-09 11:48:49 NEW 3 headlines
 2026-12-09 11:48:54 ALERT [8] Congress fast-tracks export controls to block Nvidia, ASML AI chip sales | https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing | pub=2026-12-09T00:12:17Z
+2026-12-09 11:51:46 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 11:51:46 NEW 5 headlines
+2026-12-09 11:54:48 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 11:54:48 NEW 2 headlines
+2026-12-09 11:57:46 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 11:57:46 NEW 4 headlines
+2026-12-09 12:00:48 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 12:00:48 NEW 3 headlines
+2026-12-09 12:03:48 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 12:03:48 NEW 4 headlines
+2026-12-09 12:06:50 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 12:06:50 NEW 6 headlines
+2026-12-09 12:09:50 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 12:09:50 NEW 5 headlines
+2026-12-09 12:12:49 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 12:12:49 NEW 5 headlines
+2026-12-09 12:15:50 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 12:15:50 NEW 4 headlines
+2026-12-09 12:18:51 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-09 12:18:51 NEW 4 headlines
