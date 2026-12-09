@@ -2331,3 +2331,8 @@
 2026-12-09 16:54:53 NEW 1 headlines
 2026-12-09 17:03:54 NEW 1 headlines
 2026-12-09 17:06:54 NEW 2 headlines
+2026-12-09 17:18:54 NEW 1 headlines
+2026-12-09 17:21:54 NEW 2 headlines
+2026-12-09 17:24:54 NEW 1 headlines
+2026-12-09 17:30:54 NEW 1 headlines
+2026-12-09 17:30:58 NOTE [7] Houthi projectile hits Riyadh's Kingdom Centre, injuring 13, as US expands Iran oil sanctions | https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html | pub=2026-12-09T06:24:15Z
