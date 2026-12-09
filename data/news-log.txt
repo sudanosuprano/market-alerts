@@ -2478,3 +2478,6 @@
 2026-12-10 00:46:19 NOTE [7] Dutch govt pushes back on US MATCH Act export-control alignment, hitting ASML | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
 2026-12-10 00:49:12 NEW 8 headlines
 2026-12-10 00:49:18 NOTE [7] Dutch government pushes back on US MATCH Act, which would force allies to align chip export controls | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
+2026-12-10 00:52:12 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-10 00:52:12 NEW 8 headlines
+2026-12-10 00:52:18 NOTE [7] Dutch government pushes back on US MATCH Act, which would force allies to align chip export controls | https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories | pub=2026-12-09T12:56:00Z
