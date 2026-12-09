@@ -1,163 +1,113 @@
 {
-  "generated": "2026-12-08T21:45:29.8722230+00:00",
+  "generated": "2026-12-09T21:58:25.3422742+00:00",
   "mode": "daily",
-  "title": "Trading day Wed 9 Dec (NY): Wed 9 Dec 10:00AM to Thu 10 Dec 9:00AM Sydney time",
+  "title": "Trading day Thu 10 Dec (NY): Thu 10 Dec 10:00AM to Fri 11 Dec 9:00AM Sydney time",
   "days": [
-    "2026-12-09"
+    "2026-12-10"
   ],
   "events": [
     {
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "impact": "High",
-      "country": "NZD",
-      "title": "Official Cash Rate",
-      "forecast": "3.00%",
-      "previous": "2.75%",
-      "session": "Asia",
-      "local": "Wed 12:00PM",
-      "ny": "Tue 8:00PM ET",
-      "sort": 1796778000
-    },
-    {
-      "day": "2026-12-09",
-      "impact": "High",
-      "country": "NZD",
-      "title": "RBNZ Monetary Policy Statement",
+      "country": "CHF",
+      "title": "SNB Monetary Policy Assessment",
       "forecast": "",
       "previous": "",
-      "session": "Asia",
-      "local": "Wed 12:00PM",
-      "ny": "Tue 8:00PM ET",
-      "sort": 1796778000
+      "session": "London",
+      "local": "Thu 7:30PM",
+      "ny": "Thu 3:30AM ET",
+      "sort": 1796891400
     },
     {
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "impact": "High",
-      "country": "NZD",
-      "title": "RBNZ Rate Statement",
-      "forecast": "",
-      "previous": "",
-      "session": "Asia",
-      "local": "Wed 12:00PM",
-      "ny": "Tue 8:00PM ET",
-      "sort": 1796778000
+      "country": "CHF",
+      "title": "SNB Policy Rate",
+      "forecast": "0.00%",
+      "previous": "0.00%",
+      "session": "London",
+      "local": "Thu 7:30PM",
+      "ny": "Thu 3:30AM ET",
+      "sort": 1796891400
     },
     {
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "impact": "High",
-      "country": "NZD",
-      "title": "RBNZ Press Conference",
+      "country": "CHF",
+      "title": "SNB Press Conference",
       "forecast": "",
       "previous": "",
-      "session": "Asia",
-      "local": "Wed 1:00PM",
-      "ny": "Tue 9:00PM ET",
-      "sort": 1796781600
+      "session": "London",
+      "local": "Thu 8:00PM",
+      "ny": "Thu 4:00AM ET",
+      "sort": 1796893200
     },
     {
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "impact": "High",
-      "country": "CAD",
-      "title": "BOC Rate Statement",
-      "forecast": "",
-      "previous": "",
+      "country": "USD",
+      "title": "Core CPI m/m",
+      "forecast": "0.2%",
+      "previous": "0.3%",
       "session": "NY open",
-      "local": "Thu 1:45AM",
-      "ny": "Wed 9:45AM ET",
-      "sort": 1796827500
+      "local": "Fri 12:30AM",
+      "ny": "Thu 8:30AM ET",
+      "sort": 1796909400
     },
     {
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "impact": "High",
-      "country": "CAD",
-      "title": "Overnight Rate",
-      "forecast": "2.75%",
-      "previous": "2.50%",
+      "country": "USD",
+      "title": "Core CPI y/y",
+      "forecast": "2.9%",
+      "previous": "2.6%",
       "session": "NY open",
-      "local": "Thu 1:45AM",
-      "ny": "Wed 9:45AM ET",
-      "sort": 1796827500
+      "local": "Fri 12:30AM",
+      "ny": "Thu 8:30AM ET",
+      "sort": 1796909400
     },
     {
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "impact": "High",
-      "country": "CAD",
-      "title": "BOC Press Conference",
-      "forecast": "",
-      "previous": "",
+      "country": "USD",
+      "title": "CPI m/m",
+      "forecast": "-0.1%",
+      "previous": "0.4%",
       "session": "NY open",
-      "local": "Thu 2:30AM",
-      "ny": "Wed 10:30AM ET",
-      "sort": 1796830200
+      "local": "Fri 12:30AM",
+      "ny": "Thu 8:30AM ET",
+      "sort": 1796909400
     },
     {
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "impact": "High",
       "country": "USD",
-      "title": "Federal Funds Rate",
-      "forecast": "4.25%",
-      "previous": "4.00%",
-      "session": "NY pm",
-      "local": "Thu 6:00AM",
-      "ny": "Wed 2:00PM ET",
-      "sort": 1796842800
-    },
-    {
-      "day": "2026-12-09",
-      "impact": "High",
-      "country": "USD",
-      "title": "FOMC Economic Projections",
-      "forecast": "",
-      "previous": "",
-      "session": "NY pm",
-      "local": "Thu 6:00AM",
-      "ny": "Wed 2:00PM ET",
-      "sort": 1796842800
-    },
-    {
-      "day": "2026-12-09",
-      "impact": "High",
-      "country": "USD",
-      "title": "FOMC Statement",
-      "forecast": "",
-      "previous": "",
-      "session": "NY pm",
-      "local": "Thu 6:00AM",
-      "ny": "Wed 2:00PM ET",
-      "sort": 1796842800
-    },
-    {
-      "day": "2026-12-09",
-      "impact": "High",
-      "country": "USD",
-      "title": "FOMC Press Conference",
-      "forecast": "",
-      "previous": "",
-      "session": "NY pm",
-      "local": "Thu 6:30AM",
-      "ny": "Wed 2:30PM ET",
-      "sort": 1796844600
+      "title": "CPI y/y",
+      "forecast": "3.7%",
+      "previous": "3.7%",
+      "session": "NY open",
+      "local": "Fri 12:30AM",
+      "ny": "Thu 8:30AM ET",
+      "sort": 1796909400
     }
   ],
   "earnings": [
     {
-      "day": "2026-12-09",
-      "symbol": "AVGO",
-      "name": "Broadcom Inc.",
-      "capB": 1481.0,
-      "time": "AMC",
-      "tag": "NQ"
-    },
-    {
-      "day": "2026-12-09",
-      "symbol": "ADBE",
-      "name": "Adobe Inc.",
-      "capB": 84.0,
+      "day": "2026-12-10",
+      "symbol": "COST",
+      "name": "Costco Wholesale Corporation",
+      "capB": 481.0,
       "time": "AMC",
       "tag": "NQ"
     }
   ],
-  "opex": [],
+  "opex": [
+    {
+      "day": "2026-12-10",
+      "kind": "roll",
+      "label": "ES/NQ roll date"
+    }
+  ],
   "holidays": [],
   "mag7Ahead": [],
   "nextOpex": {

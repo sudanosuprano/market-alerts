@@ -1,27 +1,23 @@
 # Market data pack: daily
-Trading day Wed 9 Dec (NY): Wed 9 Dec 10:00AM to Thu 10 Dec 9:00AM Sydney time
-Generated Wed 9 Dec 8:45AM local (Australia/Sydney). Local times first, NY time in brackets.
+Trading day Thu 10 Dec (NY): Thu 10 Dec 10:00AM to Fri 11 Dec 9:00AM Sydney time
+Generated Thu 10 Dec 8:58AM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
-- Wed 9 Dec 12:00PM (Tue 8:00PM ET) **NZD** Official Cash Rate | fcst 3.00% | prev 2.75%
-- Wed 9 Dec 12:00PM (Tue 8:00PM ET) **NZD** RBNZ Monetary Policy Statement
-- Wed 9 Dec 12:00PM (Tue 8:00PM ET) **NZD** RBNZ Rate Statement
-- Wed 9 Dec 1:00PM (Tue 9:00PM ET) **NZD** RBNZ Press Conference
-- Thu 10 Dec 1:45AM (Wed 9:45AM ET) **CAD** BOC Rate Statement
-- Thu 10 Dec 1:45AM (Wed 9:45AM ET) **CAD** Overnight Rate | fcst 2.75% | prev 2.50%
-- Thu 10 Dec 2:30AM (Wed 10:30AM ET) **CAD** BOC Press Conference
-- Thu 10 Dec 6:00AM (Wed 2:00PM ET) **USD** Federal Funds Rate | fcst 4.25% | prev 4.00%
-- Thu 10 Dec 6:00AM (Wed 2:00PM ET) **USD** FOMC Economic Projections
-- Thu 10 Dec 6:00AM (Wed 2:00PM ET) **USD** FOMC Statement
-- Thu 10 Dec 6:30AM (Wed 2:30PM ET) **USD** FOMC Press Conference
+- Thu 10 Dec 7:30PM (Thu 3:30AM ET) **CHF** SNB Monetary Policy Assessment
+- Thu 10 Dec 7:30PM (Thu 3:30AM ET) **CHF** SNB Policy Rate | fcst 0.00% | prev 0.00%
+- Thu 10 Dec 8:00PM (Thu 4:00AM ET) **CHF** SNB Press Conference
+- Fri 11 Dec 12:30AM (Thu 8:30AM ET) **USD** Core CPI m/m | fcst 0.2% | prev 0.3%
+- Fri 11 Dec 12:30AM (Thu 8:30AM ET) **USD** Core CPI y/y | fcst 2.9% | prev 2.6%
+- Fri 11 Dec 12:30AM (Thu 8:30AM ET) **USD** CPI m/m | fcst -0.1% | prev 0.4%
+- Fri 11 Dec 12:30AM (Thu 8:30AM ET) **USD** CPI y/y | fcst 3.7% | prev 3.7%
 
 ## Earnings (market cap >= $50 B)
 MAG7 = Magnificent 7. NQ = other Nasdaq-100 heavyweights. Others are any company worth $50B+.
-- Reported after close Tue 8 Dec NY (moves Asia + the open): **NQ** SNPS (after close, $77B)
-- Wed 9 Dec NY: **NQ** AVGO (after close, $1481B), **NQ** ADBE (after close, $84B)
+- Reported after close Wed 9 Dec NY (moves Asia + the open): **NQ** AVGO (after close, $1490B), **NQ** ADBE (after close, $86B)
+- Thu 10 Dec NY: **NQ** COST (after close, $481B)
 
 ## Options expiry (OPEX)
-No monthly OPEX this window (0DTE/weekly options still expire daily).
+- Thu 10 Dec: **ES/NQ ROLL DATE** - volume moves to the next quarterly contract (check your MNQ contract month)
 Next monthly OPEX: Fri 18 Dec 2026 (QUAD WITCHING)
 Next ES/NQ roll date: Thu 10 Dec 2026
 
