@@ -3349,3 +3349,15 @@
 2026-12-11 07:41:52 NEW 7 headlines
 2026-12-11 07:44:52 NEW 8 headlines
 2026-12-11 07:44:58 ALERT [8] Defense act containing chip export controls fails to advance in House vote | https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html | pub=2026-12-10T20:42:26Z
+2026-12-11 07:47:51 NEW 8 headlines
+2026-12-11 07:50:52 NEW 9 headlines
+2026-12-11 07:53:51 NEW 8 headlines
+2026-12-11 07:56:51 NEW 11 headlines
+2026-12-11 07:59:51 NEW 8 headlines
+2026-12-11 08:02:51 NEW 10 headlines
+2026-12-11 08:05:51 NEW 9 headlines
+2026-12-11 08:08:53 NEW 11 headlines
+2026-12-11 08:11:51 NEW 8 headlines
+2026-12-11 08:14:51 NEW 9 headlines
+2026-12-11 08:17:51 NEW 7 headlines
+2026-12-11 08:17:56 NOTE [7] Sen. Budd wants 'clear answers' from Commerce Sec. Lutnick on chip export controls | https://www.bloomberg.com/news/videos/2026-12-10/looking-for-clear-answers-from-lutnick-on-nvidia-budd-video | pub=2026-12-10T19:22:55Z
