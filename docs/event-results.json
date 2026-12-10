@@ -22,5 +22,11 @@
     "verdict": "hold",
     "src": "headlines",
     "t": "2026-12-10T09:24:16.9611882+00:00"
+  },
+  "1796909400|USD": {
+    "text": "CPI 3.7% y/y vs 3.7% expected; m/m dipped (size not stated) vs -0.1% expected",
+    "verdict": "mixed",
+    "src": "headlines",
+    "t": "2026-12-10T13:32:48.2852536+00:00"
   }
 }
