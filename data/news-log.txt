@@ -3392,3 +3392,7 @@
 2026-12-11 09:17:52 NEW 8 headlines
 2026-12-11 09:20:52 NEW 8 headlines
 2026-12-11 09:20:58 ALERT [8] Republicans unhappy with Huang's answers after closed-door House Intelligence meeting | https://www.bloomberg.com/news/videos/2026-12-10/republicans-not-happy-with-huang-s-answers-in-hearing-video | pub=2026-12-10T22:15:02Z
+2026-12-11 09:23:52 NEW 4 headlines
+2026-12-11 09:26:52 NEW 6 headlines
+2026-12-11 09:29:52 NEW 8 headlines
+2026-12-11 09:29:59 NOTE [7] Sen. Schiff says Nvidia CEO Huang should be fired if wrongdoing is found; says his tone change isn't enough | https://www.bloomberg.com/news/videos/2026-12-10/huang-s-change-in-tone-isn-t-enough-sen-schiff-says-video | pub=2026-12-10T22:23:02Z
