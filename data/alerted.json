@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-08T15:57:08",
-    "score": 8,
-    "headline": "Tesla extends slide after failed SpaceX talks, reversing revival hopes"
-  },
-  {
     "time": "2026-12-08T16:36:31",
     "score": 8,
     "headline": "US indictment alleges Megaspeed's Chinese CEO diverted Nvidia AI chips to China"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T13:24:42",
     "score": 8,
     "headline": "China vows countermeasures if US Congress passes tighter chip and AI export curbs"
+  },
+  {
+    "time": "2026-12-10T14:38:46",
+    "score": 8,
+    "headline": "Sticky CPI report: Dow falls 500+ points, tech leads declines"
   }
 ]
