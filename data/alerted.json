@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-08T11:12:06",
-    "score": 8,
-    "headline": "Trump faced up to $104M Nvidia-linked stock losses before helping reinstate Huang"
-  },
-  {
     "time": "2026-12-08T14:27:08",
     "score": 8,
     "headline": "OIL: Near-daily Iran attacks on shipping near Hormuz test Gulf oil recovery"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T06:59:12",
     "score": 8,
     "headline": "Ex-Supermicro sales director sues, says he was fired for flagging possible Nvidia chip export violation"
+  },
+  {
+    "time": "2026-12-10T10:09:17",
+    "score": 8,
+    "headline": "Jensen Huang returns to Capitol Hill for House Intelligence Panel grilling"
   }
 ]

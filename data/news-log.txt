@@ -3049,3 +3049,14 @@
 2026-12-10 20:39:11 NEW 6 headlines
 2026-12-10 20:42:11 NEW 3 headlines
 2026-12-10 20:42:16 NOTE [7] New US curbs on Chinese access to Nvidia AI chips; black-market prices up 30% | https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs | pub=2026-12-10T09:12:24Z
+2026-12-10 20:45:11 NEW 2 headlines
+2026-12-10 20:48:12 NEW 2 headlines
+2026-12-10 20:51:11 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-10 20:51:11 NEW 2 headlines
+2026-12-10 20:54:11 NEW 3 headlines
+2026-12-10 20:57:12 NEW 1 headlines
+2026-12-10 21:00:11 NEW 1 headlines
+2026-12-10 21:03:11 NEW 3 headlines
+2026-12-10 21:06:11 NEW 5 headlines
+2026-12-10 21:09:11 NEW 14 headlines
+2026-12-10 21:09:17 ALERT [8] Jensen Huang returns to Capitol Hill for House Intelligence Panel grilling | https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html | pub=2026-12-10T10:04:37Z
