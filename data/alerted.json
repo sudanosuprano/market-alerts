@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-08T18:45:29",
-    "score": 8,
-    "headline": "Investor sues Nvidia board for damages caused by rehiring Jensen Huang"
-  },
-  {
     "time": "2026-12-08T19:00:30",
     "score": 8,
     "headline": "Fed expected to raise rates Wednesday as inflation stays persistent; 2027 hike path in focus"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T17:23:45",
     "score": 8,
     "headline": "Congress tries to squeeze chip export controls into year-end spending logjam"
+  },
+  {
+    "time": "2026-12-10T17:57:02",
+    "score": 8,
+    "headline": "Huang set for 3rd congressional appearance in 10 days; Warner seeks Senate Intel testimony"
   }
 ]

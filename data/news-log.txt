@@ -3279,3 +3279,5 @@
 2026-12-11 04:50:36 NEW 14 headlines
 2026-12-11 04:53:36 NEW 14 headlines
 2026-12-11 04:53:43 NOTE [7] White House proceeds with Monday hearing on Fed Governor Lisa Cook over unproven mortgage-fraud claims | https://www.bloomberg.com/news/articles/2026-12-10/white-house-keeps-monday-hearing-on-fed-s-cook-despite-rebuff | pub=2026-12-10T17:46:08Z
+2026-12-11 04:56:56 NEW 15 headlines
+2026-12-11 04:57:02 ALERT [8] Huang set for 3rd congressional appearance in 10 days; Warner seeks Senate Intel testimony | https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFRERVNKeEwyLWM2SjBibXlpS3BkMGpUdDdPd0hvbWdHamc4WlpWdWhIM3ZUQUx0ZGRRbU4xMDZuaTV0Mlc2N0Q1MUxZdmlEN255OXJIWUo0WWJnQ0J5cU15Z3Nsb1lfb0hYRG9EWFBBck9uS2VJeW9DcDJvYjZDdTQ2Qjl0M1XSAYwBQVVfeXFMT01EdWc2UTlOZUhzMVMxemFsdUtfSHUzbEJySndLbmx2alFUTHdQXzVqU2RtdW5tYjJtblB1ZmNDU1pGN3lxNWNLSU92MWpRaHN2Wld0Y2xTRHA1YjFXbzhfMERkMzF3OENNTWVKbG5XUVFJSzY1V0x5REdmVDM4TGl4ZDU4WG1SYmp5SmQ?oc=5 | pub=2026-12-10T16:55:21Z
