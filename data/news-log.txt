@@ -3090,3 +3090,5 @@
 2026-12-10 22:21:18 NOTE [7] Trump publicly fumes at the Fed after its rate hike, pressuring policy | https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1 | pub=2026-12-10T11:20:36Z
 2026-12-10 22:24:11 NEW 7 headlines
 2026-12-10 22:24:17 NOTE [7] Trump reportedly furious at the Fed after its rate hike, raising Fed independence concerns | https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1 | pub=2026-12-10T11:20:36Z
+2026-12-10 22:27:11 NEW 11 headlines
+2026-12-10 22:27:24 NOTE [7] Trump's fury at the Fed after the hawkish hike; Fed-independence fight flares | https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1 | pub=2026-12-10T11:20:36Z
