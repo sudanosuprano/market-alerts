@@ -3212,3 +3212,8 @@
 2026-12-11 02:47:37 NEW 11 headlines
 2026-12-11 02:50:37 NEW 11 headlines
 2026-12-11 02:50:43 NOTE [7] Big US bank stocks on track for bear market after CPI and Fed hike bets | https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike | pub=2026-12-10T15:39:03Z
+2026-12-11 02:53:37 NEW 11 headlines
+2026-12-11 02:56:38 NEW 9 headlines
+2026-12-11 02:59:37 NEW 12 headlines
+2026-12-11 02:59:44 NOTE [7] Senate GOP shelves Pentagon munitions bill to pass stripped-down stopgap, averting Saturday shutdown | https://www.bloomberg.com/news/articles/2026-12-10/senate-to-vote-on-house-shutdown-stopgap-gop-leader-thune-says | pub=2026-12-10T15:35:21Z
+2026-12-11 02:59:44 ALERT [9] PRICE: QQQ (NQ proxy) -2.05% in 60 min (641.52)
