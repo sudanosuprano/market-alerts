@@ -3408,3 +3408,5 @@
 2026-12-11 09:56:51 NEW 8 headlines
 2026-12-11 09:59:52 NEW 8 headlines
 2026-12-11 09:59:58 NOTE [7] House passes measure to limit Trump's power to continue the war with Iran | https://www.nytimes.com/2026/12/10/us/politics/house-measure-limit-trump-war-powers.html | pub=2026-12-10T22:56:14Z
+2026-12-11 10:02:52 NEW 9 headlines
+2026-12-11 10:02:58 ALERT [8] House passes measure to limit Trump's power to continue war with Iran | https://www.nytimes.com/2026/12/10/us/politics/house-measure-limit-trump-war-powers.html | pub=2026-12-10T22:56:14Z

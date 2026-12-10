@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T13:28:22",
-    "score": 9,
-    "headline": "Fed rate decision live updates: Interest rates and 2027 outlook in focus - CNBC"
-  },
-  {
     "time": "2026-12-09T13:55:21",
     "score": 8,
     "headline": "Megaspeed disowns exec Sam Shao, named in DOJ Nvidia chip smuggling probe"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T22:20:58",
     "score": 8,
     "headline": "Republicans unhappy with Huang's answers after closed-door House Intelligence meeting"
+  },
+  {
+    "time": "2026-12-10T23:02:58",
+    "score": 8,
+    "headline": "House passes measure to limit Trump's power to continue war with Iran"
   }
 ]
