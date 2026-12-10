@@ -2986,3 +2986,24 @@
 2026-12-10 19:14:11 NEW 1 headlines
 2026-12-10 19:17:10 NEW 3 headlines
 2026-12-10 19:17:15 NOTE [7] OIL: Tankers avoid Hormuz pickups as attacks on ships rattle owners | https://www.bloomberg.com/news/articles/2026-12-10/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz | pub=2026-12-10T08:05:17Z
+2026-12-10 19:20:09 NEW 2 headlines
+2026-12-10 19:23:10 NEW 5 headlines
+2026-12-10 19:26:10 NEW 1 headlines
+2026-12-10 19:27:10 NEW 2 headlines
+2026-12-10 19:28:10 NEW 1 headlines
+2026-12-10 19:29:10 NEW 2 headlines
+2026-12-10 19:30:10 NEW 1 headlines
+2026-12-10 19:31:10 NEW 2 headlines
+2026-12-10 19:32:09 NEW 1 headlines
+2026-12-10 19:33:09 NEW 2 headlines
+2026-12-10 19:34:10 NEW 1 headlines
+2026-12-10 19:35:10 NEW 2 headlines
+2026-12-10 19:36:11 NEW 1 headlines
+2026-12-10 19:37:11 NEW 2 headlines
+2026-12-10 19:38:10 NEW 1 headlines
+2026-12-10 19:39:10 NEW 4 headlines
+2026-12-10 19:40:10 NEW 1 headlines
+2026-12-10 19:41:09 NEW 2 headlines
+2026-12-10 19:42:09 NEW 1 headlines
+2026-12-10 19:43:09 NEW 2 headlines
+2026-12-10 19:44:09 NEW 2 headlines
