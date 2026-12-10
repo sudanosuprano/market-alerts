@@ -3423,3 +3423,5 @@
 2026-12-11 10:29:59 NOTE [7] White House withholds evidence from Fed Gov. Lisa Cook's lawyers before Monday hearing | https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html | pub=2026-12-10T23:14:15Z
 2026-12-11 10:32:52 NEW 10 headlines
 2026-12-11 10:35:53 NEW 14 headlines
+2026-12-11 10:39:08 NEW 12 headlines
+2026-12-11 10:39:16 NOTE [7] Nscale pauses Anthropic data-center work over financing; AI stocks sell off | https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ3pQZjExRk9ZRXV4RkNMMkp0ME1zYU1DWU9ZM1kzTFpZOFQxSXpiNFI0X3RyZGdEUnVubHdqM2JiTGFXMEJ4S3VnS0FrdzV2YW9kLWFBRFBYdnVaQllFSnNUTGtKUGs5emZYVVZiQWZlQmFSdEl0RU8wdnpOMWZwY0tXR0RCUkVEdE1jUFFaODM?oc=5 | pub=2026-12-10T21:21:00Z
