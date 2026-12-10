@@ -3261,3 +3261,5 @@
 2026-12-11 04:08:37 NEW 14 headlines
 2026-12-11 04:11:37 NEW 16 headlines
 2026-12-11 04:11:45 NOTE [7] Chip export controls stuck in Congress year-end logjam | https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html | pub=2026-12-10T16:53:07Z
+2026-12-11 04:14:37 NEW 16 headlines
+2026-12-11 04:14:43 NOTE [7] Congress tries to attach chip export controls to the year-end funding bill | https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html | pub=2026-12-10T16:53:07Z
