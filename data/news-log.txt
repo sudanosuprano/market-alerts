@@ -3403,3 +3403,8 @@
 2026-12-11 09:44:51 NEW 10 headlines
 2026-12-11 09:47:52 NEW 9 headlines
 2026-12-11 09:47:58 NOTE [7] Schiff says Huang should be fired if wrongdoing is found; warns no AI bailout | https://www.bloomberg.com/news/videos/2026-12-10/sen-schiff-on-nvidia-warns-there-won-t-be-ai-bailout-video | pub=2026-12-10T22:39:49Z
+2026-12-11 09:50:51 NEW 8 headlines
+2026-12-11 09:53:51 NEW 9 headlines
+2026-12-11 09:56:51 NEW 8 headlines
+2026-12-11 09:59:52 NEW 8 headlines
+2026-12-11 09:59:58 NOTE [7] House passes measure to limit Trump's power to continue the war with Iran | https://www.nytimes.com/2026/12/10/us/politics/house-measure-limit-trump-war-powers.html | pub=2026-12-10T22:56:14Z
