@@ -2886,3 +2886,14 @@
 2026-12-10 14:04:42 NEW 1 headlines
 2026-12-10 14:07:43 NEW 3 headlines
 2026-12-10 14:07:52 ALERT [8] Huang forfeited up to $189M in unvested stock on resigning; returned at $1 salary | https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html | pub=2026-12-10T03:04:40Z
+2026-12-10 14:10:43 NEW 1 headlines
+2026-12-10 14:13:43 NEW 1 headlines
+2026-12-10 14:16:44 NEW 1 headlines
+2026-12-10 14:19:44 NEW 2 headlines
+2026-12-10 14:22:44 NEW 2 headlines
+2026-12-10 14:25:44 NEW 3 headlines
+2026-12-10 14:28:44 NEW 3 headlines
+2026-12-10 14:31:44 NEW 2 headlines
+2026-12-10 14:34:44 NEW 2 headlines
+2026-12-10 14:37:44 NEW 5 headlines
+2026-12-10 14:40:44 NEW 5 headlines
