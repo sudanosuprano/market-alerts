@@ -3188,3 +3188,10 @@
 2026-12-11 01:47:46 NOTE [7] Trump says chair Warsh 'doesn't want to take on' Fed board after the rate hike | https://www.bloomberg.com/news/articles/2026-12-10/trump-says-warsh-doesn-t-want-to-take-on-fed-board-over-rates | pub=2026-12-10T14:25:49Z
 2026-12-11 01:50:38 NEW 6 headlines
 2026-12-11 01:50:45 NOTE [7] Trump says Warsh won't challenge Fed board on rates; criticizes his own pick | https://www.bloomberg.com/news/articles/2026-12-10/trump-says-warsh-doesn-t-want-to-take-on-fed-board-over-rates | pub=2026-12-10T14:25:49Z
+2026-12-11 01:53:38 NEW 4 headlines
+2026-12-11 01:56:38 NEW 7 headlines
+2026-12-11 01:59:38 NEW 6 headlines
+2026-12-11 02:02:37 NEW 6 headlines
+2026-12-11 02:05:37 NEW 6 headlines
+2026-12-11 02:08:38 NEW 6 headlines
+2026-12-11 02:08:41 ALERT [9] PRICE: QQQ (NQ proxy) -0.96% in 15 min (648.63)
