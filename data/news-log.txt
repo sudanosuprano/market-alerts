@@ -2962,3 +2962,6 @@
 2026-12-10 17:44:08 NEW 1 headlines
 2026-12-10 17:47:08 NEW 4 headlines
 2026-12-10 17:47:15 ALERT [8] Mamdani and NYC Council reach deal on bill regulating Amazon delivery network | https://news.google.com/rss/articles/CBMijgFBVV95cUxPOXdtZGw0dXVCU1JKelFMcHhOWWZOZkNkNTV4LTQ3WUpLaGpueW0xblBuQjdyZ2EzTHFST3oxeTN6MVRuaUtMaUdQVmcxVlluZnpQLVJ4SjFvanFZeThCc3ItdjRRcWxoWTVubG5ZR1hqUk1EZ3drZDlxSTlSMXY3UWtROGwxem1yWjh2c3VB?oc=5 | pub=2026-12-10T04:35:50Z
+2026-12-10 17:53:08 NEW 1 headlines
+2026-12-10 17:59:09 NEW 1 headlines
+2026-12-10 17:59:12 ALERT [8] Ex-Supermicro sales director sues, says he was fired for flagging possible Nvidia chip export violation | https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html | pub=2026-12-10T06:46:01Z

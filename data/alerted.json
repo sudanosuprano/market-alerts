@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-08T11:06:05",
-    "score": 8,
-    "headline": "Hegseth drafts order to halt Ukraine aid and pull US troops from Europe"
-  },
-  {
     "time": "2026-12-08T11:12:06",
     "score": 8,
     "headline": "Trump faced up to $104M Nvidia-linked stock losses before helping reinstate Huang"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T06:47:15",
     "score": 8,
     "headline": "Mamdani and NYC Council reach deal on bill regulating Amazon delivery network"
+  },
+  {
+    "time": "2026-12-10T06:59:12",
+    "score": 8,
+    "headline": "Ex-Supermicro sales director sues, says he was fired for flagging possible Nvidia chip export violation"
   }
 ]
