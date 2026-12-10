@@ -3410,3 +3410,8 @@
 2026-12-11 09:59:58 NOTE [7] House passes measure to limit Trump's power to continue the war with Iran | https://www.nytimes.com/2026/12/10/us/politics/house-measure-limit-trump-war-powers.html | pub=2026-12-10T22:56:14Z
 2026-12-11 10:02:52 NEW 9 headlines
 2026-12-11 10:02:58 ALERT [8] House passes measure to limit Trump's power to continue war with Iran | https://www.nytimes.com/2026/12/10/us/politics/house-measure-limit-trump-war-powers.html | pub=2026-12-10T22:56:14Z
+2026-12-11 10:05:52 NEW 7 headlines
+2026-12-11 10:08:51 NEW 10 headlines
+2026-12-11 10:11:51 NEW 10 headlines
+2026-12-11 10:14:52 NEW 10 headlines
+2026-12-11 10:15:05 ALERT [8] Nvidia CEO vows tighter chip security as lawmakers blast safeguard weaknesses | https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5 | pub=2026-12-10T22:57:24Z

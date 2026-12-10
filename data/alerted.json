@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T13:55:21",
-    "score": 8,
-    "headline": "Megaspeed disowns exec Sam Shao, named in DOJ Nvidia chip smuggling probe"
-  },
-  {
     "time": "2026-12-09T14:22:22",
     "score": 8,
     "headline": "White House presses Fed to avoid another hike; Trump disapproves of 'peak hawkishness'"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T23:02:58",
     "score": 8,
     "headline": "House passes measure to limit Trump's power to continue war with Iran"
+  },
+  {
+    "time": "2026-12-10T23:15:05",
+    "score": 8,
+    "headline": "Nvidia CEO vows tighter chip security as lawmakers blast safeguard weaknesses"
   }
 ]
