@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-08T14:27:08",
-    "score": 8,
-    "headline": "OIL: Near-daily Iran attacks on shipping near Hormuz test Gulf oil recovery"
-  },
-  {
     "time": "2026-12-08T14:51:07",
     "score": 8,
     "headline": "NYT: Executives at an Nvidia customer were in contact with China's spy agency (new revelation)"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T10:09:17",
     "score": 8,
     "headline": "Jensen Huang returns to Capitol Hill for House Intelligence Panel grilling"
+  },
+  {
+    "time": "2026-12-10T11:09:20",
+    "score": 9,
+    "headline": "Fed hikes rates; European shares fall on hawkish Fed as inflation test looms"
   }
 ]
