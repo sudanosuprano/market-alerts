@@ -10,16 +10,16 @@
       "from": "3.5-3.75"
     },
     "next": {
-      "day": "2026-12-09",
-      "sep": true,
-      "utc": "2026-12-09T19:00:00.0000000+00:00",
-      "local": "Thu 10 Dec, 6:00AM"
-    },
-    "after": {
       "day": "2027-01-27",
       "sep": false,
       "utc": "2027-01-27T19:00:00.0000000+00:00",
       "local": "Thu 28 Jan, 6:00AM"
+    },
+    "after": {
+      "day": "2027-03-17",
+      "sep": true,
+      "utc": "2027-03-17T18:00:00.0000000+00:00",
+      "local": "Thu 18 Mar, 5:00AM"
     },
     "outlook": {
       "updated": "2026-12-06",
@@ -28,7 +28,7 @@
       "source": "CME Group video, 'A 94.6% hike probability sets the stage for the Fed and CPI'"
     }
   },
-  "generated": "2026-12-10T04:59:49.6633620+00:00",
+  "generated": "2026-12-10T06:55:50.6434626+00:00",
   "eventsUpdated": "2026-12-06",
   "weeks": [
     "2026-12-14",
