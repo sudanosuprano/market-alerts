@@ -3207,3 +3207,8 @@
 2026-12-11 02:35:38 NEW 7 headlines
 2026-12-11 02:38:38 NEW 8 headlines
 2026-12-11 02:38:44 NOTE [7] Dow drops 1,000 points as AI-buildout and rate-worry sell-off intensifies (live) | https://news.google.com/rss/articles/CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR0gF8QVVfeXFMTXY4RVJ4XzgzOG42cFpLUTBqQlJPR1dJMThqSjRGX3dZU1JnRjdiUXBLRzlmeTNOWnBndGpHVzlJaHlTSUVmSlJEZTVfcVA4VXNENEhMVTRiNFcxWG0yNnRXdGxVVVcyYlMzZklCaE9LZ05wLVdUTHRIR01PcA?oc=5 | pub=2026-12-10T15:08:24Z
+2026-12-11 02:41:38 NEW 7 headlines
+2026-12-11 02:44:37 NEW 13 headlines
+2026-12-11 02:47:37 NEW 11 headlines
+2026-12-11 02:50:37 NEW 11 headlines
+2026-12-11 02:50:43 NOTE [7] Big US bank stocks on track for bear market after CPI and Fed hike bets | https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike | pub=2026-12-10T15:39:03Z
