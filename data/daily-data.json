@@ -1,113 +1,38 @@
 {
-  "generated": "2026-12-09T21:58:25.3422742+00:00",
+  "generated": "2026-12-10T22:07:21.8321839+00:00",
   "mode": "daily",
-  "title": "Trading day Thu 10 Dec (NY): Thu 10 Dec 10:00AM to Fri 11 Dec 9:00AM Sydney time",
+  "title": "Trading day Fri 11 Dec (NY): Fri 11 Dec 10:00AM to Sat 12 Dec 9:00AM Sydney time",
   "days": [
-    "2026-12-10"
+    "2026-12-11"
   ],
   "events": [
     {
-      "day": "2026-12-10",
+      "day": "2026-12-11",
       "impact": "High",
-      "country": "CHF",
-      "title": "SNB Monetary Policy Assessment",
+      "country": "GBP",
+      "title": "GDP m/m",
+      "forecast": "0.1%",
+      "previous": "0.2%",
+      "session": "Asia",
+      "local": "Fri 6:00PM",
+      "ny": "Fri 2:00AM ET",
+      "sort": 1796972400
+    },
+    {
+      "day": "2026-12-11",
+      "impact": "Medium",
+      "country": "USD",
+      "title": "FOMC Member Waller Speaks",
       "forecast": "",
       "previous": "",
-      "session": "London",
-      "local": "Thu 7:30PM",
-      "ny": "Thu 3:30AM ET",
-      "sort": 1796891400
-    },
-    {
-      "day": "2026-12-10",
-      "impact": "High",
-      "country": "CHF",
-      "title": "SNB Policy Rate",
-      "forecast": "0.00%",
-      "previous": "0.00%",
-      "session": "London",
-      "local": "Thu 7:30PM",
-      "ny": "Thu 3:30AM ET",
-      "sort": 1796891400
-    },
-    {
-      "day": "2026-12-10",
-      "impact": "High",
-      "country": "CHF",
-      "title": "SNB Press Conference",
-      "forecast": "",
-      "previous": "",
-      "session": "London",
-      "local": "Thu 8:00PM",
-      "ny": "Thu 4:00AM ET",
-      "sort": 1796893200
-    },
-    {
-      "day": "2026-12-10",
-      "impact": "High",
-      "country": "USD",
-      "title": "Core CPI m/m",
-      "forecast": "0.2%",
-      "previous": "0.3%",
-      "session": "NY open",
-      "local": "Fri 12:30AM",
-      "ny": "Thu 8:30AM ET",
-      "sort": 1796909400
-    },
-    {
-      "day": "2026-12-10",
-      "impact": "High",
-      "country": "USD",
-      "title": "Core CPI y/y",
-      "forecast": "2.9%",
-      "previous": "2.6%",
-      "session": "NY open",
-      "local": "Fri 12:30AM",
-      "ny": "Thu 8:30AM ET",
-      "sort": 1796909400
-    },
-    {
-      "day": "2026-12-10",
-      "impact": "High",
-      "country": "USD",
-      "title": "CPI m/m",
-      "forecast": "-0.1%",
-      "previous": "0.4%",
-      "session": "NY open",
-      "local": "Fri 12:30AM",
-      "ny": "Thu 8:30AM ET",
-      "sort": 1796909400
-    },
-    {
-      "day": "2026-12-10",
-      "impact": "High",
-      "country": "USD",
-      "title": "CPI y/y",
-      "forecast": "3.7%",
-      "previous": "3.7%",
-      "session": "NY open",
-      "local": "Fri 12:30AM",
-      "ny": "Thu 8:30AM ET",
-      "sort": 1796909400
+      "session": "NY pm",
+      "local": "Sat 6:00AM",
+      "ny": "Fri 2:00PM ET",
+      "sort": 1797015600
     }
   ],
-  "earnings": [
-    {
-      "day": "2026-12-10",
-      "symbol": "COST",
-      "name": "Costco Wholesale Corporation",
-      "capB": 481.0,
-      "time": "AMC",
-      "tag": "NQ"
-    }
-  ],
-  "opex": [
-    {
-      "day": "2026-12-10",
-      "kind": "roll",
-      "label": "ES/NQ roll date"
-    }
-  ],
+  "earnings": [],
+  "opex": [],
   "holidays": [],
   "mag7Ahead": [],
   "nextOpex": {
