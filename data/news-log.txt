@@ -3083,3 +3083,8 @@
 2026-12-10 22:09:10 NEW 9 headlines
 2026-12-10 22:09:20 NOTE [7] Nscale pauses West Virginia data-center build, putting $44.6B Anthropic AI deal at risk | https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories | pub=2026-12-10T11:06:00Z
 2026-12-10 22:09:20 ALERT [9] Fed hikes rates; European shares fall on hawkish Fed as inflation test looms | https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5 | pub=2026-12-10T10:29:01Z
+2026-12-10 22:12:11 NEW 8 headlines
+2026-12-10 22:15:11 NEW 6 headlines
+2026-12-10 22:18:10 NEW 6 headlines
+2026-12-10 22:21:11 NEW 8 headlines
+2026-12-10 22:21:18 NOTE [7] Trump publicly fumes at the Fed after its rate hike, pressuring policy | https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1 | pub=2026-12-10T11:20:36Z
