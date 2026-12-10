@@ -3373,3 +3373,5 @@
 2026-12-11 08:44:50 NEW 5 headlines
 2026-12-11 08:44:56 NOTE [7] Optimum (Drahi's Altice USA unit) nears Chapter 11 filing as soon as next week over $26B debt | https://www.bloomberg.com/news/articles/2026-12-10/drahi-s-optimum-eyes-possible-bankruptcy-as-soon-as-next-week | pub=2026-12-10T21:36:23Z
 2026-12-11 08:44:56 NOTE [7] Sen. Budd wants 'clear answers' from Commerce Sec. Lutnick on export controls amid Nvidia scandal | https://www.bloomberg.com/news/videos/2026-12-10/looking-for-clear-answers-from-lutnick-on-nvidia-budd-video | pub=2026-12-10T19:22:55Z
+2026-12-11 08:47:50 NEW 4 headlines
+2026-12-11 08:47:55 NOTE [7] Nvidia files 10-Q as Huang gives closed-door House Intelligence testimony | https://www.bloomberg.com/news/articles/2026-12-10/jensen-huang-faces-house-intelligence-committee-nvidia-files-10-q | pub=2026-12-10T21:39:33Z
