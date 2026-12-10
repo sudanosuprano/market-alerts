@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T00:48:54",
-    "score": 8,
-    "headline": "Congress fast-tracks export controls to block Nvidia, ASML AI chip sales"
-  },
-  {
     "time": "2026-12-09T04:00:59",
     "score": 8,
     "headline": "Trump reportedly emailed Fed governors directly urging rate cuts, escalating pressure on the Fed"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T19:48:00",
     "score": 8,
     "headline": "Huang lays out sweeping export controls in statement to House Intelligence Committee"
+  },
+  {
+    "time": "2026-12-10T19:53:59",
+    "score": 8,
+    "headline": "Rubio and Vance diverge on Nvidia, Iran and 'America First' policy"
   }
 ]
