@@ -3170,3 +3170,9 @@
 2026-12-11 01:20:37 NEW 3 headlines
 2026-12-11 01:20:48 NOTE [7] US CPI fell month-on-month in November; annual rate still 3.7% | https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5 | pub=2026-12-10T14:06:16Z
 2026-12-11 01:20:48 NOTE [7] Three defendants charged in Nvidia-linked chip case (headline truncated) | https://news.google.com/rss/articles/CBMiekFVX3lxTE1iTVB5ZUFDSFFJQ3cxcllQY2NWVDZvakZmazlBUU5zVzN5QXBZSVRHeW9GUWVOclJGcHJCSzFtclc4REp6ekRNVHpuTkVwbnlFOW85OEhvZUlrbndGZWgyVmRSdXlZcmI2ZWtZd0dGeGo4RFRwU0trWjRR?oc=5 | pub=2026-12-10T13:38:34Z
+2026-12-11 01:23:38 NEW 5 headlines
+2026-12-11 01:26:37 NEW 4 headlines
+2026-12-11 01:29:37 NEW 3 headlines
+2026-12-11 01:32:37 NEW 5 headlines
+2026-12-11 01:32:43 NOTE [7] Trump says Fed chair Warsh 'doesn't want to take on' board over rates after the hike | https://www.bloomberg.com/news/articles/2026-12-10/trump-says-warsh-doesn-t-want-to-take-on-fed-board-over-rates | pub=2026-12-10T14:25:49Z
+2026-12-11 01:32:43 ALERT [9] PRICE: QQQ (NQ proxy) +1.11% in 15 min (651.69)
