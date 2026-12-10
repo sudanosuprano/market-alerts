@@ -3298,3 +3298,7 @@
 2026-12-11 05:35:53 NEW 6 headlines
 2026-12-11 05:38:53 NEW 5 headlines
 2026-12-11 05:41:53 NEW 5 headlines
+2026-12-11 05:44:54 NEW 5 headlines
+2026-12-11 05:47:53 NEW 9 headlines
+2026-12-11 05:48:02 NOTE [7] Senate to vote Friday on House-passed package funding most agencies through March 19 | https://www.bloomberg.com/news/videos/2026-12-10/us-shutdown-odds-decrease-as-senate-eyes-house-package-video | pub=2026-12-10T18:44:35Z
+2026-12-11 05:48:02 ALERT [8] Huang apologizes for affair with suspected Chinese spy at House Intelligence hearing | https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html | pub=2026-12-10T18:47:10Z
