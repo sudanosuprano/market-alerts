@@ -3345,3 +3345,7 @@
 2026-12-11 07:32:53 NEW 9 headlines
 2026-12-11 07:35:52 NEW 10 headlines
 2026-12-11 07:36:00 NOTE [7] Sen. Budd wants 'clear answers' from Lutnick on Nvidia export controls | https://www.bloomberg.com/news/videos/2026-12-10/looking-for-clear-answers-from-lutnick-on-nvidia-budd-video | pub=2026-12-10T19:22:55Z
+2026-12-11 07:38:52 NEW 10 headlines
+2026-12-11 07:41:52 NEW 7 headlines
+2026-12-11 07:44:52 NEW 8 headlines
+2026-12-11 07:44:58 ALERT [8] Defense act containing chip export controls fails to advance in House vote | https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html | pub=2026-12-10T20:42:26Z

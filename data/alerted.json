@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T04:00:59",
-    "score": 8,
-    "headline": "Trump reportedly emailed Fed governors directly urging rate cuts, escalating pressure on the Fed"
-  },
-  {
     "time": "2026-12-09T04:04:00",
     "score": 8,
     "headline": "Defense bill in year-end megadeal would crack down on Nvidia and other China chip sales"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T19:53:59",
     "score": 8,
     "headline": "Rubio and Vance diverge on Nvidia, Iran and 'America First' policy"
+  },
+  {
+    "time": "2026-12-10T20:44:58",
+    "score": 8,
+    "headline": "Defense act containing chip export controls fails to advance in House vote"
   }
 ]
