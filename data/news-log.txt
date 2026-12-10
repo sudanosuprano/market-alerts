@@ -3158,3 +3158,15 @@
 2026-12-11 00:47:46 NOTE [7] Hot CPI: Dow futures drop 500 pts as inflation persists; tech shares decline | https://news.google.com/rss/articles/CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR0gF8QVVfeXFMTXY4RVJ4XzgzOG42cFpLUTBqQlJPR1dJMThqSjRGX3dZU1JnRjdiUXBLRzlmeTNOWnBndGpHVzlJaHlTSUVmSlJEZTVfcVA4VXNENEhMVTRiNFcxWG0yNnRXdGxVVVcyYlMzZklCaE9LZ05wLVdUTHRIR01PcA?oc=5 | pub=2026-12-10T13:30:00Z
 2026-12-11 00:50:37 NEW 6 headlines
 2026-12-11 00:50:52 NOTE [7] Lawmakers grilling Nvidia's CEO are among the biggest owners of NVDA stock | https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories | pub=2026-12-10T13:46:00Z
+2026-12-11 00:53:37 NEW 2 headlines
+2026-12-11 00:56:37 NEW 4 headlines
+2026-12-11 00:59:37 NEW 3 headlines
+2026-12-11 01:02:38 NEW 3 headlines
+2026-12-11 01:05:38 NEW 3 headlines
+2026-12-11 01:08:38 NEW 3 headlines
+2026-12-11 01:11:38 NEW 2 headlines
+2026-12-11 01:14:38 NEW 2 headlines
+2026-12-11 01:17:38 NEW 3 headlines
+2026-12-11 01:20:37 NEW 3 headlines
+2026-12-11 01:20:48 NOTE [7] US CPI fell month-on-month in November; annual rate still 3.7% | https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5 | pub=2026-12-10T14:06:16Z
+2026-12-11 01:20:48 NOTE [7] Three defendants charged in Nvidia-linked chip case (headline truncated) | https://news.google.com/rss/articles/CBMiekFVX3lxTE1iTVB5ZUFDSFFJQ3cxcllQY2NWVDZvakZmazlBUU5zVzN5QXBZSVRHeW9GUWVOclJGcHJCSzFtclc4REp6ekRNVHpuTkVwbnlFOW85OEhvZUlrbndGZWgyVmRSdXlZcmI2ZWtZd0dGeGo4RFRwU0trWjRR?oc=5 | pub=2026-12-10T13:38:34Z
