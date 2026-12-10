@@ -3245,3 +3245,5 @@
 2026-12-11 03:38:43 NOTE [7] Senate shelves munitions funds to pass stripped-down bill, avoiding Saturday shutdown | https://www.bloomberg.com/news/articles/2026-12-10/senate-to-vote-on-house-shutdown-stopgap-gop-leader-thune-says | pub=2026-12-10T15:35:21Z
 2026-12-11 03:41:37 NEW 13 headlines
 2026-12-11 03:41:43 NOTE [7] Senate shelves Pentagon munitions funds to pass stripped-down package, averting Saturday shutdown | https://www.bloomberg.com/news/articles/2026-12-10/senate-to-vote-on-house-shutdown-stopgap-gop-leader-thune-says | pub=2026-12-10T15:35:21Z
+2026-12-11 03:44:37 NEW 15 headlines
+2026-12-11 03:44:46 NOTE [7] Senate shelves munitions funds and moves stripped-down package to avert Saturday shutdown | https://www.bloomberg.com/news/articles/2026-12-10/senate-to-vote-on-house-shutdown-stopgap-gop-leader-thune-says | pub=2026-12-10T15:35:21Z
