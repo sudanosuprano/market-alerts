@@ -2798,3 +2798,7 @@
 2026-12-10 11:01:21 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
 2026-12-10 11:01:21 NEW 15 headlines
 2026-12-10 11:01:27 NOTE [7] China's worst credit selloff in years sparks contagion fears | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
+2026-12-10 11:04:20 NEW 17 headlines
+2026-12-10 11:07:20 NEW 19 headlines
+2026-12-10 11:07:31 NOTE [7] China's worst credit selloff in years; doubts local govts will rescue state-backed firms | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
+2026-12-10 11:07:31 ALERT [9] Senate stumbles on funding; shutdown looms as government funding lapses Friday | https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html | pub=2026-12-10T00:06:42Z
