@@ -2856,3 +2856,15 @@
 2026-12-10 12:46:39 NEW 2 headlines
 2026-12-10 12:49:40 NEW 1 headlines
 2026-12-10 12:49:42 ALERT [9] PRICE: NQ -1.52% in 60 min (26,542.75)
+2026-12-10 12:52:39 NEW 3 headlines
+2026-12-10 12:55:40 NEW 2 headlines
+2026-12-10 12:58:40 NEW 1 headlines
+2026-12-10 13:01:40 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-10 13:01:40 NEW 1 headlines
+2026-12-10 13:04:40 NEW 2 headlines
+2026-12-10 13:07:40 NEW 3 headlines
+2026-12-10 13:10:40 NEW 1 headlines
+2026-12-10 13:13:40 NEW 3 headlines
+2026-12-10 13:16:40 NEW 1 headlines
+2026-12-10 13:19:39 NEW 3 headlines
+2026-12-10 13:19:45 NOTE [7] ASML warns US bill could curb China sales; Dutch minister pushes back on chip controls | https://news.google.com/rss/articles/CBMi1AFBVV95cUxON1dlNklXLW8ySXZoY0dHM3RkSG1XTS1HSGVfTlkyQkdIWE5rd2U3aVZIOWFSd0s3VkhlaWJ1TUFoeDIxVGNOTlltMzk0N3pKQWFDZW1zbVVJbmJUQlMzZlRZQ1EtcXcxeUdkNzJIZ2xoaHJxN3hiZTBGRkJkRVd6YUlpeVBWaWEzeV9VM1J3VzV1ckJoUDNDRktsV3NIZHB1NDA1enJFWGt1NmV1QXdPRXhhQTJpMmE5UWJOR29kc3ZuZGtEMi01cW1wX2M4S1BpNG9zQQ?oc=5 | pub=2026-12-09T23:32:00Z
