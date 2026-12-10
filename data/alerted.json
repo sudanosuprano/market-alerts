@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-08T03:14:19",
-    "score": 8,
-    "headline": "Nvidia rushes to meet earnings deadline as directors weigh a further delay (Semafor)"
-  },
-  {
     "time": "2026-12-08T09:14:40",
     "score": 8,
     "headline": "Nvidia pledged extra $20M to White House ballroom weeks before China chip sales approval"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T01:28:47",
     "score": 8,
     "headline": "Warsh says he isn't focused on stock swings; Wall Street doubts the Fed put"
+  },
+  {
+    "time": "2026-12-10T03:07:52",
+    "score": 8,
+    "headline": "Huang forfeited up to $189M in unvested stock on resigning; returned at $1 salary"
   }
 ]
