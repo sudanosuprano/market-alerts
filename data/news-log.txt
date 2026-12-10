@@ -3396,3 +3396,10 @@
 2026-12-11 09:26:52 NEW 6 headlines
 2026-12-11 09:29:52 NEW 8 headlines
 2026-12-11 09:29:59 NOTE [7] Sen. Schiff says Nvidia CEO Huang should be fired if wrongdoing is found; says his tone change isn't enough | https://www.bloomberg.com/news/videos/2026-12-10/huang-s-change-in-tone-isn-t-enough-sen-schiff-says-video | pub=2026-12-10T22:23:02Z
+2026-12-11 09:32:52 NEW 6 headlines
+2026-12-11 09:35:52 NEW 6 headlines
+2026-12-11 09:38:52 NEW 5 headlines
+2026-12-11 09:41:52 NEW 9 headlines
+2026-12-11 09:44:51 NEW 10 headlines
+2026-12-11 09:47:52 NEW 9 headlines
+2026-12-11 09:47:58 NOTE [7] Schiff says Huang should be fired if wrongdoing is found; warns no AI bailout | https://www.bloomberg.com/news/videos/2026-12-10/sen-schiff-on-nvidia-warns-there-won-t-be-ai-bailout-video | pub=2026-12-10T22:39:49Z
