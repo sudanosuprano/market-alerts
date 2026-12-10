@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-08T21:36:29",
-    "score": 8,
-    "headline": "Republicans with 2028 ambitions split publicly over the Nvidia scandal"
-  },
-  {
     "time": "2026-12-08T21:42:27",
     "score": 8,
     "headline": "House and Senate far apart as US government shutdown looms within days"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T18:48:02",
     "score": 8,
     "headline": "Huang apologizes for affair with suspected Chinese spy at House Intelligence hearing"
+  },
+  {
+    "time": "2026-12-10T18:50:58",
+    "score": 8,
+    "headline": "Nvidia vows to control where its chips are used, keep ownership, after smuggling claims"
   }
 ]
