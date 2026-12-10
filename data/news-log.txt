@@ -3268,3 +3268,14 @@
 2026-12-11 04:23:36 NEW 15 headlines
 2026-12-11 04:23:45 NOTE [7] NEC's Hassett: 'bad time to be lifting rates' as supply shock nears end | https://www.bloomberg.com/news/videos/2026-12-10/it-s-bad-time-to-be-lifting-rates-says-nec-s-hassett-video | pub=2026-12-10T17:13:29Z
 2026-12-11 04:23:45 ALERT [8] Congress tries to squeeze chip export controls into year-end spending logjam | https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html | pub=2026-12-10T16:53:07Z
+2026-12-11 04:26:36 NEW 14 headlines
+2026-12-11 04:29:36 NEW 14 headlines
+2026-12-11 04:32:35 NEW 13 headlines
+2026-12-11 04:35:36 NEW 11 headlines
+2026-12-11 04:38:36 NEW 12 headlines
+2026-12-11 04:41:36 NEW 14 headlines
+2026-12-11 04:44:36 NEW 13 headlines
+2026-12-11 04:47:36 NEW 15 headlines
+2026-12-11 04:50:36 NEW 14 headlines
+2026-12-11 04:53:36 NEW 14 headlines
+2026-12-11 04:53:43 NOTE [7] White House proceeds with Monday hearing on Fed Governor Lisa Cook over unproven mortgage-fraud claims | https://www.bloomberg.com/news/articles/2026-12-10/white-house-keeps-monday-hearing-on-fed-s-cook-despite-rebuff | pub=2026-12-10T17:46:08Z
