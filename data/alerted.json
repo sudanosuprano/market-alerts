@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-08T19:00:30",
-    "score": 8,
-    "headline": "Fed expected to raise rates Wednesday as inflation stays persistent; 2027 hike path in focus"
-  },
-  {
     "time": "2026-12-08T19:03:29",
     "score": 8,
     "headline": "DOJ charges 3 people with smuggling Nvidia chips into China; none work for Nvidia"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T17:57:02",
     "score": 8,
     "headline": "Huang set for 3rd congressional appearance in 10 days; Warner seeks Senate Intel testimony"
+  },
+  {
+    "time": "2026-12-10T17:59:59",
+    "score": 8,
+    "headline": "US November CPI falls 0.1% m/m, first decline since June; core CPI eases"
   }
 ]
