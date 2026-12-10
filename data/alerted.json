@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-08T21:42:27",
-    "score": 8,
-    "headline": "House and Senate far apart as US government shutdown looms within days"
-  },
-  {
     "time": "2026-12-09T00:48:54",
     "score": 8,
     "headline": "Congress fast-tracks export controls to block Nvidia, ASML AI chip sales"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T18:50:58",
     "score": 8,
     "headline": "Nvidia vows to control where its chips are used, keep ownership, after smuggling claims"
+  },
+  {
+    "time": "2026-12-10T19:48:00",
+    "score": 8,
+    "headline": "Huang lays out sweeping export controls in statement to House Intelligence Committee"
   }
 ]
