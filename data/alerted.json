@@ -2,11 +2,6 @@
   {
     "time": "2026-12-09T13:28:22",
     "score": 9,
-    "headline": "Weekly mortgage demand stalls ahead of Fed interest rate decision"
-  },
-  {
-    "time": "2026-12-09T13:28:22",
-    "score": 9,
     "headline": "Sterling Torn Between Fed, BOE Rate-Hike Bets"
   },
   {
@@ -248,5 +243,10 @@
     "time": "2026-12-10T22:08:59",
     "score": 8,
     "headline": "Huang back before House Intel panel in closed session; Nvidia files 10-Q"
+  },
+  {
+    "time": "2026-12-10T22:12:00",
+    "score": 8,
+    "headline": "Nvidia 10-Q: SEC, DOJ, Commerce investigating Megaspeed and other matters; stock falls"
   }
 ]
