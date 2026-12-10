@@ -2965,3 +2965,10 @@
 2026-12-10 17:53:08 NEW 1 headlines
 2026-12-10 17:59:09 NEW 1 headlines
 2026-12-10 17:59:12 ALERT [8] Ex-Supermicro sales director sues, says he was fired for flagging possible Nvidia chip export violation | https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html | pub=2026-12-10T06:46:01Z
+2026-12-10 18:05:11 NEW 1 headlines
+2026-12-10 18:11:09 NEW 3 headlines
+2026-12-10 18:14:09 NEW 1 headlines
+2026-12-10 18:17:09 NEW 1 headlines
+2026-12-10 18:20:09 NEW 1 headlines
+2026-12-10 18:26:09 NEW 2 headlines
+2026-12-10 18:32:09 NEW 2 headlines
