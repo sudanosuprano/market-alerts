@@ -3186,3 +3186,5 @@
 2026-12-11 01:44:38 NEW 10 headlines
 2026-12-11 01:47:38 NEW 9 headlines
 2026-12-11 01:47:46 NOTE [7] Trump says chair Warsh 'doesn't want to take on' Fed board after the rate hike | https://www.bloomberg.com/news/articles/2026-12-10/trump-says-warsh-doesn-t-want-to-take-on-fed-board-over-rates | pub=2026-12-10T14:25:49Z
+2026-12-11 01:50:38 NEW 6 headlines
+2026-12-11 01:50:45 NOTE [7] Trump says Warsh won't challenge Fed board on rates; criticizes his own pick | https://www.bloomberg.com/news/articles/2026-12-10/trump-says-warsh-doesn-t-want-to-take-on-fed-board-over-rates | pub=2026-12-10T14:25:49Z
