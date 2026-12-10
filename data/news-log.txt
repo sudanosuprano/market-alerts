@@ -2816,3 +2816,7 @@
 2026-12-10 11:25:27 NOTE [7] China's worst credit stress in years; doubts local govts will rescue state-backed firms | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
 2026-12-10 11:28:19 NEW 14 headlines
 2026-12-10 11:28:26 NOTE [7] China's worst credit selloff in years; contagion fears over state-backed firms | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
+2026-12-10 11:31:21 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-10 11:31:21 NEW 16 headlines
+2026-12-10 11:34:20 NEW 14 headlines
+2026-12-10 11:34:27 NOTE [7] China credit selloff, worst in years; doubts grow over local bailouts of state firms | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
