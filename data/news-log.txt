@@ -3232,3 +3232,5 @@
 2026-12-11 03:20:44 NOTE [7] Senate moves stripped-down stopgap funding to avoid Saturday government shutdown | https://www.bloomberg.com/news/articles/2026-12-10/senate-to-vote-on-house-shutdown-stopgap-gop-leader-thune-says | pub=2026-12-10T15:35:21Z
 2026-12-11 03:23:37 NEW 12 headlines
 2026-12-11 03:23:44 NOTE [7] Senate sets aside munitions funds to pass stripped-down bill, averting Saturday shutdown | https://www.bloomberg.com/news/articles/2026-12-10/senate-to-vote-on-house-shutdown-stopgap-gop-leader-thune-says | pub=2026-12-10T15:35:21Z
+2026-12-11 03:26:37 NEW 12 headlines
+2026-12-11 03:26:46 NOTE [7] Senate drops munitions add-on, moves stripped-down stopgap to avoid Saturday shutdown | https://www.bloomberg.com/news/articles/2026-12-10/senate-to-vote-on-house-shutdown-stopgap-gop-leader-thune-says | pub=2026-12-10T15:35:21Z
