@@ -2956,3 +2956,9 @@
 2026-12-10 17:25:47 NEW 3 headlines
 2026-12-10 17:28:47 NEW 2 headlines
 2026-12-10 17:31:46 NEW 2 headlines
+2026-12-10 17:35:10 NEW 3 headlines
+2026-12-10 17:38:08 NEW 1 headlines
+2026-12-10 17:41:08 NEW 2 headlines
+2026-12-10 17:44:08 NEW 1 headlines
+2026-12-10 17:47:08 NEW 4 headlines
+2026-12-10 17:47:15 ALERT [8] Mamdani and NYC Council reach deal on bill regulating Amazon delivery network | https://news.google.com/rss/articles/CBMijgFBVV95cUxPOXdtZGw0dXVCU1JKelFMcHhOWWZOZkNkNTV4LTQ3WUpLaGpueW0xblBuQjdyZ2EzTHFST3oxeTN6MVRuaUtMaUdQVmcxVlluZnpQLVJ4SjFvanFZeThCc3ItdjRRcWxoWTVubG5ZR1hqUk1EZ3drZDlxSTlSMXY3UWtROGwxem1yWjh2c3VB?oc=5 | pub=2026-12-10T04:35:50Z

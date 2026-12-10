@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-08T11:00:04",
-    "score": 8,
-    "headline": "OIL: Iran declares national holiday to save fuel as US port blockade squeezes supplies"
-  },
-  {
     "time": "2026-12-08T11:06:05",
     "score": 8,
     "headline": "Hegseth drafts order to halt Ukraine aid and pull US troops from Europe"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T05:31:54",
     "score": 8,
     "headline": "Mamdani-backed NYC bill targeting Amazon delivery network faces vote next week"
+  },
+  {
+    "time": "2026-12-10T06:47:15",
+    "score": 8,
+    "headline": "Mamdani and NYC Council reach deal on bill regulating Amazon delivery network"
   }
 ]
