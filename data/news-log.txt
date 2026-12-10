@@ -2935,3 +2935,15 @@
 2026-12-10 16:28:47 NEW 9 headlines
 2026-12-10 16:31:46 NEW 6 headlines
 2026-12-10 16:31:54 ALERT [8] Mamdani-backed NYC bill targeting Amazon delivery network faces vote next week | https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html | pub=2026-12-10T05:28:50Z
+2026-12-10 16:34:46 NEW 4 headlines
+2026-12-10 16:37:46 NEW 4 headlines
+2026-12-10 16:40:46 NEW 4 headlines
+2026-12-10 16:43:46 NEW 4 headlines
+2026-12-10 16:46:47 NEW 4 headlines
+2026-12-10 16:49:47 NEW 5 headlines
+2026-12-10 16:52:47 NEW 4 headlines
+2026-12-10 16:55:48 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-10 16:55:48 NEW 3 headlines
+2026-12-10 16:58:47 NEW 4 headlines
+2026-12-10 17:01:47 NEW 3 headlines
+2026-12-10 17:04:48 NEW 3 headlines
