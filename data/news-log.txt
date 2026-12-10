@@ -3219,3 +3219,6 @@
 2026-12-11 02:59:44 ALERT [9] PRICE: QQQ (NQ proxy) -2.05% in 60 min (641.52)
 2026-12-11 03:02:36 NEW 12 headlines
 2026-12-11 03:02:45 NOTE [7] Senate shelves munitions funds, moves stripped-down stopgap to avert Saturday shutdown | https://www.bloomberg.com/news/articles/2026-12-10/senate-to-vote-on-house-shutdown-stopgap-gop-leader-thune-says | pub=2026-12-10T15:35:21Z
+2026-12-11 03:05:37 NEW 12 headlines
+2026-12-11 03:08:37 NEW 11 headlines
+2026-12-11 03:08:46 NOTE [7] Senate shelves munitions funds, moves stripped-down stopgap to avert Saturday shutdown | https://www.bloomberg.com/news/articles/2026-12-10/senate-to-vote-on-house-shutdown-stopgap-gop-leader-thune-says | pub=2026-12-10T15:35:21Z
