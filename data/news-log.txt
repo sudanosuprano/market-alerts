@@ -3094,3 +3094,5 @@
 2026-12-10 22:27:24 NOTE [7] Trump's fury at the Fed after the hawkish hike; Fed-independence fight flares | https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1 | pub=2026-12-10T11:20:36Z
 2026-12-10 22:30:10 NEW 7 headlines
 2026-12-10 22:30:17 NOTE [7] Trump reportedly furious at the Fed, pressure on Fed leadership after hawkish turn | https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1 | pub=2026-12-10T11:20:36Z
+2026-12-10 22:33:10 NEW 6 headlines
+2026-12-10 22:33:16 ALERT [8] Trump's fury at the Fed: President publicly attacks the central bank after its hawkish turn | https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1 | pub=2026-12-10T11:20:36Z

@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-08T14:51:07",
-    "score": 8,
-    "headline": "NYT: Executives at an Nvidia customer were in contact with China's spy agency (new revelation)"
-  },
-  {
     "time": "2026-12-08T15:00:07",
     "score": 8,
     "headline": "Trump publicly defends Nvidia as chip stocks stabilize after four-day slide"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T11:09:20",
     "score": 9,
     "headline": "Fed hikes rates; European shares fall on hawkish Fed as inflation test looms"
+  },
+  {
+    "time": "2026-12-10T11:33:16",
+    "score": 8,
+    "headline": "Trump's fury at the Fed: President publicly attacks the central bank after its hawkish turn"
   }
 ]
