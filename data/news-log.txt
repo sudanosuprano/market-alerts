@@ -3263,3 +3263,8 @@
 2026-12-11 04:11:45 NOTE [7] Chip export controls stuck in Congress year-end logjam | https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html | pub=2026-12-10T16:53:07Z
 2026-12-11 04:14:37 NEW 16 headlines
 2026-12-11 04:14:43 NOTE [7] Congress tries to attach chip export controls to the year-end funding bill | https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html | pub=2026-12-10T16:53:07Z
+2026-12-11 04:17:37 NEW 15 headlines
+2026-12-11 04:20:36 NEW 14 headlines
+2026-12-11 04:23:36 NEW 15 headlines
+2026-12-11 04:23:45 NOTE [7] NEC's Hassett: 'bad time to be lifting rates' as supply shock nears end | https://www.bloomberg.com/news/videos/2026-12-10/it-s-bad-time-to-be-lifting-rates-says-nec-s-hassett-video | pub=2026-12-10T17:13:29Z
+2026-12-11 04:23:45 ALERT [8] Congress tries to squeeze chip export controls into year-end spending logjam | https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html | pub=2026-12-10T16:53:07Z

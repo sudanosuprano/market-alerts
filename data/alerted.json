@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-08T16:36:31",
-    "score": 8,
-    "headline": "US indictment alleges Megaspeed's Chinese CEO diverted Nvidia AI chips to China"
-  },
-  {
     "time": "2026-12-08T18:45:29",
     "score": 8,
     "headline": "Investor sues Nvidia board for damages caused by rehiring Jensen Huang"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T14:38:46",
     "score": 8,
     "headline": "Sticky CPI report: Dow falls 500+ points, tech leads declines"
+  },
+  {
+    "time": "2026-12-10T17:23:45",
+    "score": 8,
+    "headline": "Congress tries to squeeze chip export controls into year-end spending logjam"
   }
 ]
