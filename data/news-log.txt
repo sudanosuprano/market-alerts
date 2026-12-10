@@ -3388,3 +3388,7 @@
 2026-12-11 09:08:59 ALERT [8] Huang back before House Intel panel in closed session; Nvidia files 10-Q | https://www.bloomberg.com/news/articles/2026-12-10/jensen-huang-faces-house-intelligence-committee-nvidia-files-10-q | pub=2026-12-10T21:39:33Z
 2026-12-11 09:11:52 NEW 5 headlines
 2026-12-11 09:12:00 ALERT [8] Nvidia 10-Q: SEC, DOJ, Commerce investigating Megaspeed and other matters; stock falls | https://news.google.com/rss/articles/CBMilwFBVV95cUxQc3JmTWxuUHM0VkxqY0k3NUpSeHdYYXh5UjBoYkFzY0hvY0ZyWUxEY1FlSXpTMENHcDVYbU94Z3dVSlpyVjRORzFkSy1kMXNkVkhVTmdJLXE3NjEtN3F6ZXVabl8wX0NKQmc1SjFweDdFZkhxT3dBVzFBM2hDZW9QQ2Z5UlZHdkF1YXd2R2pldURPakF3LVJF?oc=5 | pub=2026-12-10T19:14:00Z
+2026-12-11 09:14:52 NEW 5 headlines
+2026-12-11 09:17:52 NEW 8 headlines
+2026-12-11 09:20:52 NEW 8 headlines
+2026-12-11 09:20:58 ALERT [8] Republicans unhappy with Huang's answers after closed-door House Intelligence meeting | https://www.bloomberg.com/news/videos/2026-12-10/republicans-not-happy-with-huang-s-answers-in-hearing-video | pub=2026-12-10T22:15:02Z
