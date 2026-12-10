@@ -3421,3 +3421,5 @@
 2026-12-11 10:26:52 NEW 11 headlines
 2026-12-11 10:29:52 NEW 14 headlines
 2026-12-11 10:29:59 NOTE [7] White House withholds evidence from Fed Gov. Lisa Cook's lawyers before Monday hearing | https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html | pub=2026-12-10T23:14:15Z
+2026-12-11 10:32:52 NEW 10 headlines
+2026-12-11 10:35:53 NEW 14 headlines
