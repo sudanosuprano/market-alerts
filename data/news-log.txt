@@ -2848,3 +2848,11 @@
 2026-12-10 12:25:40 NEW 2 headlines
 2026-12-10 12:28:40 NEW 5 headlines
 2026-12-10 12:28:47 ALERT [8] Warsh says he isn't focused on stock swings; Wall Street doubts the Fed put | https://www.bloomberg.com/news/articles/2026-12-10/warsh-s-stock-market-jab-prompts-wall-street-to-reassess-fed-put | pub=2026-12-10T01:14:46Z
+2026-12-10 12:31:40 NEW 3 headlines
+2026-12-10 12:34:40 NEW 2 headlines
+2026-12-10 12:37:40 NEW 3 headlines
+2026-12-10 12:40:40 NEW 2 headlines
+2026-12-10 12:43:39 NEW 2 headlines
+2026-12-10 12:46:39 NEW 2 headlines
+2026-12-10 12:49:40 NEW 1 headlines
+2026-12-10 12:49:42 ALERT [9] PRICE: NQ -1.52% in 60 min (26,542.75)
