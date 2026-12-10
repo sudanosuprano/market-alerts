@@ -3304,3 +3304,14 @@
 2026-12-11 05:48:02 ALERT [8] Huang apologizes for affair with suspected Chinese spy at House Intelligence hearing | https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html | pub=2026-12-10T18:47:10Z
 2026-12-11 05:50:53 NEW 9 headlines
 2026-12-11 05:50:58 ALERT [8] Nvidia vows to control where its chips are used, keep ownership, after smuggling claims | https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership | pub=2026-12-10T18:45:00Z
+2026-12-11 05:53:53 NEW 8 headlines
+2026-12-11 05:56:52 NEW 10 headlines
+2026-12-11 05:59:52 NEW 10 headlines
+2026-12-11 06:02:52 NEW 10 headlines
+2026-12-11 06:05:53 NEW 8 headlines
+2026-12-11 06:08:53 NEW 9 headlines
+2026-12-11 06:11:53 NEW 6 headlines
+2026-12-11 06:14:53 NEW 6 headlines
+2026-12-11 06:17:53 NEW 7 headlines
+2026-12-11 06:20:53 NEW 8 headlines
+2026-12-11 06:23:52 NEW 8 headlines
