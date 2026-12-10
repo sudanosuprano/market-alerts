@@ -5,21 +5,21 @@
     "time": "time-not-supplied",
     "symbol": "VALU",
     "name": "Value Line, Inc.",
-    "marketCap": "$356,144,448",
+    "marketCap": "$351,922,496",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
   },
   {
-    "lastYearRptDt": "N/A",
-    "lastYearEPS": "($0.59)",
-    "time": "time-not-supplied",
-    "symbol": "ARKR",
-    "name": "Ark Restaurants Corp.",
-    "marketCap": "$18,247,154",
-    "fiscalQuarterEnding": "Sep/2026",
-    "epsForecast": "",
-    "noOfEsts": "2"
+    "lastYearRptDt": "1/14/2026",
+    "lastYearEPS": "$0.18",
+    "time": "time-after-hours",
+    "symbol": "RFIL",
+    "name": "RF Industries, Ltd.",
+    "marketCap": "$79,514,088",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "$0.18",
+    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "N/A",
@@ -27,7 +27,7 @@
     "time": "time-not-supplied",
     "symbol": "IHT",
     "name": "InnSuites Hospitality Trust",
-    "marketCap": "$9,461,189",
+    "marketCap": "$9,540,884",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -38,7 +38,7 @@
     "time": "time-not-supplied",
     "symbol": "HSCS",
     "name": "HeartSciences Inc.",
-    "marketCap": "$8,786,204",
+    "marketCap": "$9,069,630",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.74)",
     "noOfEsts": "2"
@@ -49,7 +49,7 @@
     "time": "time-not-supplied",
     "symbol": "NCPL",
     "name": "Netcapital Inc.",
-    "marketCap": "$5,618,358",
+    "marketCap": "$5,308,786",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -60,7 +60,7 @@
     "time": "time-not-supplied",
     "symbol": "INHD",
     "name": "Inno Holdings Inc.",
-    "marketCap": "$4,874,192",
+    "marketCap": "$5,029,421",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"

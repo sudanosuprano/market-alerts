@@ -1,6 +1,6 @@
 # Market data pack: weekly
 Week of Mon 7 Dec 2026 (NY time)
-Generated Fri 11 Dec 2:55AM local (Australia/Sydney). Local times first, NY time in brackets.
+Generated Fri 11 Dec 4:45AM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
 - Tue 8 Dec 12:30AM (Mon 8:30AM ET) **EUR** ECB President-Designate Hernandez de Cos Speaks
@@ -38,7 +38,7 @@ MAG7 = Magnificent 7. NQ = other Nasdaq-100 heavyweights. Others are any company
 - Wed 9 Dec NY: **NQ** AVGO (time TBC, $1510B), **NQ** ADBE (time TBC, $81B)
 - Thu 10 Dec NY: **NQ** COST (after close, $479B)
 - Fri 11 Dec NY: none
-- Coming up (next 9 weeks, Mag 7 only; may be estimated dates): MSFT Wed 27 Jan, META Wed 27 Jan, TSLA Wed 27 Jan
+- Coming up (next 9 weeks, Mag 7 only; may be estimated dates): MSFT Wed 27 Jan, META Wed 27 Jan, TSLA Wed 27 Jan, GOOG Wed 3 Feb, GOOGL Wed 3 Feb
 
 ## Options expiry (OPEX)
 - Thu 10 Dec: **ES/NQ ROLL DATE** - volume moves to the next quarterly contract (check your MNQ contract month)

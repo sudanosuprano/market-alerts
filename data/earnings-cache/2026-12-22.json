@@ -5,9 +5,20 @@
     "time": "time-pre-market",
     "symbol": "PAYX",
     "name": "Paychex, Inc.",
-    "marketCap": "$41,222,537,000",
+    "marketCap": "$41,083,707,000",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.29",
+    "noOfEsts": "7"
+  },
+  {
+    "lastYearRptDt": "12/18/2025",
+    "lastYearEPS": "$1.92",
+    "time": "time-after-hours",
+    "symbol": "KBH",
+    "name": "KB Home",
+    "marketCap": "$2,813,314,560",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$1.21",
     "noOfEsts": "7"
   },
   {
@@ -16,7 +27,7 @@
     "time": "time-not-supplied",
     "symbol": "DRUG",
     "name": "Bright Minds Biosciences Inc.",
-    "marketCap": "$318,546,560",
+    "marketCap": "$324,732,896",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.79)",
     "noOfEsts": "2"
@@ -27,7 +38,7 @@
     "time": "time-not-supplied",
     "symbol": "LMNR",
     "name": "Limoneira Co",
-    "marketCap": "$180,413,472",
+    "marketCap": "$184,765,152",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.08",
     "noOfEsts": "2"
@@ -38,7 +49,7 @@
     "time": "time-not-supplied",
     "symbol": "CTOR",
     "name": "Citius Oncology, Inc. ",
-    "marketCap": "$48,601,276",
+    "marketCap": "$46,620,776",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -49,10 +60,10 @@
     "time": "time-not-supplied",
     "symbol": "CTXR",
     "name": "Citius Pharmaceuticals, Inc.",
-    "marketCap": "$14,827,133",
+    "marketCap": "$14,958,905",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.41)",
-    "noOfEsts": "7"
+    "noOfEsts": "2"
   },
   {
     "lastYearRptDt": "N/A",
@@ -63,7 +74,7 @@
     "marketCap": "$13,830,844",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "7"
+    "noOfEsts": "2"
   },
   {
     "lastYearRptDt": "N/A",
@@ -71,7 +82,7 @@
     "time": "time-not-supplied",
     "symbol": "TRIB",
     "name": "Trinity Biotech plc",
-    "marketCap": "$4,081,923",
+    "marketCap": "$3,729,349",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -82,9 +93,9 @@
     "time": "time-not-supplied",
     "symbol": "YYAI",
     "name": "AiRWA Inc.",
-    "marketCap": "$3,280,653",
+    "marketCap": "$3,169,312",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
-    "noOfEsts": "7"
+    "noOfEsts": "2"
   }
 ]
