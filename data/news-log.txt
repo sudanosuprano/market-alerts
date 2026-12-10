@@ -3330,3 +3330,14 @@
 2026-12-11 06:50:54 NEW 7 headlines
 2026-12-11 06:53:53 NEW 8 headlines
 2026-12-11 06:53:59 ALERT [8] Rubio and Vance diverge on Nvidia, Iran and 'America First' policy | https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html | pub=2026-12-10T19:49:19Z
+2026-12-11 06:56:54 NEW 6 headlines
+2026-12-11 06:59:54 NEW 7 headlines
+2026-12-11 07:02:54 NEW 9 headlines
+2026-12-11 07:05:53 NEW 9 headlines
+2026-12-11 07:08:53 NEW 9 headlines
+2026-12-11 07:11:52 NEW 11 headlines
+2026-12-11 07:14:52 NEW 10 headlines
+2026-12-11 07:17:53 NEW 7 headlines
+2026-12-11 07:20:53 NEW 10 headlines
+2026-12-11 07:23:53 NEW 8 headlines
+2026-12-11 07:26:53 NEW 9 headlines
