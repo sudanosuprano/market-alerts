@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T04:04:00",
-    "score": 8,
-    "headline": "Defense bill in year-end megadeal would crack down on Nvidia and other China chip sales"
-  },
-  {
     "time": "2026-12-09T13:28:22",
     "score": 9,
     "headline": "Weekly mortgage demand stalls ahead of Fed interest rate decision"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T20:44:58",
     "score": 8,
     "headline": "Defense act containing chip export controls fails to advance in House vote"
+  },
+  {
+    "time": "2026-12-10T22:08:59",
+    "score": 8,
+    "headline": "Huang back before House Intel panel in closed session; Nvidia files 10-Q"
   }
 ]
