@@ -3007,3 +3007,12 @@
 2026-12-10 19:42:09 NEW 1 headlines
 2026-12-10 19:43:09 NEW 2 headlines
 2026-12-10 19:44:09 NEW 2 headlines
+2026-12-10 19:47:09 NEW 4 headlines
+2026-12-10 19:50:10 NEW 2 headlines
+2026-12-10 19:53:10 NEW 3 headlines
+2026-12-10 19:56:11 NEW 3 headlines
+2026-12-10 19:57:11 NEW 2 headlines
+2026-12-10 19:58:11 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-10 19:58:11 NEW 2 headlines
+2026-12-10 19:59:10 NEW 3 headlines
+2026-12-10 19:59:15 NOTE [7] Meta loses EU top court challenge to antitrust document demands; led to ~€800M fine | https://www.bloomberg.com/news/articles/2026-12-10/meta-loses-top-court-spat-over-eu-s-antitrust-document-demands | pub=2026-12-10T08:48:45Z
