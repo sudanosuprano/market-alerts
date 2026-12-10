@@ -3183,3 +3183,6 @@
 2026-12-11 01:38:46 ALERT [8] Sticky CPI report: Dow falls 500+ points, tech leads declines | https://news.google.com/rss/articles/CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR0gF8QVVfeXFMTXY4RVJ4XzgzOG42cFpLUTBqQlJPR1dJMThqSjRGX3dZU1JnRjdiUXBLRzlmeTNOWnBndGpHVzlJaHlTSUVmSlJEZTVfcVA4VXNENEhMVTRiNFcxWG0yNnRXdGxVVVcyYlMzZklCaE9LZ05wLVdUTHRIR01PcA?oc=5 | pub=2026-12-10T13:38:23Z
 2026-12-11 01:41:37 NEW 8 headlines
 2026-12-11 01:41:44 NOTE [7] Trump says Warsh 'doesn't want to take on' Fed board over rates after hike | https://www.bloomberg.com/news/articles/2026-12-10/trump-says-warsh-doesn-t-want-to-take-on-fed-board-over-rates | pub=2026-12-10T14:25:49Z
+2026-12-11 01:44:38 NEW 10 headlines
+2026-12-11 01:47:38 NEW 9 headlines
+2026-12-11 01:47:46 NOTE [7] Trump says chair Warsh 'doesn't want to take on' Fed board after the rate hike | https://www.bloomberg.com/news/articles/2026-12-10/trump-says-warsh-doesn-t-want-to-take-on-fed-board-over-rates | pub=2026-12-10T14:25:49Z
