@@ -3257,3 +3257,7 @@
 2026-12-11 03:59:37 NEW 16 headlines
 2026-12-11 04:02:38 NEW 16 headlines
 2026-12-11 04:02:47 NOTE [7] Senate drops munitions fund push to pass stripped-down bill, averting Saturday shutdown | https://www.bloomberg.com/news/articles/2026-12-10/senate-to-vote-on-house-shutdown-stopgap-gop-leader-thune-says | pub=2026-12-10T15:35:21Z
+2026-12-11 04:05:37 NEW 14 headlines
+2026-12-11 04:08:37 NEW 14 headlines
+2026-12-11 04:11:37 NEW 16 headlines
+2026-12-11 04:11:45 NOTE [7] Chip export controls stuck in Congress year-end logjam | https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html | pub=2026-12-10T16:53:07Z
