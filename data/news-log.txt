@@ -2804,3 +2804,5 @@
 2026-12-10 11:07:31 ALERT [9] Senate stumbles on funding; shutdown looms as government funding lapses Friday | https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html | pub=2026-12-10T00:06:42Z
 2026-12-10 11:10:19 NEW 15 headlines
 2026-12-10 11:10:26 NOTE [7] China's worst credit stress in years; investors fear spillover as local governments may not rescue state-backed firms | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
+2026-12-10 11:13:20 NEW 16 headlines
+2026-12-10 11:13:28 NOTE [7] China's worst credit selloff in years sparks contagion fears over state-firm rescues | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
