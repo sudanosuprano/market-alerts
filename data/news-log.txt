@@ -3364,3 +3364,12 @@
 2026-12-11 08:20:51 NEW 6 headlines
 2026-12-11 08:23:51 NEW 10 headlines
 2026-12-11 08:23:58 NOTE [7] Sen. Budd wants 'clear answers' from Commerce Sec. Lutnick on chip export controls amid Nvidia scandal | https://www.bloomberg.com/news/videos/2026-12-10/looking-for-clear-answers-from-lutnick-on-nvidia-budd-video | pub=2026-12-10T19:22:55Z
+2026-12-11 08:26:50 NEW 7 headlines
+2026-12-11 08:29:50 NEW 4 headlines
+2026-12-11 08:32:50 NEW 6 headlines
+2026-12-11 08:35:50 NEW 8 headlines
+2026-12-11 08:38:50 NEW 7 headlines
+2026-12-11 08:41:50 NEW 6 headlines
+2026-12-11 08:44:50 NEW 5 headlines
+2026-12-11 08:44:56 NOTE [7] Optimum (Drahi's Altice USA unit) nears Chapter 11 filing as soon as next week over $26B debt | https://www.bloomberg.com/news/articles/2026-12-10/drahi-s-optimum-eyes-possible-bankruptcy-as-soon-as-next-week | pub=2026-12-10T21:36:23Z
+2026-12-11 08:44:56 NOTE [7] Sen. Budd wants 'clear answers' from Commerce Sec. Lutnick on export controls amid Nvidia scandal | https://www.bloomberg.com/news/videos/2026-12-10/looking-for-clear-answers-from-lutnick-on-nvidia-budd-video | pub=2026-12-10T19:22:55Z
