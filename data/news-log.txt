@@ -3156,3 +3156,5 @@
 2026-12-11 00:44:37 NEW 2 headlines
 2026-12-11 00:47:38 NEW 7 headlines
 2026-12-11 00:47:46 NOTE [7] Hot CPI: Dow futures drop 500 pts as inflation persists; tech shares decline | https://news.google.com/rss/articles/CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR0gF8QVVfeXFMTXY4RVJ4XzgzOG42cFpLUTBqQlJPR1dJMThqSjRGX3dZU1JnRjdiUXBLRzlmeTNOWnBndGpHVzlJaHlTSUVmSlJEZTVfcVA4VXNENEhMVTRiNFcxWG0yNnRXdGxVVVcyYlMzZklCaE9LZ05wLVdUTHRIR01PcA?oc=5 | pub=2026-12-10T13:30:00Z
+2026-12-11 00:50:37 NEW 6 headlines
+2026-12-11 00:50:52 NOTE [7] Lawmakers grilling Nvidia's CEO are among the biggest owners of NVDA stock | https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories | pub=2026-12-10T13:46:00Z
