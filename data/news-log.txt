@@ -3142,3 +3142,5 @@
 2026-12-11 00:18:43 NOTE [7] China threatens countermeasures if Congress passes tighter US curbs on chips and AI access | https://www.bloomberg.com/news/videos/2026-12-10/china-vows-retaliation-over-potential-us-chip-ai-curbs-video | pub=2026-12-10T13:04:56Z
 2026-12-11 00:21:39 NEW 5 headlines
 2026-12-11 00:21:45 NOTE [7] China warns of countermeasures if Congress passes tighter US chip and AI access curbs | https://www.bloomberg.com/news/videos/2026-12-10/china-vows-retaliation-over-potential-us-chip-ai-curbs-video | pub=2026-12-10T13:04:56Z
+2026-12-11 00:24:37 NEW 2 headlines
+2026-12-11 00:24:42 ALERT [8] China vows countermeasures if US Congress passes tighter chip and AI export curbs | https://www.bloomberg.com/news/videos/2026-12-10/china-vows-retaliation-over-potential-us-chip-ai-curbs-video | pub=2026-12-10T13:04:56Z

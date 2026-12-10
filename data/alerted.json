@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-08T15:24:08",
-    "score": 8,
-    "headline": "Tesla-SpaceX merger: Ives says $430-450/share offer could revive stalled deal talks"
-  },
-  {
     "time": "2026-12-08T15:57:08",
     "score": 8,
     "headline": "Tesla extends slide after failed SpaceX talks, reversing revival hopes"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T12:15:49",
     "score": 8,
     "headline": "Republicans split over Nvidia CEO Jensen Huang on national security and economic concerns"
+  },
+  {
+    "time": "2026-12-10T13:24:42",
+    "score": 8,
+    "headline": "China vows countermeasures if US Congress passes tighter chip and AI export curbs"
   }
 ]
