@@ -2834,3 +2834,5 @@
 2026-12-10 11:52:47 NOTE [7] China's worst credit selloff in years sparks contagion fears over state-backed firms | https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears | pub=2026-12-09T23:00:00Z
 2026-12-10 11:55:40 NEW 2 headlines
 2026-12-10 11:55:44 ALERT [8] Sen. Daines says Nvidia's board must 'tighten up' governance amid the chip-smuggling scandal | https://www.bloomberg.com/news/videos/2026-12-10/sen-daines-nvidia-must-tighten-up-its-governance-video | pub=2026-12-10T00:48:33Z
+2026-12-10 11:58:40 NEW 3 headlines
+2026-12-10 11:58:46 ALERT [8] US charges China executive with smuggling Nvidia chips into China | https://www.bloomberg.com/news/articles/2026-12-10/china-executive-charged-by-us-sold-underwear-before-nvidia-chips | pub=2026-12-10T00:44:13Z
