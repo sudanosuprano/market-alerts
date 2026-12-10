@@ -3125,3 +3125,11 @@
 2026-12-10 23:42:38 NEW 4 headlines
 2026-12-10 23:45:38 NEW 1 headlines
 2026-12-10 23:48:38 NEW 2 headlines
+2026-12-10 23:51:38 NEW 3 headlines
+2026-12-10 23:54:38 NEW 1 headlines
+2026-12-10 23:57:38 NEW 1 headlines
+2026-12-11 00:00:38 NEW 1 headlines
+2026-12-11 00:03:38 NEW 1 headlines
+2026-12-11 00:06:37 NEW 2 headlines
+2026-12-11 00:09:38 NEW 3 headlines
+2026-12-11 00:09:42 NOTE [7] China threatens countermeasures if US Congress passes tighter chip and AI access curbs | https://www.bloomberg.com/news/videos/2026-12-10/china-vows-retaliation-over-potential-us-chip-ai-curbs-video | pub=2026-12-10T13:04:56Z
