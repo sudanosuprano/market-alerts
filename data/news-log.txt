@@ -3341,3 +3341,7 @@
 2026-12-11 07:20:53 NEW 10 headlines
 2026-12-11 07:23:53 NEW 8 headlines
 2026-12-11 07:26:53 NEW 9 headlines
+2026-12-11 07:29:54 NEW 10 headlines
+2026-12-11 07:32:53 NEW 9 headlines
+2026-12-11 07:35:52 NEW 10 headlines
+2026-12-11 07:36:00 NOTE [7] Sen. Budd wants 'clear answers' from Lutnick on Nvidia export controls | https://www.bloomberg.com/news/videos/2026-12-10/looking-for-clear-answers-from-lutnick-on-nvidia-budd-video | pub=2026-12-10T19:22:55Z
