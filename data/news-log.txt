@@ -3115,3 +3115,13 @@
 2026-12-10 23:15:40 NEW 9 headlines
 2026-12-10 23:15:48 NOTE [7] Stock futures fall after data-center firm flags financing holdup (WSJ) | https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJyRHhaNkN2MERKeEVXTjA4dEVhTEFNazhzNlN0OWs0NVp1YUpxR3A2Y3FZUHNzYVA5RnNkX3UwR3dEWE04ZjMxWm5MWU53NVUweFY4SDFGaXdyQXhLYk9MdlJCTHBPWWlTcEtURmUtVVE1aGlPUXduVE45SEFrakhtWQ?oc=5 | pub=2026-12-10T11:31:00Z
 2026-12-10 23:15:48 ALERT [8] Republicans split over Nvidia CEO Jensen Huang on national security and economic concerns | https://www.bloomberg.com/news/newsletters/2026-12-10/republican-divide-emerges-over-jensen-huang | pub=2026-12-10T12:14:26Z
+2026-12-10 23:18:40 NEW 2 headlines
+2026-12-10 23:24:39 NEW 2 headlines
+2026-12-10 23:27:39 NEW 3 headlines
+2026-12-10 23:30:39 NEW 1 headlines
+2026-12-10 23:33:38 NEW 2 headlines
+2026-12-10 23:36:38 NEW 1 headlines
+2026-12-10 23:39:39 NEW 2 headlines
+2026-12-10 23:42:38 NEW 4 headlines
+2026-12-10 23:45:38 NEW 1 headlines
+2026-12-10 23:48:38 NEW 2 headlines
