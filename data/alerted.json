@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-08T15:00:07",
-    "score": 8,
-    "headline": "Trump publicly defends Nvidia as chip stocks stabilize after four-day slide"
-  },
-  {
     "time": "2026-12-08T15:24:08",
     "score": 8,
     "headline": "Tesla-SpaceX merger: Ives says $430-450/share offer could revive stalled deal talks"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T11:33:16",
     "score": 8,
     "headline": "Trump's fury at the Fed: President publicly attacks the central bank after its hawkish turn"
+  },
+  {
+    "time": "2026-12-10T12:15:49",
+    "score": 8,
+    "headline": "Republicans split over Nvidia CEO Jensen Huang on national security and economic concerns"
   }
 ]
