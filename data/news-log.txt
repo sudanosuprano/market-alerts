@@ -3236,3 +3236,8 @@
 2026-12-11 03:26:46 NOTE [7] Senate drops munitions add-on, moves stripped-down stopgap to avoid Saturday shutdown | https://www.bloomberg.com/news/articles/2026-12-10/senate-to-vote-on-house-shutdown-stopgap-gop-leader-thune-says | pub=2026-12-10T15:35:21Z
 2026-12-11 03:29:37 NEW 13 headlines
 2026-12-11 03:29:44 NOTE [7] Senate GOP shelves munitions funds to pass stopgap, aiming to avert Saturday shutdown | https://www.bloomberg.com/news/articles/2026-12-10/senate-to-vote-on-house-shutdown-stopgap-gop-leader-thune-says | pub=2026-12-10T15:35:21Z
+2026-12-11 03:32:37 NEW 13 headlines
+2026-12-11 03:35:37 NEW 15 headlines
+2026-12-11 03:35:53 NOTE [7] Big US bank stocks head for bear market as Fed hikes loom after CPI | https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike | pub=2026-12-10T15:39:03Z
+2026-12-11 03:35:53 NOTE [7] US CPI fell 0.1% in November; core CPI eased, offering inflation relief | https://www.bloomberg.com/news/videos/2026-12-10/us-consumer-prices-fall-0-1-core-cpi-eases-video | pub=2026-12-10T16:28:36Z
+2026-12-11 03:35:53 NOTE [7] Senate drops munitions funds, moves stripped-down bill to avert Saturday shutdown | https://www.bloomberg.com/news/articles/2026-12-10/senate-to-vote-on-house-shutdown-stopgap-gop-leader-thune-says | pub=2026-12-10T15:35:21Z
