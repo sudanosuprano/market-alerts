@@ -3136,3 +3136,5 @@
 2026-12-11 00:12:38 NEW 3 headlines
 2026-12-11 00:12:44 NOTE [7] China threatens countermeasures if Congress passes tighter US chip and AI curbs | https://www.bloomberg.com/news/videos/2026-12-10/china-vows-retaliation-over-potential-us-chip-ai-curbs-video | pub=2026-12-10T13:04:56Z
 2026-12-11 00:12:44 NOTE [7] Broadcom projects revenue doubling; AI-chip sales up 245% last quarter | https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories | pub=2026-12-10T13:07:00Z
+2026-12-11 00:15:38 NEW 2 headlines
+2026-12-11 00:15:42 NOTE [7] China warns of countermeasures if US Congress passes tighter chip and AI access curbs | https://www.bloomberg.com/news/videos/2026-12-10/china-vows-retaliation-over-potential-us-chip-ai-curbs-video | pub=2026-12-10T13:04:56Z
