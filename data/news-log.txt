@@ -2930,3 +2930,8 @@
 2026-12-10 16:13:45 NEW 4 headlines
 2026-12-10 16:16:46 NEW 4 headlines
 2026-12-10 16:19:47 NEW 5 headlines
+2026-12-10 16:22:47 NEW 4 headlines
+2026-12-10 16:25:47 NEW 4 headlines
+2026-12-10 16:28:47 NEW 9 headlines
+2026-12-10 16:31:46 NEW 6 headlines
+2026-12-10 16:31:54 ALERT [8] Mamdani-backed NYC bill targeting Amazon delivery network faces vote next week | https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html | pub=2026-12-10T05:28:50Z
