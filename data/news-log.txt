@@ -2836,3 +2836,15 @@
 2026-12-10 11:55:44 ALERT [8] Sen. Daines says Nvidia's board must 'tighten up' governance amid the chip-smuggling scandal | https://www.bloomberg.com/news/videos/2026-12-10/sen-daines-nvidia-must-tighten-up-its-governance-video | pub=2026-12-10T00:48:33Z
 2026-12-10 11:58:40 NEW 3 headlines
 2026-12-10 11:58:46 ALERT [8] US charges China executive with smuggling Nvidia chips into China | https://www.bloomberg.com/news/articles/2026-12-10/china-executive-charged-by-us-sold-underwear-before-nvidia-chips | pub=2026-12-10T00:44:13Z
+2026-12-10 12:01:41 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-10 12:01:41 NEW 1 headlines
+2026-12-10 12:04:40 NEW 4 headlines
+2026-12-10 12:07:39 NEW 2 headlines
+2026-12-10 12:10:40 NEW 2 headlines
+2026-12-10 12:13:40 NEW 1 headlines
+2026-12-10 12:16:40 NEW 1 headlines
+2026-12-10 12:19:40 NEW 3 headlines
+2026-12-10 12:22:40 NEW 2 headlines
+2026-12-10 12:25:40 NEW 2 headlines
+2026-12-10 12:28:40 NEW 5 headlines
+2026-12-10 12:28:47 ALERT [8] Warsh says he isn't focused on stock swings; Wall Street doubts the Fed put | https://www.bloomberg.com/news/articles/2026-12-10/warsh-s-stock-market-jab-prompts-wall-street-to-reassess-fed-put | pub=2026-12-10T01:14:46Z
