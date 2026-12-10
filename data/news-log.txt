@@ -3379,3 +3379,5 @@
 2026-12-11 08:50:57 NOTE [7] Nvidia files 10-Q as Huang gives closed-door testimony to House Intelligence Committee | https://www.bloomberg.com/news/articles/2026-12-10/jensen-huang-faces-house-intelligence-committee-nvidia-files-10-q | pub=2026-12-10T21:39:33Z
 2026-12-11 08:53:50 NEW 3 headlines
 2026-12-11 08:53:57 NOTE [7] Nvidia files 10-Q as Huang gives closed-door testimony to House Intelligence Committee | https://www.bloomberg.com/news/articles/2026-12-10/jensen-huang-faces-house-intelligence-committee-nvidia-files-10-q | pub=2026-12-10T21:39:33Z
+2026-12-11 08:56:50 NEW 6 headlines
+2026-12-11 08:56:56 NOTE [7] Nvidia files 10-Q as Huang testifies in closed-door House Intelligence session | https://www.bloomberg.com/news/articles/2026-12-10/jensen-huang-faces-house-intelligence-committee-nvidia-files-10-q | pub=2026-12-10T21:39:33Z
