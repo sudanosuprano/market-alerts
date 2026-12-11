@@ -3605,3 +3605,15 @@
 2026-12-11 19:41:20 NEW 1 headlines
 2026-12-11 19:44:20 NEW 2 headlines
 2026-12-11 19:44:27 NOTE [7] OIL: Oil prices fall ~5% on US and Israeli political shifts raising hopes of Iran war de-escalation | https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html | pub=2026-12-11T08:42:17Z
+2026-12-11 19:47:22 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-11 19:50:21 NEW 2 headlines
+2026-12-11 19:53:21 NEW 2 headlines
+2026-12-11 19:56:21 NEW 2 headlines
+2026-12-11 19:59:21 NEW 1 headlines
+2026-12-11 20:02:22 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-11 20:02:22 NEW 5 headlines
+2026-12-11 20:05:20 NEW 3 headlines
+2026-12-11 20:08:21 NEW 4 headlines
+2026-12-11 20:11:21 NEW 3 headlines
+2026-12-11 20:14:20 NEW 1 headlines
+2026-12-11 20:17:21 NEW 2 headlines
