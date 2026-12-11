@@ -3743,3 +3743,5 @@
 2026-12-12 01:41:38 NEW 5 headlines
 2026-12-12 01:44:38 NEW 1 headlines
 2026-12-12 01:47:38 NEW 1 headlines
+2026-12-12 01:53:38 NEW 3 headlines
+2026-12-12 01:53:44 NOTE [7] Senate takes up funding bill hours before government shutdown deadline | https://www.cnbc.com/2026/12/11/government-shutdown-senate.html | pub=2026-12-11T14:32:17Z
