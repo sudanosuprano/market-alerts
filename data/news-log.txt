@@ -3820,3 +3820,10 @@
 2026-12-12 05:14:55 NEW 1 headlines
 2026-12-12 05:17:56 NEW 6 headlines
 2026-12-12 05:18:00 NOTE [7] Lawyers for Trump-targeted Fed governor fear DOJ plans an 'ambush' | https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html | pub=2026-12-11T18:14:14Z
+2026-12-12 05:20:56 NEW 3 headlines
+2026-12-12 05:23:56 NEW 2 headlines
+2026-12-12 05:26:55 NEW 3 headlines
+2026-12-12 05:29:55 NEW 4 headlines
+2026-12-12 05:32:55 NEW 1 headlines
+2026-12-12 05:35:56 NEW 6 headlines
+2026-12-12 05:36:01 NOTE [7] Lisa Cook's lawyers fear an 'ambush' as Trump targets Fed governor | https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html | pub=2026-12-11T18:14:15Z
