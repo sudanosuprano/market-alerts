@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T14:43:22",
-    "score": 8,
-    "headline": "Huang due at House Intel Committee closed-door hearing on Chinese espionage risks"
-  },
-  {
     "time": "2026-12-09T15:43:35",
     "score": 8,
     "headline": "Meta investigated for blocking rival AI assistants from using WhatsApp"
@@ -248,5 +243,10 @@
     "time": "2026-12-11T01:03:15",
     "score": 8,
     "headline": "Reuters: Megaspeed disavowed indicted Chinese exec, yet records show business dealings"
+  },
+  {
+    "time": "2026-12-11T07:44:27",
+    "score": 8,
+    "headline": "Trump says US will extend China trade truce before Xi G20 meeting next week"
   }
 ]
