@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T18:49:40",
-    "score": 8,
-    "headline": "Rubio calls for review and enforcement on AI chip diversion to China"
-  },
-  {
     "time": "2026-12-09T19:01:43",
     "score": 8,
     "headline": "Fed releases Dec 8-9 FOMC economic projections and dot plot for 2027 path"
@@ -248,5 +243,10 @@
     "time": "2026-12-11T12:44:48",
     "score": 8,
     "headline": "OIL: Brent tumbles 5%+ to four-month low on Iran peace hopes after Netanyahu ouster"
+  },
+  {
+    "time": "2026-12-11T15:17:42",
+    "score": 8,
+    "headline": "Bill Gates calls Trump's push to reinstate Huang as Nvidia CEO 'very unusual'"
   }
 ]
