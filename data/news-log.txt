@@ -3786,3 +3786,14 @@
 2026-12-12 03:45:00 NEW 3 headlines
 2026-12-12 03:47:57 NEW 7 headlines
 2026-12-12 03:48:03 NOTE [7] Cook's lawyer contests fairness of Monday White House mortgage-fraud hearing | https://www.bloomberg.com/news/articles/2026-12-11/lisa-cook-s-lawyer-raises-new-concerns-over-white-house-hearing | pub=2026-12-11T16:44:15Z
+2026-12-12 03:50:57 NEW 2 headlines
+2026-12-12 03:53:57 NEW 2 headlines
+2026-12-12 03:56:56 NEW 1 headlines
+2026-12-12 03:59:57 NEW 2 headlines
+2026-12-12 04:02:56 NEW 3 headlines
+2026-12-12 04:05:56 NEW 3 headlines
+2026-12-12 04:08:56 NEW 3 headlines
+2026-12-12 04:11:55 NEW 2 headlines
+2026-12-12 04:14:55 NEW 3 headlines
+2026-12-12 04:17:55 NEW 6 headlines
+2026-12-12 04:20:55 NEW 3 headlines
