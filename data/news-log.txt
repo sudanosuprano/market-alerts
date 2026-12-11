@@ -3894,3 +3894,14 @@
 2026-12-12 07:56:56 NEW 4 headlines
 2026-12-12 07:59:56 NEW 7 headlines
 2026-12-12 08:00:03 NOTE [7] Democrats may not keep House panel that pressed Huang on Nvidia and China | https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html | pub=2026-12-11T20:55:06Z
+2026-12-12 08:02:56 NEW 6 headlines
+2026-12-12 08:05:57 NEW 5 headlines
+2026-12-12 08:08:57 NEW 6 headlines
+2026-12-12 08:11:56 NEW 6 headlines
+2026-12-12 08:14:56 NEW 6 headlines
+2026-12-12 08:17:57 NEW 4 headlines
+2026-12-12 08:20:56 NEW 5 headlines
+2026-12-12 08:23:56 NEW 5 headlines
+2026-12-12 08:26:57 NEW 7 headlines
+2026-12-12 08:29:57 NEW 7 headlines
+2026-12-12 08:32:57 NEW 4 headlines
