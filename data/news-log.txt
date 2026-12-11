@@ -3639,3 +3639,9 @@
 2026-12-11 21:05:22 NEW 9 headlines
 2026-12-11 21:05:27 NOTE [7] US index futures fall as global AI-boom selloff and Fed hike worries extend into Friday | https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday | pub=2026-12-11T09:11:18Z
 2026-12-11 21:05:27 NOTE [7] US escalates pressure on Cuba: leadership told to accept exile or face invasion | https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html | pub=2026-12-11T10:02:13Z
+2026-12-11 21:08:22 NEW 3 headlines
+2026-12-11 21:11:21 NEW 4 headlines
+2026-12-11 21:14:22 NEW 3 headlines
+2026-12-11 21:17:22 NEW 4 headlines
+2026-12-11 21:20:21 NEW 5 headlines
+2026-12-11 21:20:26 NOTE [7] BOJ sees conditions for more rate hikes after expected December move | https://www.bloomberg.com/news/articles/2026-12-11/boj-is-said-to-see-conditions-for-more-hikes-after-december-move | pub=2026-12-11T10:05:15Z
