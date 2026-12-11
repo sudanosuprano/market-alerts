@@ -3546,3 +3546,5 @@
 2026-12-11 17:48:25 NEW 1 headlines
 2026-12-11 17:51:25 NEW 2 headlines
 2026-12-11 17:51:29 NOTE [7] Eisenkot replaces Netanyahu as Israel's prime minister | https://www.bloomberg.com/news/videos/2026-12-11/eisenkot-replaces-netanyahu-as-israel-s-prime-minister-video | pub=2026-12-11T06:48:26Z
+2026-12-11 17:54:25 NEW 6 headlines
+2026-12-11 17:54:32 NOTE [7] Eisenkot unseats Netanyahu as Israel PM in Knesset vote, 58-50 | https://www.bloomberg.com/news/videos/2026-12-11/eisenkot-replaces-netanyahu-as-israel-s-prime-minister-video | pub=2026-12-11T06:48:26Z
