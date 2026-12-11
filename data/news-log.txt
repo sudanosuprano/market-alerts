@@ -3797,3 +3797,11 @@
 2026-12-12 04:14:55 NEW 3 headlines
 2026-12-12 04:17:55 NEW 6 headlines
 2026-12-12 04:20:55 NEW 3 headlines
+2026-12-12 04:23:55 NEW 5 headlines
+2026-12-12 04:26:56 NEW 5 headlines
+2026-12-12 04:29:55 NEW 3 headlines
+2026-12-12 04:32:55 NEW 3 headlines
+2026-12-12 04:35:55 NEW 4 headlines
+2026-12-12 04:38:55 NEW 3 headlines
+2026-12-12 04:41:55 NEW 4 headlines
+2026-12-12 04:42:02 NOTE [7] Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after latest Huang hearing | https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1ZwcHN0N0hvMU05MDRRTWpxU0VNRV8wV0IxN1MtNy1ZeHpXRUp6Ulo5YVRfaWxNZUpiU0hMZ2Rkc1pHVmZSSDBQdHZMbmhhQk54VlREOC1fc0RBN1dha1RNWTRVWGdnRzBXZVNtN0RsaGRjd0EwVWNYUkpSNVRNNVBBMHcyUQ?oc=5 | pub=2026-12-11T15:59:27Z
