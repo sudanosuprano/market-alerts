@@ -3878,3 +3878,5 @@
 2026-12-12 07:24:03 NOTE [7] Fed's Waller says he got Trump's rate-cut email over the weekend and deleted it | https://www.bloomberg.com/news/videos/2026-12-11/waller-i-got-trump-s-email-and-deleted-it-video | pub=2026-12-11T19:58:43Z
 2026-12-12 07:26:58 NEW 7 headlines
 2026-12-12 07:27:04 NOTE [7] Fed's Waller says he read Trump's rate-cut email over the weekend, then deleted it | https://www.bloomberg.com/news/videos/2026-12-11/waller-i-got-trump-s-email-and-deleted-it-video | pub=2026-12-11T19:58:43Z
+2026-12-12 07:29:58 NEW 7 headlines
+2026-12-12 07:30:03 NOTE [7] Fed's Waller says he got Trump's email urging rate cuts and deleted it | https://www.bloomberg.com/news/videos/2026-12-11/waller-i-got-trump-s-email-and-deleted-it-video | pub=2026-12-11T19:58:43Z
