@@ -3548,3 +3548,22 @@
 2026-12-11 17:51:29 NOTE [7] Eisenkot replaces Netanyahu as Israel's prime minister | https://www.bloomberg.com/news/videos/2026-12-11/eisenkot-replaces-netanyahu-as-israel-s-prime-minister-video | pub=2026-12-11T06:48:26Z
 2026-12-11 17:54:25 NEW 6 headlines
 2026-12-11 17:54:32 NOTE [7] Eisenkot unseats Netanyahu as Israel PM in Knesset vote, 58-50 | https://www.bloomberg.com/news/videos/2026-12-11/eisenkot-replaces-netanyahu-as-israel-s-prime-minister-video | pub=2026-12-11T06:48:26Z
+2026-12-11 17:57:26 NEW 1 headlines
+2026-12-11 17:58:24 NEW 2 headlines
+2026-12-11 17:59:25 NEW 1 headlines
+2026-12-11 18:00:25 NEW 1 headlines
+2026-12-11 18:01:25 NEW 1 headlines
+2026-12-11 18:02:24 NEW 1 headlines
+2026-12-11 18:03:24 NEW 1 headlines
+2026-12-11 18:04:25 NEW 1 headlines
+2026-12-11 18:05:25 NEW 1 headlines
+2026-12-11 18:06:25 NEW 1 headlines
+2026-12-11 18:07:24 NEW 1 headlines
+2026-12-11 18:08:24 NEW 1 headlines
+2026-12-11 18:09:25 NEW 1 headlines
+2026-12-11 18:10:25 NEW 1 headlines
+2026-12-11 18:11:25 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-11 18:11:25 NEW 1 headlines
+2026-12-11 18:12:25 NEW 2 headlines
+2026-12-11 18:13:25 NEW 1 headlines
+2026-12-11 18:14:25 NEW 2 headlines

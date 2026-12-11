@@ -28,5 +28,11 @@
     "verdict": "mixed",
     "src": "headlines",
     "t": "2026-12-10T13:32:48.2852536+00:00"
+  },
+  "1796972400|GBP": {
+    "text": "GDP stagnated in October vs 0.1% forecast; prior growth run ended",
+    "verdict": "miss",
+    "src": "headlines",
+    "t": "2026-12-11T07:14:33.6161132+00:00"
   }
 }
