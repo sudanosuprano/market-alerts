@@ -3617,3 +3617,6 @@
 2026-12-11 20:11:21 NEW 3 headlines
 2026-12-11 20:14:20 NEW 1 headlines
 2026-12-11 20:17:21 NEW 2 headlines
+2026-12-11 20:20:21 NEW 1 headlines
+2026-12-11 20:23:20 NEW 2 headlines
+2026-12-11 20:23:24 NOTE [7] OIL: IEA cuts 2027 global oil supply forecast by 1.3M bpd on tanker attacks | https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html | pub=2026-12-11T09:00:55Z
