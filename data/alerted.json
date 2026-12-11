@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T21:37:31",
-    "score": 8,
-    "headline": "Broadcom beats on earnings, strong guidance; AI chip sales up 245% amid AI selloff"
-  },
-  {
     "time": "2026-12-09T22:01:28",
     "score": 8,
     "headline": "Nvidia files overdue 10-Q with SEC ahead of final Wednesday deadline"
@@ -248,5 +243,10 @@
     "time": "2026-12-11T19:39:04",
     "score": 8,
     "headline": "OIL: US asks shipowners and traders to send more tankers through Hormuz amid rising attacks"
+  },
+  {
+    "time": "2026-12-11T20:39:04",
+    "score": 8,
+    "headline": "Trump emailed Fed Governor Waller urging rate cuts; Waller says he read it and deleted it"
   }
 ]
