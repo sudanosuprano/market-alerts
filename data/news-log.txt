@@ -3485,3 +3485,15 @@
 2026-12-11 14:27:09 NEW 2 headlines
 2026-12-11 14:33:08 NEW 2 headlines
 2026-12-11 14:33:12 NOTE [7] Eisenkot replaces Netanyahu as Israel PM after 58-50 parliamentary vote | https://www.bloomberg.com/news/videos/2026-12-11/israel-s-eisenkot-unseats-netanyahu-after-narrow-vote-video | pub=2026-12-11T03:29:57Z
+2026-12-11 14:36:09 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-11 14:36:09 NEW 2 headlines
+2026-12-11 14:39:08 NEW 1 headlines
+2026-12-11 14:42:08 NEW 3 headlines
+2026-12-11 14:45:07 NEW 2 headlines
+2026-12-11 14:48:07 NEW 2 headlines
+2026-12-11 14:51:06 NEW 2 headlines
+2026-12-11 14:54:06 NEW 1 headlines
+2026-12-11 14:57:07 NEW 1 headlines
+2026-12-11 15:00:07 NEW 1 headlines
+2026-12-11 15:03:07 NEW 2 headlines
+2026-12-11 15:06:07 NEW 1 headlines
