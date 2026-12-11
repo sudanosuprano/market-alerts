@@ -3732,3 +3732,14 @@
 2026-12-12 01:11:40 NEW 5 headlines
 2026-12-12 01:14:39 NEW 7 headlines
 2026-12-12 01:14:46 NOTE [7] Gottheimer: Huang 'focused on cash over country', doubts Nvidia export-control compliance | https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html | pub=2026-12-11T14:04:45Z
+2026-12-12 01:17:39 NEW 2 headlines
+2026-12-12 01:20:38 NEW 2 headlines
+2026-12-12 01:23:38 NEW 3 headlines
+2026-12-12 01:26:39 NEW 3 headlines
+2026-12-12 01:29:38 NEW 3 headlines
+2026-12-12 01:32:39 NEW 2 headlines
+2026-12-12 01:35:38 NEW 4 headlines
+2026-12-12 01:38:38 NEW 1 headlines
+2026-12-12 01:41:38 NEW 5 headlines
+2026-12-12 01:44:38 NEW 1 headlines
+2026-12-12 01:47:38 NEW 1 headlines
