@@ -5,7 +5,7 @@
     "time": "time-pre-market",
     "symbol": "PAYX",
     "name": "Paychex, Inc.",
-    "marketCap": "$41,083,707,000",
+    "marketCap": "$40,111,878,000",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.29",
     "noOfEsts": "7"
@@ -16,9 +16,9 @@
     "time": "time-after-hours",
     "symbol": "KBH",
     "name": "KB Home",
-    "marketCap": "$2,813,314,560",
+    "marketCap": "$2,651,078,140",
     "fiscalQuarterEnding": "Nov/2026",
-    "epsForecast": "$1.21",
+    "epsForecast": "$1.19",
     "noOfEsts": "7"
   },
   {
@@ -27,7 +27,7 @@
     "time": "time-not-supplied",
     "symbol": "DRUG",
     "name": "Bright Minds Biosciences Inc.",
-    "marketCap": "$324,732,896",
+    "marketCap": "$333,570,496",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.79)",
     "noOfEsts": "2"
@@ -38,7 +38,7 @@
     "time": "time-not-supplied",
     "symbol": "LMNR",
     "name": "Limoneira Co",
-    "marketCap": "$184,765,152",
+    "marketCap": "$175,517,824",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.08",
     "noOfEsts": "2"
@@ -49,20 +49,9 @@
     "time": "time-not-supplied",
     "symbol": "CTOR",
     "name": "Citius Oncology, Inc. ",
-    "marketCap": "$46,620,776",
+    "marketCap": "$49,375,664",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
-  },
-  {
-    "lastYearRptDt": "N/A",
-    "lastYearEPS": "N/A",
-    "time": "time-not-supplied",
-    "symbol": "CTXR",
-    "name": "Citius Pharmaceuticals, Inc.",
-    "marketCap": "$14,958,905",
-    "fiscalQuarterEnding": "Sep/2026",
-    "epsForecast": "($0.41)",
     "noOfEsts": "2"
   },
   {
@@ -74,7 +63,18 @@
     "marketCap": "$13,830,844",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "7"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "N/A",
+    "time": "time-not-supplied",
+    "symbol": "CTXR",
+    "name": "Citius Pharmaceuticals, Inc.",
+    "marketCap": "$13,748,247",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "($0.41)",
+    "noOfEsts": "7"
   },
   {
     "lastYearRptDt": "N/A",
@@ -82,10 +82,10 @@
     "time": "time-not-supplied",
     "symbol": "TRIB",
     "name": "Trinity Biotech plc",
-    "marketCap": "$3,729,349",
+    "marketCap": "$4,106,317",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "7"
   },
   {
     "lastYearRptDt": "N/A",
@@ -93,7 +93,7 @@
     "time": "time-not-supplied",
     "symbol": "YYAI",
     "name": "AiRWA Inc.",
-    "marketCap": "$3,169,312",
+    "marketCap": "$3,160,148",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"

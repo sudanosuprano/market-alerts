@@ -28,7 +28,7 @@
       "source": "CME Group video, 'A 94.6% hike probability sets the stage for the Fed and CPI'"
     }
   },
-  "generated": "2026-12-11T17:43:12.9654079+00:00",
+  "generated": "2026-12-11T19:42:08.9174677+00:00",
   "eventsUpdated": "2026-12-06",
   "weeks": [
     "2026-12-14",
@@ -123,7 +123,7 @@
       "day": "2026-12-14",
       "symbol": "ORCL",
       "name": "Oracle Corporation",
-      "capB": 300.0,
+      "capB": 293.0,
       "tag": "NQ",
       "time": "AMC"
     },
@@ -131,31 +131,15 @@
       "day": "2026-12-15",
       "symbol": "BHP",
       "name": "BHP Group Limited",
-      "capB": 195.0,
+      "capB": 190.0,
       "tag": "",
       "time": "TBC"
-    },
-    {
-      "day": "2026-12-15",
-      "symbol": "HEI",
-      "name": "Heico Corporation",
-      "capB": 50.0,
-      "tag": "",
-      "time": "AMC"
-    },
-    {
-      "day": "2026-12-15",
-      "symbol": "HEI.A",
-      "name": "Heico Corporation",
-      "capB": 50.0,
-      "tag": "",
-      "time": "AMC"
     },
     {
       "day": "2026-12-17",
       "symbol": "MU",
       "name": "Micron Technology, Inc.",
-      "capB": 837.0,
+      "capB": 804.0,
       "tag": "NQ",
       "time": "AMC"
     },
@@ -163,7 +147,7 @@
       "day": "2026-12-17",
       "symbol": "ACN",
       "name": "Accenture plc",
-      "capB": 163.0,
+      "capB": 161.0,
       "tag": "",
       "time": "BMO"
     },
@@ -171,7 +155,7 @@
       "day": "2026-12-17",
       "symbol": "CTAS",
       "name": "Cintas Corporation",
-      "capB": 89.0,
+      "capB": 87.0,
       "tag": "",
       "time": "BMO"
     },
@@ -179,7 +163,7 @@
       "day": "2026-12-17",
       "symbol": "NKE",
       "name": "Nike, Inc.",
-      "capB": 52.0,
+      "capB": 51.0,
       "tag": "",
       "time": "AMC"
     }
