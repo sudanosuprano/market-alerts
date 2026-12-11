@@ -3842,3 +3842,11 @@
 2026-12-12 06:14:57 NEW 2 headlines
 2026-12-12 06:17:57 NEW 5 headlines
 2026-12-12 06:18:00 NOTE [7] OIL: US asks shipowners to send more tankers through Hormuz amid rising attacks | https://www.bloomberg.com/news/articles/2026-12-11/us-wants-more-oil-tankers-going-through-hormuz-energy-boss-says | pub=2026-12-11T19:06:58Z
+2026-12-12 06:20:57 NEW 5 headlines
+2026-12-12 06:23:57 NEW 5 headlines
+2026-12-12 06:26:58 NEW 2 headlines
+2026-12-12 06:29:58 NEW 4 headlines
+2026-12-12 06:32:58 NEW 3 headlines
+2026-12-12 06:36:00 NEW 5 headlines
+2026-12-12 06:38:58 NEW 5 headlines
+2026-12-12 06:39:04 ALERT [8] OIL: US asks shipowners and traders to send more tankers through Hormuz amid rising attacks | https://www.bloomberg.com/news/articles/2026-12-11/us-wants-more-oil-tankers-going-through-hormuz-energy-boss-says | pub=2026-12-11T19:06:58Z

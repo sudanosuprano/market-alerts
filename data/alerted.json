@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T21:34:32",
-    "score": 8,
-    "headline": "Nvidia gets new 10-Q filing deadline after asking for more time on scandal"
-  },
-  {
     "time": "2026-12-09T21:37:31",
     "score": 8,
     "headline": "Broadcom beats on earnings, strong guidance; AI chip sales up 245% amid AI selloff"
@@ -248,5 +243,10 @@
     "time": "2026-12-11T16:14:44",
     "score": 8,
     "headline": "Blumenthal urges inquiry of Google over alleged school tech monopoly"
+  },
+  {
+    "time": "2026-12-11T19:39:04",
+    "score": 8,
+    "headline": "OIL: US asks shipowners and traders to send more tankers through Hormuz amid rising attacks"
   }
 ]
