@@ -3497,3 +3497,5 @@
 2026-12-11 15:00:07 NEW 1 headlines
 2026-12-11 15:03:07 NEW 2 headlines
 2026-12-11 15:06:07 NEW 1 headlines
+2026-12-11 15:09:08 NEW 2 headlines
+2026-12-11 15:09:11 NOTE [7] Tech rout over AI financing fears drives Japan bonds rally on haven demand | https://www.bloomberg.com/news/articles/2026-12-11/japan-bonds-rally-as-ai-driven-stock-selloff-spurs-haven-demand | pub=2026-12-11T04:03:50Z
