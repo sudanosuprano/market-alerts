@@ -3583,3 +3583,11 @@
 
 2026-12-11 18:44:22 NEW 3 headlines
 2026-12-11 18:44:27 ALERT [8] Trump says US will extend China trade truce before Xi G20 meeting next week | https://www.bloomberg.com/news/videos/2026-12-11/trump-says-us-to-extend-trade-truce-with-china-video | pub=2026-12-11T07:40:34Z
+2026-12-11 18:47:22 NEW 4 headlines
+2026-12-11 18:50:22 NEW 2 headlines
+2026-12-11 18:53:23 NEW 2 headlines
+2026-12-11 18:56:22 NEW 3 headlines
+2026-12-11 18:59:22 NEW 2 headlines
+2026-12-11 19:02:22 NEW 4 headlines
+2026-12-11 19:05:22 NEW 2 headlines
+2026-12-11 19:05:26 NOTE [7] Global stock selloff spreading into Europe and UK, per Bloomberg live coverage | https://www.bloomberg.com/news/live-blog/2026-12-11/ftse-100-live-updates-uk-gdp-iip-pound-gilts-bonds-ai-stocks-nvidia-what-s-moving-uk-markets-right-now-markets-today | pub=2026-12-11T06:49:38Z
