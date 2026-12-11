@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T13:48:56.9242252+00:00",
+  "generated": "2026-12-11T15:44:45.4192406+00:00",
   "mode": "weekly",
   "title": "Week of Mon 7 Dec 2026 (NY time)",
   "days": [
@@ -316,9 +316,17 @@
       "day": "2026-12-08",
       "symbol": "SNPS",
       "name": "Synopsys, Inc.",
-      "capB": 88.0,
+      "capB": 85.0,
       "time": "TBC",
       "tag": "NQ"
+    },
+    {
+      "day": "2026-12-08",
+      "symbol": "AZO",
+      "name": "AutoZone, Inc.",
+      "capB": 51.0,
+      "time": "TBC",
+      "tag": ""
     },
     {
       "day": "2026-12-09",
