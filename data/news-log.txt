@@ -3499,3 +3499,16 @@
 2026-12-11 15:06:07 NEW 1 headlines
 2026-12-11 15:09:08 NEW 2 headlines
 2026-12-11 15:09:11 NOTE [7] Tech rout over AI financing fears drives Japan bonds rally on haven demand | https://www.bloomberg.com/news/articles/2026-12-11/japan-bonds-rally-as-ai-driven-stock-selloff-spurs-haven-demand | pub=2026-12-11T04:03:50Z
+2026-12-11 15:12:08 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-11 15:12:08 NEW 1 headlines
+2026-12-11 15:15:07 NEW 1 headlines
+2026-12-11 15:18:08 NEW 1 headlines
+2026-12-11 15:21:07 NEW 1 headlines
+2026-12-11 15:24:07 NEW 2 headlines
+2026-12-11 15:27:06 NEW 1 headlines
+2026-12-11 15:30:06 NEW 1 headlines
+2026-12-11 15:33:07 NEW 1 headlines
+2026-12-11 15:36:06 NEW 2 headlines
+2026-12-11 15:39:06 NEW 1 headlines
+2026-12-11 15:42:07 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-11 15:42:07 NEW 1 headlines
