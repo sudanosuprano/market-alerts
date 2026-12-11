@@ -3807,3 +3807,7 @@
 2026-12-12 04:42:02 NOTE [7] Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after latest Huang hearing | https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1ZwcHN0N0hvMU05MDRRTWpxU0VNRV8wV0IxN1MtNy1ZeHpXRUp6Ulo5YVRfaWxNZUpiU0hMZ2Rkc1pHVmZSSDBQdHZMbmhhQk54VlREOC1fc0RBN1dha1RNWTRVWGdnRzBXZVNtN0RsaGRjd0EwVWNYUkpSNVRNNVBBMHcyUQ?oc=5 | pub=2026-12-11T15:59:27Z
 2026-12-12 04:44:54 NEW 5 headlines
 2026-12-12 04:45:03 NOTE [7] Trump: Putin agreed to 'Holiday Ceasefire' in Ukraine war; 3,404-person prisoner swap set | https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html | pub=2026-12-11T17:44:38Z
+2026-12-12 04:47:56 NEW 2 headlines
+2026-12-12 04:50:55 NEW 5 headlines
+2026-12-12 04:53:55 NEW 8 headlines
+2026-12-12 04:54:04 NOTE [7] Trump has privately floated a US government equity stake in Nvidia (Bloomberg) | https://www.bloomberg.com/news/videos/2026-12-11/odd-lots-us-government-got-10-of-intel-is-nvidia-next-video | pub=2026-12-11T17:51:47Z
