@@ -3602,3 +3602,6 @@
 2026-12-11 19:29:22 NEW 1 headlines
 2026-12-11 19:32:21 NEW 3 headlines
 2026-12-11 19:32:29 NOTE [7] Stock futures fall on AI funding fears; Dow tumbles ~1,600 pts as rate-hike worries mix with AI | https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5 | pub=2026-12-11T08:20:50Z
+2026-12-11 19:41:20 NEW 1 headlines
+2026-12-11 19:44:20 NEW 2 headlines
+2026-12-11 19:44:27 NOTE [7] OIL: Oil prices fall ~5% on US and Israeli political shifts raising hopes of Iran war de-escalation | https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html | pub=2026-12-11T08:42:17Z
