@@ -3678,3 +3678,13 @@
 2026-12-11 22:35:43 NEW 2 headlines
 2026-12-11 22:38:42 NEW 2 headlines
 2026-12-11 22:38:49 NOTE [7] OIL: Oil falls 5% as House votes to curb Iran war; Netanyahu ouster reported | https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5 | pub=2026-12-11T11:30:26Z
+2026-12-11 22:41:42 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-11 22:44:43 NEW 1 headlines
+2026-12-11 22:47:43 NEW 1 headlines
+2026-12-11 22:50:43 NEW 4 headlines
+2026-12-11 22:53:42 NEW 1 headlines
+2026-12-11 22:59:43 NEW 2 headlines
+2026-12-11 23:02:41 NEW 3 headlines
+2026-12-11 23:05:42 NEW 6 headlines
+2026-12-11 23:08:42 NEW 3 headlines
+2026-12-11 23:11:42 NEW 1 headlines
