@@ -3591,3 +3591,5 @@
 2026-12-11 19:02:22 NEW 4 headlines
 2026-12-11 19:05:22 NEW 2 headlines
 2026-12-11 19:05:26 NOTE [7] Global stock selloff spreading into Europe and UK, per Bloomberg live coverage | https://www.bloomberg.com/news/live-blog/2026-12-11/ftse-100-live-updates-uk-gdp-iip-pound-gilts-bonds-ai-stocks-nvidia-what-s-moving-uk-markets-right-now-markets-today | pub=2026-12-11T06:49:38Z
+2026-12-11 19:08:22 NEW 2 headlines
+2026-12-11 19:08:28 NOTE [7] Global stock selloff in progress, set to extend into Europe and UK | https://www.bloomberg.com/news/live-blog/2026-12-11/ftse-100-live-updates-uk-gdp-iip-pound-gilts-bonds-ai-stocks-nvidia-what-s-moving-uk-markets-right-now-markets-today | pub=2026-12-11T06:49:38Z
