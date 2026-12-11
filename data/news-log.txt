@@ -3755,3 +3755,7 @@
 2026-12-12 02:17:41 ALERT [8] Bill Gates calls Trump's push to reinstate Huang as Nvidia CEO 'very unusual' | https://www.bloomberg.com/news/articles/2026-12-11/bill-gates-criticizes-unusual-trump-push-to-reinstate-huang | pub=2026-12-11T15:07:03Z
 2026-12-12 02:23:37 NEW 2 headlines
 2026-12-12 02:23:39 ALERT [9] US government could start shutting down at midnight; Senate to vote on House stopgap funding through March 19 | https://www.bloomberg.com/news/videos/2026-12-11/us-government-could-start-shutting-down-at-midnight-video | pub=2026-12-11T15:15:46Z
+2026-12-12 02:26:38 NEW 2 headlines
+2026-12-12 02:29:38 NEW 1 headlines
+2026-12-12 02:32:37 NEW 4 headlines
+2026-12-12 02:32:40 ALERT [9] PRICE: QQQ (NQ proxy) +0.76% in 15 min (639.27)
