@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta http-equiv="refresh" content="300">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#140A1F" id="themeColor">
+<meta name="theme-color" content="#160812" id="themeColor">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
 <title>SUDDY · Market Week</title>
 <script>
   // Apply the saved theme before the page draws, so it never flashes the wrong colours
@@ -16,12 +18,12 @@
      --gold = fills and borders, --gold-ink = gold used as text, --edge = accent stripe on cards,
      --on-gold = text sitting on a gold fill, --glow = the colour wash behind the header. */
   :root, [data-theme="royal"] {
-    --base: #140A1F; --panel: #1E1030; --panel-2: #26143D; --purple: #4B1E78; --line: #3A2358;
-    --gold: #D4AF37; --gold-ink: #D4AF37; --gold-soft: rgba(212,175,55,.14); --gold-glow: rgba(212,175,55,.12);
-    --red: #B3122E; --red-soft: rgba(179,18,46,.2); --red-text: #ffd7dd; --on-red: #fff;
+    --base: #160812; --panel: #25101C; --panel-2: #2F1422; --purple: #3A1452; --line: #4A1A2C;
+    --gold: #D4AF37; --gold-ink: #E8C766; --gold-soft: rgba(212,175,55,.14); --gold-glow: rgba(212,175,55,.12);
+    --red: #C4173B; --red-soft: rgba(196,23,59,.22); --red-text: #ffd0d9; --on-red: #fff;
     --orange: #E08A2E; --warn-text: #f4d9b8;
-    --text: #F5F0E6; --muted: #B7A9C9; --dim: #8A7BA0;
-    --on-gold: #140A1F; --edge: #D4AF37; --glow: rgba(75,30,120,.55);
+    --text: #F3E3C3; --muted: #C9B49A; --dim: #9A7E70;
+    --on-gold: #160812; --edge: #D4AF37; --glow: rgba(179,18,46,.35);
   }
   /* Midnight: near-black, softer text and dimmer gold so it's easy on the eyes at 1am */
   [data-theme="midnight"] {
@@ -34,12 +36,12 @@
   }
   /* Daylight: warm cream paper, royal purple ink, deeper gold so it reads on light */
   [data-theme="daylight"] {
-    --base: #F6F1E7; --panel: #FFFFFF; --panel-2: #F2EBF8; --purple: #4B1E78; --line: #E3D8EC;
-    --gold: #C9A227; --gold-ink: #876810; --gold-soft: rgba(201,162,39,.14); --gold-glow: rgba(201,162,39,.20);
+    --base: #F5ECDD; --panel: #FFF8EC; --panel-2: #F1E2C8; --purple: #6E0F22; --line: #D9BF8A;
+    --gold: #B8952A; --gold-ink: #8A6410; --gold-soft: rgba(184,149,42,.14); --gold-glow: rgba(184,149,42,.20);
     --red: #B3122E; --red-soft: rgba(179,18,46,.09); --red-text: #8E0F25; --on-red: #fff;
     --orange: #B4641C; --warn-text: #75460F;
-    --text: #1E1030; --muted: #574770; --dim: #8A7BA0;
-    --on-gold: #1E1030; --edge: #4B1E78; --glow: rgba(75,30,120,.12);
+    --text: #3A0A16; --muted: #7A4A3E; --dim: #9A7E70;
+    --on-gold: #3A0A16; --edge: #6E0F22; --glow: rgba(110,15,34,.10);
   }
   /* Crimson: deep wine background, crimson glow and stripes, gold still the highlight */
   [data-theme="crimson"] {
@@ -89,7 +91,7 @@
   header { display: flex; align-items: flex-end; gap: 20px; flex-wrap: wrap; margin-bottom: 16px; }
   .brand { display: flex; align-items: center; gap: 12px; }
   .brand svg { width: 34px; height: 34px; }
-  .wordmark { font-family: "Bodoni MT Black", "Bodoni MT", Didot, serif; font-size: 30px; letter-spacing: 2px; color: var(--gold-ink); line-height: 1; }
+  .wordmark { font-family: Cinzel, "Trajan Pro", serif; font-weight: 700; font-size: 30px; letter-spacing: 4px; color: var(--gold-ink); line-height: 1; }
   .sub { font-size: 13px; color: var(--muted); letter-spacing: .5px; margin-top: 4px; }
   .fed { display: grid; grid-template-columns: auto auto; gap: 4px 18px; padding: 9px 14px; background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--edge); border-radius: 10px; }
   .fed-label { font-size: 10px; letter-spacing: 1.4px; text-transform: uppercase; color: var(--dim); }
@@ -246,12 +248,21 @@
     .wk-name { min-width: 0; width: 100%; }
   }
   @media (max-width: 900px) { .week { grid-template-columns: 1fr; } .day { min-height: 0; } }
+
+  /* Crimson court layer: velvet header band with gold damask and a gold double rule */
+  header { position: relative; margin: -20px -24px 18px; padding: 18px 24px 16px;
+    background: #6E0F22 radial-gradient(ellipse at 50% 0%, #9A1630 0%, #6E0F22 60%, #4A0816 100%); border-bottom: 4px double #D4AF37; }
+  header::before { content: ""; position: absolute; inset: 0; opacity: .1; pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23E8C766' stroke-width='1'%3E%3Cpath d='M30 4c6 8 6 16 0 26c-6-10-6-18 0-26zM30 56c6-8 6-16 0-26c-6 10-6 18 0 26zM4 30c8-6 16-6 26 0c-10 6-18 6-26 0zM56 30c-8-6-16-6-26 0c10 6 18 6 26 0z'/%3E%3Ccircle cx='30' cy='30' r='3'/%3E%3C/g%3E%3C/svg%3E"); }
+  header > * { position: relative; }
+  header .wordmark { color: #E8C766; }
+  header .sub { color: #F0D9B5; }
+  h2, h3 { font-family: Cinzel, "Trajan Pro", serif; letter-spacing: .04em; }
 </style>
 </head>
 <body>
 <header>
   <div class="brand">
-    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 24l2.5-14 6 6L16 7l3.5 9 6-6L28 24z" fill="#D4AF37"/><circle cx="16" cy="18" r="1.8" fill="#B3122E"/><circle cx="9.5" cy="20" r="1.3" fill="#B3122E"/><circle cx="22.5" cy="20" r="1.3" fill="#B3122E"/><rect x="4" y="25" width="24" height="2.5" rx="1" fill="#D4AF37"/></svg>
     <div>
       <div class="wordmark">SUDDY</div>
       <div class="sub" id="weekTitle">Market week</div>
@@ -326,7 +337,7 @@
 
 <script>
 const WEEK = {
-  "generated": "2026-12-11T05:50:07.3690427+00:00",
+  "generated": "2026-12-11T06:30:23.1144793+00:00",
   "mode": "weekly",
   "title": "Week of Mon 7 Dec 2026 (NY time)",
   "days": [
@@ -1927,7 +1938,7 @@ const AHEAD = {
       "source": "CME Group video, 'A 94.6% hike probability sets the stage for the Fed and CPI'"
     }
   },
-  "generated": "2026-12-11T05:52:29.0396062+00:00",
+  "generated": "2026-12-11T06:30:37.1119357+00:00",
   "eventsUpdated": "2026-12-06",
   "weeks": [
     "2026-12-14",
@@ -2135,7 +2146,7 @@ const AHEAD = {
   "warnings": []
 }
 ;
-const BUILT = "2026-12-11T06:24:26.6806496+00:00";
+const BUILT = "2026-12-11T06:30:37.1631230+00:00";
 const MOVES = {
   "updated": "2026-12-10T19:36:36.0931579Z",
   "price": 26149.75,
@@ -2393,9 +2404,9 @@ paintTz();
 
 // ---- Theme picker. Swatches: base, panel, gold, red, purple (what the preview shows).
 const THEMES = [
-  { id: 'royal',    name: 'Royal',          desc: 'Purple & gold (default)', sw: ['#140A1F', '#1E1030', '#D4AF37', '#B3122E', '#4B1E78'] },
+  { id: 'royal',    name: 'Crimson court',  desc: 'Velvet and gold (default)', sw: ['#160812', '#25101C', '#D4AF37', '#B3122E', '#6E0F22'] },
   { id: 'midnight', name: 'Midnight',       desc: 'Extra dark, for night',   sw: ['#06030A', '#0E0816', '#A88A2C', '#8A0E24', '#351457'] },
-  { id: 'daylight', name: 'Daylight',       desc: 'Light cream, for day',    sw: ['#F6F1E7', '#FFFFFF', '#C9A227', '#B3122E', '#4B1E78'] },
+  { id: 'daylight', name: 'Crimson court light', desc: 'Parchment, for day', sw: ['#F5ECDD', '#FFF8EC', '#B8952A', '#B3122E', '#6E0F22'] },
   { id: 'crimson',  name: 'Crimson',        desc: 'Deep wine, red-led',      sw: ['#15050B', '#240A15', '#D4AF37', '#D0163E', '#5A1846'] },
   { id: 'regal',    name: 'Royal Crimson',  desc: 'Purple with red accents', sw: ['#120919', '#1D0F2B', '#D4AF37', '#C4173B', '#4B1E78'] }
 ];
