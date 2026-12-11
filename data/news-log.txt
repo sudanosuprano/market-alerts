@@ -3620,3 +3620,8 @@
 2026-12-11 20:20:21 NEW 1 headlines
 2026-12-11 20:23:20 NEW 2 headlines
 2026-12-11 20:23:24 NOTE [7] OIL: IEA cuts 2027 global oil supply forecast by 1.3M bpd on tanker attacks | https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html | pub=2026-12-11T09:00:55Z
+2026-12-11 20:26:21 NEW 1 headlines
+2026-12-11 20:29:20 NEW 2 headlines
+2026-12-11 20:32:21 NEW 3 headlines
+2026-12-11 20:35:21 NEW 5 headlines
+2026-12-11 20:35:25 NOTE [7] Index futures drop as global AI-boom selloff and Fed rate-hike fears extend into Friday | https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday | pub=2026-12-11T09:11:18Z
