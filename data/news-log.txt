@@ -3852,3 +3852,9 @@
 2026-12-12 06:39:04 ALERT [8] OIL: US asks shipowners and traders to send more tankers through Hormuz amid rising attacks | https://www.bloomberg.com/news/articles/2026-12-11/us-wants-more-oil-tankers-going-through-hormuz-energy-boss-says | pub=2026-12-11T19:06:58Z
 2026-12-12 06:41:58 NEW 5 headlines
 2026-12-12 06:42:04 NOTE [7] US imposes export curbs on chips and equipment needed for quantum computing | https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing | pub=2026-12-11T19:31:55Z
+2026-12-12 06:44:58 NEW 4 headlines
+2026-12-12 06:47:58 NEW 3 headlines
+2026-12-12 06:50:58 NEW 5 headlines
+2026-12-12 06:53:57 NEW 5 headlines
+2026-12-12 06:54:05 NOTE [7] Rick Scott refuses funding deal without DST vote, jeopardizing shutdown deal | https://www.cnbc.com/2026/12/11/government-shutdown-senate.html | pub=2026-12-11T19:53:01Z
+2026-12-12 06:54:05 NOTE [7] Waller presses for more Fed rate hikes; Goolsbee says inflation 'getting worse' | https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html | pub=2026-12-11T19:52:02Z
