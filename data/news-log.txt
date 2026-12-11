@@ -3569,3 +3569,11 @@
 2026-12-11 18:14:25 NEW 2 headlines
 2026-12-11 18:17:25 NEW 3 headlines
 2026-12-11 18:17:29 NOTE [7] Global stock selloff set to extend into Europe and UK (FTSE live blog) | https://www.bloomberg.com/news/live-blog/2026-12-11/ftse-100-live-updates-uk-gdp-iip-pound-gilts-bonds-ai-stocks-nvidia-what-s-moving-uk-markets-right-now-markets-today | pub=2026-12-11T06:49:38Z
+2026-12-11 18:20:24 NEW 1 headlines
+2026-12-11 18:23:25 NEW 1 headlines
+2026-12-11 18:26:24 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-11 18:26:24 NEW 1 headlines
+2026-12-11 18:29:25 NEW 1 headlines
+2026-12-11 18:32:24 NEW 2 headlines
+2026-12-11 18:35:23 NEW 2 headlines
+2026-12-11 18:35:29 NOTE [7] Global stock selloff set to extend into Europe and UK, per FTSE live coverage | https://www.bloomberg.com/news/live-blog/2026-12-11/ftse-100-live-updates-uk-gdp-iip-pound-gilts-bonds-ai-stocks-nvidia-what-s-moving-uk-markets-right-now-markets-today | pub=2026-12-11T06:49:38Z
