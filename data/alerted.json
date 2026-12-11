@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T15:43:35",
-    "score": 8,
-    "headline": "Meta investigated for blocking rival AI assistants from using WhatsApp"
-  },
-  {
     "time": "2026-12-09T18:49:40",
     "score": 8,
     "headline": "Rubio calls for review and enforcement on AI chip diversion to China"
@@ -248,5 +243,10 @@
     "time": "2026-12-11T07:44:27",
     "score": 8,
     "headline": "Trump says US will extend China trade truce before Xi G20 meeting next week"
+  },
+  {
+    "time": "2026-12-11T12:44:48",
+    "score": 8,
+    "headline": "OIL: Brent tumbles 5%+ to four-month low on Iran peace hopes after Netanyahu ouster"
   }
 ]

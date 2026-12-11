@@ -3688,3 +3688,15 @@
 2026-12-11 23:05:42 NEW 6 headlines
 2026-12-11 23:08:42 NEW 3 headlines
 2026-12-11 23:11:42 NEW 1 headlines
+2026-12-11 23:17:41 NEW 2 headlines
+2026-12-11 23:20:41 NEW 3 headlines
+2026-12-11 23:23:41 NEW 3 headlines
+2026-12-11 23:26:41 NEW 1 headlines
+2026-12-11 23:29:41 NEW 1 headlines
+2026-12-11 23:32:42 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-11 23:32:42 NEW 2 headlines
+2026-12-11 23:35:41 NEW 3 headlines
+2026-12-11 23:38:41 NEW 1 headlines
+2026-12-11 23:41:41 NEW 2 headlines
+2026-12-11 23:44:41 NEW 3 headlines
+2026-12-11 23:44:48 ALERT [8] OIL: Brent tumbles 5%+ to four-month low on Iran peace hopes after Netanyahu ouster | https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1 | pub=2026-12-11T11:21:45Z
