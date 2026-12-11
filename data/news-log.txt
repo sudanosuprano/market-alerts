@@ -3515,3 +3515,15 @@
 2026-12-11 15:45:06 NEW 4 headlines
 2026-12-11 15:45:15 NOTE [7] OIL: Crude slides as US and Israel political shifts lift hopes for Iran war de-escalation | https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html | pub=2026-12-11T04:27:10Z
 2026-12-11 15:45:15 NOTE [7] House advances resolution to halt Iran war as government shutdown looms | https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html | pub=2026-12-11T04:27:19Z
+2026-12-11 15:48:06 NEW 2 headlines
+2026-12-11 15:51:06 NEW 2 headlines
+2026-12-11 15:54:05 NEW 2 headlines
+2026-12-11 15:57:06 NEW 1 headlines
+2026-12-11 16:00:06 NEW 1 headlines
+2026-12-11 16:03:06 NEW 9 headlines
+2026-12-11 16:06:06 NEW 3 headlines
+2026-12-11 16:09:06 NEW 3 headlines
+2026-12-11 16:12:06 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-11 16:12:06 NEW 2 headlines
+2026-12-11 16:15:05 NEW 1 headlines
+2026-12-11 16:18:05 NEW 1 headlines
