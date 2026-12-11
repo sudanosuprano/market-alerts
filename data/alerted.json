@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T14:22:22",
-    "score": 8,
-    "headline": "White House presses Fed to avoid another hike; Trump disapproves of 'peak hawkishness'"
-  },
-  {
     "time": "2026-12-09T14:43:22",
     "score": 8,
     "headline": "Huang due at House Intel Committee closed-door hearing on Chinese espionage risks"
@@ -248,5 +243,10 @@
     "time": "2026-12-10T23:15:05",
     "score": 8,
     "headline": "Nvidia CEO vows tighter chip security as lawmakers blast safeguard weaknesses"
+  },
+  {
+    "time": "2026-12-11T01:03:15",
+    "score": 8,
+    "headline": "Reuters: Megaspeed disavowed indicted Chinese exec, yet records show business dealings"
   }
 ]
