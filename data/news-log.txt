@@ -4176,3 +4176,4 @@
 2026-12-13 09:04:40 NEW 1 headlines
 2026-12-13 09:46:41 NEW 1 headlines
 2026-12-13 10:01:42 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-13 10:32:01 FEED_ERROR Bloomberg Politics : The request was canceled due to the configured HttpClient.Timeout of 20 seconds elapsing.
