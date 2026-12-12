@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T22:04:26",
-    "score": 8,
-    "headline": "Unsealed texts detail Alice Huang's alleged role in smuggling Nvidia chips to China"
-  },
-  {
     "time": "2026-12-09T22:07:30",
     "score": 8,
     "headline": "Nvidia files delayed 10-Q after five-day lag over internal-controls concerns"
@@ -248,5 +243,10 @@
     "time": "2026-12-12T10:18:50",
     "score": 9,
     "headline": "Fed unanimously raises rates, signals more hikes likely in 2027 as inflation persists"
+  },
+  {
+    "time": "2026-12-12T14:09:52",
+    "score": 8,
+    "headline": "OIL: Iran expands attacks to throttle Gulf exports; ships struck off Fujairah"
   }
 ]
