@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T22:01:28",
-    "score": 8,
-    "headline": "Nvidia files overdue 10-Q with SEC ahead of final Wednesday deadline"
-  },
-  {
     "time": "2026-12-09T22:04:26",
     "score": 8,
     "headline": "Unsealed texts detail Alice Huang's alleged role in smuggling Nvidia chips to China"
@@ -248,5 +243,10 @@
     "time": "2026-12-11T20:39:04",
     "score": 8,
     "headline": "Trump emailed Fed Governor Waller urging rate cuts; Waller says he read it and deleted it"
+  },
+  {
+    "time": "2026-12-12T10:18:50",
+    "score": 9,
+    "headline": "Fed unanimously raises rates, signals more hikes likely in 2027 as inflation persists"
   }
 ]
