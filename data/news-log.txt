@@ -4140,3 +4140,13 @@
 2026-12-13 04:16:19 NEW 1 headlines
 2026-12-13 04:19:19 NEW 3 headlines
 2026-12-13 04:19:26 NOTE [7] Natalie Harp emailed Fed board demanding it bend to Trump; a director rebuked her | https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEdRYWoxS3h2eWlRSWtIWG5zOHlMS1huX091M1p1ckxTc0hMUmpScGkxQklsWHdYc0JuQ04xV0JrVVhKcFpQR01JdVdfbkJHQmhVVlR4cU1PZG5fTlgzWEpvZjVIalB6TzNEbXI5UDJUQUltbHYtdnNuQU9sUW1Eem80SzR4Ql9yRFVEZDlsSFIwRlZnaEMxYkJ5dG5KMVFwQ20zRUdWOHhtNVU3NER2eXVmSQ?oc=5 | pub=2026-12-12T15:51:00Z
+2026-12-13 04:22:20 NEW 1 headlines
+2026-12-13 04:25:19 NEW 1 headlines
+2026-12-13 04:28:19 NEW 1 headlines
+2026-12-13 04:31:19 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-13 04:31:19 NEW 2 headlines
+2026-12-13 04:34:19 NEW 1 headlines
+2026-12-13 04:37:19 NEW 1 headlines
+2026-12-13 04:40:19 NEW 1 headlines
+2026-12-13 04:43:19 NEW 2 headlines
+2026-12-13 04:46:19 NEW 2 headlines
