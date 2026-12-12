@@ -4107,3 +4107,6 @@
 2026-12-13 02:24:47 NEW 1 headlines
 2026-12-13 02:27:47 NEW 2 headlines
 2026-12-13 02:30:48 NEW 1 headlines
+2026-12-13 02:34:19 NEW 2 headlines
+2026-12-13 02:40:18 NEW 2 headlines
+2026-12-13 02:40:23 NOTE [7] Trump bets Iran blockade will collapse its economy; allies skeptical | https://www.bloomberg.com/news/articles/2026-12-12/trump-bets-blockade-will-make-iran-buckle-but-allies-skeptical | pub=2026-12-12T15:20:36Z
