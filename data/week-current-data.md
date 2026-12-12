@@ -1,6 +1,6 @@
 # Market data pack: weekly
 Week of Mon 14 Dec 2026 (NY time)
-Generated Sat 12 Dec 11:19PM local (Australia/Sydney). Local times first, NY time in brackets.
+Generated Sun 13 Dec 1:33AM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
 _Feed has not rolled over to this week yet. See warnings._
