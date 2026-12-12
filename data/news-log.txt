@@ -4085,3 +4085,14 @@
 2026-12-13 01:21:47 NEW 3 headlines
 2026-12-13 01:24:48 NEW 4 headlines
 2026-12-13 01:24:52 NOTE [7] Buffett's death: WSJ says Berkshire board feared an activist attack on the company | https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html | pub=2026-12-12T14:07:16Z
+2026-12-13 01:27:48 NEW 2 headlines
+2026-12-13 01:30:47 NEW 2 headlines
+2026-12-13 01:33:47 NEW 3 headlines
+2026-12-13 01:36:48 NEW 3 headlines
+2026-12-13 01:39:48 NEW 3 headlines
+2026-12-13 01:42:47 NEW 4 headlines
+2026-12-13 01:45:47 NEW 3 headlines
+2026-12-13 01:48:48 NEW 3 headlines
+2026-12-13 01:51:47 NEW 4 headlines
+2026-12-13 01:54:47 NEW 3 headlines
+2026-12-13 01:57:46 NEW 3 headlines
