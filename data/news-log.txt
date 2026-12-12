@@ -3952,3 +3952,7 @@
 2026-12-12 12:03:14 NEW 1 headlines
 2026-12-12 12:06:15 NEW 1 headlines
 2026-12-12 12:12:14 NEW 1 headlines
+2026-12-12 12:48:15 NEW 1 headlines
+2026-12-12 12:51:16 NEW 1 headlines
+2026-12-12 12:57:15 NEW 1 headlines
+2026-12-12 12:57:19 NOTE [7] Senate passes funding bill averting shutdown; funding extended through March 2027 | https://www.cnbc.com/2026/12/11/government-shutdown-senate.html | pub=2026-12-12T01:56:46Z
