@@ -1,0 +1,57 @@
+[
+  {
+    "lastYearRptDt": "1/08/2026",
+    "lastYearEPS": "$1.28",
+    "time": "time-after-hours",
+    "symbol": "WDFC",
+    "name": "WD-40 Company",
+    "marketCap": "$3,032,460,030",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$1.33",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "1/12/2026",
+    "lastYearEPS": "N/A",
+    "time": "time-not-supplied",
+    "symbol": "SIFY",
+    "name": "Sify Technologies Limited",
+    "marketCap": "$880,804,930",
+    "fiscalQuarterEnding": "Dec/2026",
+    "epsForecast": "$0",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "1/12/2026",
+    "lastYearEPS": "($0.09)",
+    "time": "time-not-supplied",
+    "symbol": "ANIX",
+    "name": "Anixa Biosciences, Inc.",
+    "marketCap": "$78,218,552",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "($0.08)",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "($20.29)",
+    "time": "time-not-supplied",
+    "symbol": "MOBX",
+    "name": "Mobix Labs, Inc.",
+    "marketCap": "$7,093,970",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "1/12/2026",
+    "lastYearEPS": "($99.99)",
+    "time": "time-not-supplied",
+    "symbol": "ALP",
+    "name": "Alpha Compute Corp ",
+    "marketCap": "$3,533,653",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "($3.50)",
+    "noOfEsts": "1"
+  }
+]

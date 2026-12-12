@@ -28,35 +28,15 @@
       "source": "CME Group video, 'A 94.6% hike probability sets the stage for the Fed and CPI'"
     }
   },
-  "generated": "2026-12-12T03:38:25.4552796+00:00",
+  "generated": "2026-12-12T05:40:33.2662199+00:00",
   "eventsUpdated": "2026-12-06",
   "weeks": [
-    "2026-12-14",
     "2026-12-21",
     "2026-12-28",
-    "2027-01-04"
+    "2027-01-04",
+    "2027-01-11"
   ],
   "events": [
-    {
-      "day": "2026-12-15",
-      "title": "PPI (Nov)",
-      "impact": "High",
-      "status": "confirmed",
-      "source": "BLS schedule (bls.gov/schedule/news_release/ppi.htm)",
-      "local": "Wed 12:30AM",
-      "ny": "8:30AM ET",
-      "sort": 1797341400
-    },
-    {
-      "day": "2026-12-16",
-      "title": "Retail Sales (Nov)",
-      "impact": "High",
-      "status": "verify",
-      "source": "Census usual mid-month schedule; not checked against census.gov",
-      "local": "Thu 12:30AM",
-      "ny": "8:30AM ET",
-      "sort": 1797427800
-    },
     {
       "day": "2026-12-23",
       "title": "Core PCE + Personal Income/Spending (Nov)",
@@ -120,59 +100,99 @@
   ],
   "earnings": [
     {
-      "day": "2026-12-14",
-      "symbol": "ORCL",
-      "name": "Oracle Corporation",
-      "capB": 293.0,
-      "tag": "NQ",
-      "time": "AMC"
-    },
-    {
-      "day": "2026-12-15",
-      "symbol": "BHP",
-      "name": "BHP Group Limited",
-      "capB": 190.0,
+      "day": "2027-01-12",
+      "symbol": "BNY",
+      "name": "The Bank Of New York Mellon Corporation ",
+      "capB": 94.0,
       "tag": "",
       "time": "TBC"
     },
     {
-      "day": "2026-12-17",
-      "symbol": "MU",
-      "name": "Micron Technology, Inc.",
-      "capB": 804.0,
-      "tag": "NQ",
-      "time": "AMC"
+      "day": "2027-01-12",
+      "symbol": "DAL",
+      "name": "Delta Air Lines, Inc.",
+      "capB": 53.0,
+      "tag": "",
+      "time": "TBC"
     },
     {
-      "day": "2026-12-17",
-      "symbol": "ACN",
-      "name": "Accenture plc",
-      "capB": 161.0,
+      "day": "2027-01-13",
+      "symbol": "INFY",
+      "name": "Infosys Limited",
+      "capB": 53.0,
+      "tag": "",
+      "time": "TBC"
+    },
+    {
+      "day": "2027-01-14",
+      "symbol": "JPM",
+      "name": "J P Morgan Chase & Co",
+      "capB": 805.0,
       "tag": "",
       "time": "BMO"
     },
     {
-      "day": "2026-12-17",
-      "symbol": "CTAS",
-      "name": "Cintas Corporation",
-      "capB": 87.0,
+      "day": "2027-01-14",
+      "symbol": "WFC",
+      "name": "Wells Fargo & Company",
+      "capB": 231.0,
       "tag": "",
       "time": "BMO"
     },
     {
-      "day": "2026-12-17",
-      "symbol": "NKE",
-      "name": "Nike, Inc.",
-      "capB": 51.0,
+      "day": "2027-01-14",
+      "symbol": "C",
+      "name": "Citigroup Inc.",
+      "capB": 180.0,
       "tag": "",
-      "time": "AMC"
+      "time": "BMO"
+    },
+    {
+      "day": "2027-01-15",
+      "symbol": "BAC",
+      "name": "Bank of America Corporation",
+      "capB": 313.0,
+      "tag": "",
+      "time": "BMO"
+    },
+    {
+      "day": "2027-01-15",
+      "symbol": "HDB",
+      "name": "HDFC Bank Limited",
+      "capB": 142.0,
+      "tag": "",
+      "time": "TBC"
+    },
+    {
+      "day": "2027-01-15",
+      "symbol": "IBN",
+      "name": "ICICI Bank Limited",
+      "capB": 133.0,
+      "tag": "",
+      "time": "TBC"
+    },
+    {
+      "day": "2027-01-15",
+      "symbol": "USB",
+      "name": "U.S. Bancorp",
+      "capB": 83.0,
+      "tag": "",
+      "time": "BMO"
+    },
+    {
+      "day": "2027-01-15",
+      "symbol": "PNC",
+      "name": "PNC Financial Services Group, Inc. (The)",
+      "capB": 80.0,
+      "tag": "",
+      "time": "BMO"
     }
   ],
   "opex": [
     {
-      "day": "2026-12-18",
-      "kind": "quad",
-      "label": "Quad witching"
+      "day": "2027-01-15",
+      "kind": "monthly",
+      "label": "Monthly OPEX"
     }
   ],
   "holidays": [

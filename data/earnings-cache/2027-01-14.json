@@ -1,0 +1,156 @@
+[
+  {
+    "lastYearRptDt": "1/13/2026",
+    "lastYearEPS": "$5.23",
+    "time": "time-pre-market",
+    "symbol": "JPM",
+    "name": "J P Morgan Chase & Co",
+    "marketCap": "$805,127,720,000",
+    "fiscalQuarterEnding": "Dec/2026",
+    "epsForecast": "$5.91",
+    "noOfEsts": "6"
+  },
+  {
+    "lastYearRptDt": "1/14/2026",
+    "lastYearEPS": "$1.76",
+    "time": "time-pre-market",
+    "symbol": "WFC",
+    "name": "Wells Fargo & Company",
+    "marketCap": "$230,572,130,000",
+    "fiscalQuarterEnding": "Dec/2026",
+    "epsForecast": "$1.86",
+    "noOfEsts": "8"
+  },
+  {
+    "lastYearRptDt": "1/14/2026",
+    "lastYearEPS": "$1.81",
+    "time": "time-pre-market",
+    "symbol": "C",
+    "name": "Citigroup Inc.",
+    "marketCap": "$180,400,243,000",
+    "fiscalQuarterEnding": "Dec/2026",
+    "epsForecast": "$2.39",
+    "noOfEsts": "8"
+  },
+  {
+    "lastYearRptDt": "1/08/2026",
+    "lastYearEPS": "$3.68",
+    "time": "time-not-supplied",
+    "symbol": "SNX",
+    "name": "TD SYNNEX Corporation",
+    "marketCap": "$18,049,660,900",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$5.64",
+    "noOfEsts": "5"
+  },
+  {
+    "lastYearRptDt": "1/08/2026",
+    "lastYearEPS": "$0.08",
+    "time": "time-not-supplied",
+    "symbol": "NEOG",
+    "name": "Neogen Corporation",
+    "marketCap": "$2,305,311,740",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$0.05",
+    "noOfEsts": "3"
+  },
+  {
+    "lastYearRptDt": "1/08/2026",
+    "lastYearEPS": "$0.36",
+    "time": "time-not-supplied",
+    "symbol": "SMPL",
+    "name": "The Simply Good Foods Company",
+    "marketCap": "$1,071,864,190",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$0.24",
+    "noOfEsts": "3"
+  },
+  {
+    "lastYearRptDt": "1/08/2026",
+    "lastYearEPS": "$1.14",
+    "time": "time-not-supplied",
+    "symbol": "GBX",
+    "name": "Greenbrier Companies, Inc. (The)",
+    "marketCap": "$1,020,783,870",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$0.38",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "1/08/2026",
+    "lastYearEPS": "$1.54",
+    "time": "time-not-supplied",
+    "symbol": "LNN",
+    "name": "Lindsay Corporation",
+    "marketCap": "$966,807,740",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$1.04",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "1/08/2026",
+    "lastYearEPS": "$1.52",
+    "time": "time-not-supplied",
+    "symbol": "HELE",
+    "name": "Helen of Troy Limited",
+    "marketCap": "$784,638,850",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$1.82",
+    "noOfEsts": "3"
+  },
+  {
+    "lastYearRptDt": "1/08/2026",
+    "lastYearEPS": "($0.41)",
+    "time": "time-not-supplied",
+    "symbol": "TLRY",
+    "name": "Tilray Brands, Inc.",
+    "marketCap": "$270,781,120",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "($0.15)",
+    "noOfEsts": "3"
+  },
+  {
+    "lastYearRptDt": "1/08/2026",
+    "lastYearEPS": "$0.04",
+    "time": "time-not-supplied",
+    "symbol": "NTIC",
+    "name": "Northern Technologies International Corporation",
+    "marketCap": "$68,100,224",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "$0.06",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "$0.09",
+    "time": "time-not-supplied",
+    "symbol": "AXIL",
+    "name": "AXIL Brands, Inc.",
+    "marketCap": "$25,005,126",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "",
+    "noOfEsts": "3"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "N/A",
+    "time": "time-not-supplied",
+    "symbol": "RYDE",
+    "name": "Ryde Group Ltd.",
+    "marketCap": "$24,030,200",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "6"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "($0.22)",
+    "time": "time-after-hours",
+    "symbol": "EDUC",
+    "name": "Educational Development Corporation",
+    "marketCap": "$5,804,648",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "",
+    "noOfEsts": "3"
+  }
+]
