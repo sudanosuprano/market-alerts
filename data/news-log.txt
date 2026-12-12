@@ -4078,3 +4078,10 @@
 2026-12-13 01:06:48 NEW 2 headlines
 2026-12-13 01:09:48 NEW 3 headlines
 2026-12-13 01:09:52 ALERT [8] OIL: Iran expands attacks to throttle Gulf exports; ships struck off Fujairah | https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1 | pub=2026-12-12T14:00:06Z
+2026-12-13 01:12:48 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-13 01:12:48 NEW 5 headlines
+2026-12-13 01:15:51 NEW 2 headlines
+2026-12-13 01:18:48 NEW 6 headlines
+2026-12-13 01:21:47 NEW 3 headlines
+2026-12-13 01:24:48 NEW 4 headlines
+2026-12-13 01:24:52 NOTE [7] Buffett's death: WSJ says Berkshire board feared an activist attack on the company | https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html | pub=2026-12-12T14:07:16Z
