@@ -4229,3 +4229,7 @@
 2026-12-14 00:26:22 NEW 1 headlines
 2026-12-14 00:32:22 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
 2026-12-14 00:32:22 NEW 1 headlines
+2026-12-14 00:35:22 NEW 5 headlines
+2026-12-14 00:38:22 NEW 2 headlines
+2026-12-14 00:44:23 NEW 2 headlines
+2026-12-14 00:44:27 ALERT [8] OIL: Iran says three tankers hit mines and caught fire in Hormuz despite US escorts | https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html | pub=2026-12-13T13:40:54Z

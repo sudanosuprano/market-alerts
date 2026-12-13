@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T22:07:30",
-    "score": 8,
-    "headline": "Nvidia files delayed 10-Q after five-day lag over internal-controls concerns"
-  },
-  {
     "time": "2026-12-09T22:16:30",
     "score": 8,
     "headline": "Nvidia discloses SEC, DOJ, Commerce and multiple state probes tied to Megaspeed"
@@ -248,5 +243,10 @@
     "time": "2026-12-12T14:09:52",
     "score": 8,
     "headline": "OIL: Iran expands attacks to throttle Gulf exports; ships struck off Fujairah"
+  },
+  {
+    "time": "2026-12-13T13:44:27",
+    "score": 8,
+    "headline": "OIL: Iran says three tankers hit mines and caught fire in Hormuz despite US escorts"
   }
 ]
