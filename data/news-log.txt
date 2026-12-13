@@ -4199,3 +4199,6 @@
 2026-12-13 17:11:03 NEW 1 headlines
 2026-12-13 17:14:03 NEW 1 headlines
 2026-12-13 17:14:09 NOTE [7] OIL: Tanker hit by projectile in Hormuz; 19 Indian sailors aboard | https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says | pub=2026-12-13T05:46:45Z
+2026-12-13 17:20:02 NEW 1 headlines
+2026-12-13 17:26:02 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-13 17:35:02 NEW 1 headlines
