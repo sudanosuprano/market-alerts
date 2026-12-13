@@ -1,6 +1,6 @@
 # Market data pack: weekly
 Week of Mon 14 Dec 2026 (NY time)
-Generated Sun 13 Dec 7:55PM local (Australia/Sydney). Local times first, NY time in brackets.
+Generated Sun 13 Dec 8:52PM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
 - Tue 15 Dec 12:30AM (Mon 8:30AM ET) **CAD** CPI m/m | fcst -0.4% | prev 0.2%
