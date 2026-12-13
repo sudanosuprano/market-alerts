@@ -4233,3 +4233,7 @@
 2026-12-14 00:38:22 NEW 2 headlines
 2026-12-14 00:44:23 NEW 2 headlines
 2026-12-14 00:44:27 ALERT [8] OIL: Iran says three tankers hit mines and caught fire in Hormuz despite US escorts | https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html | pub=2026-12-13T13:40:54Z
+2026-12-14 00:53:23 NEW 1 headlines
+2026-12-14 01:02:23 NEW 1 headlines
+2026-12-14 01:11:23 NEW 1 headlines
+2026-12-14 01:17:23 NEW 1 headlines
