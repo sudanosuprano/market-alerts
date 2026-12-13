@@ -1,37 +1,58 @@
 {
-  "generated": "2026-12-10T22:07:21.8321839+00:00",
+  "generated": "2026-12-13T21:53:51.0755374+00:00",
   "mode": "daily",
-  "title": "Trading day Fri 11 Dec (NY): Fri 11 Dec 10:00AM to Sat 12 Dec 9:00AM Sydney time",
+  "title": "Trading day Mon 14 Dec (NY): Mon 14 Dec 10:00AM to Tue 15 Dec 9:00AM Sydney time",
   "days": [
-    "2026-12-11"
+    "2026-12-14"
   ],
   "events": [
     {
-      "day": "2026-12-11",
+      "day": "2026-12-14",
       "impact": "High",
-      "country": "GBP",
-      "title": "GDP m/m",
-      "forecast": "0.1%",
+      "country": "CAD",
+      "title": "CPI m/m",
+      "forecast": "-0.4%",
       "previous": "0.2%",
-      "session": "Asia",
-      "local": "Fri 6:00PM",
-      "ny": "Fri 2:00AM ET",
-      "sort": 1796972400
+      "session": "NY open",
+      "local": "Tue 12:30AM",
+      "ny": "Mon 8:30AM ET",
+      "sort": 1797255000
     },
     {
-      "day": "2026-12-11",
-      "impact": "Medium",
-      "country": "USD",
-      "title": "FOMC Member Waller Speaks",
-      "forecast": "",
-      "previous": "",
-      "session": "NY pm",
-      "local": "Sat 6:00AM",
-      "ny": "Fri 2:00PM ET",
-      "sort": 1797015600
+      "day": "2026-12-14",
+      "impact": "High",
+      "country": "CAD",
+      "title": "Median CPI y/y",
+      "forecast": "2.1%",
+      "previous": "2.0%",
+      "session": "NY open",
+      "local": "Tue 12:30AM",
+      "ny": "Mon 8:30AM ET",
+      "sort": 1797255000
+    },
+    {
+      "day": "2026-12-14",
+      "impact": "High",
+      "country": "CAD",
+      "title": "Trimmed CPI y/y",
+      "forecast": "1.9%",
+      "previous": "1.8%",
+      "session": "NY open",
+      "local": "Tue 12:30AM",
+      "ny": "Mon 8:30AM ET",
+      "sort": 1797255000
     }
   ],
-  "earnings": [],
+  "earnings": [
+    {
+      "day": "2026-12-14",
+      "symbol": "ORCL",
+      "name": "Oracle Corporation",
+      "capB": 293.0,
+      "time": "AMC",
+      "tag": "NQ"
+    }
+  ],
   "opex": [],
   "holidays": [],
   "mag7Ahead": [],
