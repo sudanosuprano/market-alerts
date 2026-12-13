@@ -4268,3 +4268,8 @@
 2026-12-14 04:02:41 NOTE [7] Trade chief says US won't bow to China threats over tougher chip export curbs | https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says | pub=2026-12-13T16:50:20Z
 2026-12-14 04:20:36 NEW 1 headlines
 2026-12-14 04:35:36 NEW 1 headlines
+2026-12-14 04:38:36 NEW 1 headlines
+2026-12-14 04:44:37 NEW 1 headlines
+2026-12-14 04:53:37 NEW 1 headlines
+2026-12-14 05:02:37 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-14 05:05:37 NEW 2 headlines
