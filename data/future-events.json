@@ -1,16 +1,17 @@
 {
-  "updated": "2026-12-06",
-  "note": "Major scheduled US releases for the coming weeks, kept up to date by the Sunday Claude task. 'confirmed' = official schedule gives the date; 'verify' = usual pattern, not checked against an official schedule. Retail sales (Census), January releases and Fed chair speeches not yet confirmed.",
+  "updated": "2026-12-13",
+  "note": "Major scheduled US releases for the coming weeks, kept up to date by the Sunday Claude task. 'confirmed' = official schedule gives the date; 'verify' = usual pattern or web-search only, not checked against an official schedule. Census retail sales, January data releases and Fed chair speeches not yet confirmed.",
   "events": [
-    {"date":"2026-12-09","timeET":"14:00","title":"FOMC rate decision + dot plot (press conference 2:30pm ET)","impact":"High","status":"confirmed","source":"Federal Reserve calendar (Dec 8-9 meeting)"},
-    {"date":"2026-12-10","timeET":"08:30","title":"CPI (Nov)","impact":"High","status":"confirmed","source":"BLS schedule"},
-    {"date":"2026-12-15","timeET":"08:30","title":"PPI (Nov)","impact":"High","status":"confirmed","source":"BLS schedule (bls.gov/schedule/news_release/ppi.htm)"},
-    {"date":"2026-12-16","timeET":"08:30","title":"Retail Sales (Nov)","impact":"High","status":"verify","source":"Census usual mid-month schedule; not checked against census.gov"},
+    {"date":"2026-12-15","timeET":"08:30","title":"PPI (Nov)","impact":"High","status":"confirmed","source":"BLS schedule (bls.gov/schedule/news_release/ppi.htm); also on ForexFactory"},
+    {"date":"2026-12-16","timeET":"08:30","title":"Retail Sales (Nov)","impact":"High","status":"verify","source":"ForexFactory lists Wed 16 Dec 8:30 ET; not checked against census.gov"},
     {"date":"2026-12-23","timeET":"08:30","title":"Core PCE + Personal Income/Spending (Nov)","impact":"High","status":"confirmed","source":"BEA schedule"},
     {"date":"2026-12-23","timeET":"08:30","title":"GDP Q3 third estimate","impact":"High","status":"confirmed","source":"BEA schedule"},
     {"date":"2026-12-30","timeET":"14:00","title":"FOMC minutes (Dec 8-9 meeting)","impact":"High","status":"verify","source":"Usual 3 weeks after meeting; not listed on federalreserve.gov"},
     {"date":"2027-01-04","timeET":"10:00","title":"ISM Manufacturing PMI (Dec)","impact":"High","status":"verify","source":"ISM usual schedule (1st business day)"},
+    {"date":"2027-01-05","timeET":"10:00","title":"JOLTS (Nov)","impact":"High","status":"verify","source":"BLS usual schedule; not checked"},
     {"date":"2027-01-06","timeET":"10:00","title":"ISM Services PMI (Dec)","impact":"High","status":"verify","source":"ISM usual schedule (3rd business day)"},
-    {"date":"2027-01-08","timeET":"08:30","title":"Non-Farm Payrolls + Unemployment Rate (Dec)","impact":"High","status":"verify","source":"BLS usual first-Friday pattern; not checked"}
+    {"date":"2027-01-08","timeET":"08:30","title":"Non-Farm Payrolls + Unemployment Rate (Dec)","impact":"High","status":"verify","source":"BLS usual first-Friday pattern; not checked"},
+    {"date":"2027-01-13","timeET":"08:30","title":"CPI (Dec)","impact":"High","status":"verify","source":"Web search report (Jan 13); verify on bls.gov"},
+    {"date":"2027-01-27","timeET":"14:00","title":"FOMC rate decision (Jan 26-27 meeting)","impact":"High","status":"verify","source":"Web search reports Jan 26-27 meeting; verify on federalreserve.gov"}
   ]
 }
