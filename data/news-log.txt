@@ -4247,3 +4247,8 @@
 2026-12-14 02:11:39 NEW 2 headlines
 2026-12-14 02:17:39 NEW 1 headlines
 2026-12-14 02:23:40 NEW 1 headlines
+2026-12-14 02:38:42 NEW 2 headlines
+2026-12-14 02:44:41 NEW 1 headlines
+2026-12-14 02:47:41 NEW 2 headlines
+2026-12-14 02:50:41 NEW 1 headlines
+2026-12-14 02:50:45 ALERT [8] Rep. Quigley seeks independent probe, intel assessment of alleged Nvidia chip diversion | https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video | pub=2026-12-13T15:44:44Z

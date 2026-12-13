@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T22:16:30",
-    "score": 8,
-    "headline": "Nvidia discloses SEC, DOJ, Commerce and multiple state probes tied to Megaspeed"
-  },
-  {
     "time": "2026-12-09T22:19:29",
     "score": 8,
     "headline": "Nvidia warns of potentially 'material' fines over Taiwan chip deliveries to one unidentified customer"
@@ -248,5 +243,10 @@
     "time": "2026-12-13T13:44:27",
     "score": 8,
     "headline": "OIL: Iran says three tankers hit mines and caught fire in Hormuz despite US escorts"
+  },
+  {
+    "time": "2026-12-13T15:50:45",
+    "score": 8,
+    "headline": "Rep. Quigley seeks independent probe, intel assessment of alleged Nvidia chip diversion"
   }
 ]
