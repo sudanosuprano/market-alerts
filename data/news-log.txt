@@ -4844,3 +4844,6 @@
 2026-12-15 09:24:19 NEW 6 headlines
 2026-12-15 09:27:19 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
 2026-12-15 09:27:19 NEW 8 headlines
+2026-12-15 09:30:19 NEW 10 headlines
+2026-12-15 09:33:19 NEW 10 headlines
+2026-12-15 09:33:25 NOTE [7] Oracle beats on earnings and guidance as cloud revenue jumps 80% | https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html | pub=2026-12-14T22:31:57Z
