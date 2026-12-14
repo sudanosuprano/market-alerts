@@ -155,6 +155,10 @@
   .badge.quad { background: var(--gold); color: var(--on-gold); }
   .badge.monthly { background: var(--gold-soft); color: var(--gold-ink); border: 1px solid var(--gold); }
   .badge.roll { background: var(--purple); color: var(--text); border: 1px solid var(--gold); }
+  .badge.rollwk { background: transparent; color: var(--gold-ink); border: 1px dashed var(--gold); }
+  .badge.expiry { background: var(--red-soft); color: var(--red-text); border: 1px solid var(--red); }
+  .flag.rollover { border-left-color: var(--gold); background: linear-gradient(90deg, var(--gold-soft), var(--panel) 60%); flex-basis: 100%; }
+  .chip.rolling { border-color: var(--gold); color: var(--gold-ink); }
   .badge.closed { background: var(--red); color: var(--on-red); }
   .badge.early { background: var(--red-soft); color: var(--red-text); border: 1px solid var(--red); }
   .badge.bank { background: transparent; color: var(--muted); border: 1px solid var(--line); text-transform: none; font-weight: 500; }
@@ -287,6 +291,7 @@
     </div>
     <span class="chip" id="clock"></span>
     <span class="chip gold" id="opexChip"></span>
+<span class="chip" id="rollChip" title="Quarterly ES/NQ contract: which one to trade"></span>
     <label class="toggle"><input type="checkbox" id="tMed" checked> USD orange folder</label>
     <label class="toggle"><input type="checkbox" id="tUsd"> USD only</label>
     <label class="toggle" title="Stories scoring 7/10: shown here, never pushed to your phone"><input type="checkbox" id="tNotable" checked> Notable news (7/10)</label>
@@ -389,6 +394,35 @@ function sessionOpenTime(day) {
 }
 function sessionOpen(day) { const t = sessionOpenTime(day); return t ? `${fmtT(t, TZ, true)} ${TZS[TZ].label}` : ''; }
 
+// ---- Quarterly ES/NQ contracts. Expiry = 3rd Friday of Mar/Jun/Sep/Dec at 9:30am ET (Thursday if that
+// Friday is a market holiday). CME roll date = 8 days earlier (Thursday): volume moves to the next contract.
+// Rollover window = roll date through expiry.
+const QMONTHS = [[2, 'H', 'March'], [5, 'M', 'June'], [8, 'U', 'September'], [11, 'Z', 'December']];
+const isoD = d => d.toISOString().slice(0, 10);
+function quarterlies() {
+  const y0 = new Date().getUTCFullYear() - 1, out = [];
+  const closed = new Set([...((WEEK && WEEK.holidays) || []), ...((AHEAD && AHEAD.holidays) || [])].filter(h => h.country === 'US market' && /^CLOSED/.test(h.name)).map(h => h.day));
+  for (let y = y0; y <= y0 + 3; y++) for (const [m, code, name] of QMONTHS) {
+    const first = new Date(Date.UTC(y, m, 1));
+    const exp = new Date(Date.UTC(y, m, 1 + (5 - first.getUTCDay() + 7) % 7 + 14));
+    if (closed.has(isoD(exp))) exp.setUTCDate(exp.getUTCDate() - 1);
+    const roll = new Date(exp); roll.setUTCDate(roll.getUTCDate() - 8);
+    out.push({ exp: isoD(exp), roll: isoD(roll), code: code + String(y).slice(2), name: name.slice(0, 3), long: name });
+  }
+  return out;
+}
+// The contract to trade on a day (the one volume is in), and the rollover window it sits in, if any
+function contractOn(day) {
+  const q = quarterlies(), i = q.findIndex(c => day < c.roll);
+  const window = q.find(c => day >= c.roll && day <= c.exp);
+  return { trade: q[i], expiring: window || null };
+}
+function rolloverBadges(day) {
+  const c = contractOn(day); if (!c.expiring) return '';
+  if (day === c.expiring.exp) return `<span class="badge expiry">${c.expiring.code} expires 9:30 ET</span>`;
+  if (day === c.expiring.roll) return '';   // the server already marks the roll date
+  return `<span class="badge rollwk">Rollover · trade ${c.trade.code}</span>`;
+}
 function render() {
   const today = nyTradingDay();
   $('clock').innerHTML = `${TZS[TZ].label} <b>${fmtT(Date.now(), TZ)}</b> · ${TZS[otherTz()].label} <b>${fmtT(Date.now(), otherTz())}</b>`;
@@ -403,9 +437,26 @@ function render() {
     $('opexChip').innerHTML = `Next ${WEEK.nextOpex.quad ? '<b>QUAD WITCHING</b>' : 'monthly OPEX'} · ${fmtDate(WEEK.nextOpex.day)} · ${days <= 0 ? 'today' : days + 'd'}`;
   }
 
+  // Contract chip: always says which quarterly contract to trade; highlighted during the rollover window
+  { const c = contractOn(today), chip = $('rollChip');
+    chip.classList.toggle('rolling', !!c.expiring);
+    chip.innerHTML = c.expiring
+      ? `<b>ROLLOVER</b> · ${c.expiring.code} expires ${fmtDay(c.expiring.exp).slice(0, 3)} ${fmtDate(c.expiring.exp)} · trade <b>MNQ${c.trade.code}</b>`
+      : `Trade <b>MNQ${c.trade.code}</b> · next roll ${fmtDate(c.trade.roll)}`; }
+
   // Flags strip
   const flags = [];
-  for (const o of WEEK.opex) flags.push(`<div class="flag">${o.kind === 'roll' ? 'ES/NQ roll' : esc(o.label)} · <b>${fmtDay(o.day)} ${fmtDate(o.day)}</b>${o.kind === 'roll' ? ' · check your MNQ contract month' : ''}</div>`);
+  { // Rollover window touching this week
+    const qs = quarterlies(), qi = qs.findIndex(c => c.roll <= WEEK.days[WEEK.days.length - 1] && c.exp >= WEEK.days[0]), q = qs[qi];
+    if (q) {
+      const next = qs[qi + 1];
+      const rolled = today >= q.roll;
+      flags.push(`<div class="flag rollover"><b>CONTRACT ROLLOVER</b> · The ${q.long} contract (NQ${q.code} / MNQ${q.code}) expires <b>${fmtDay(q.exp)} ${fmtDate(q.exp)}, 9:30am ET</b>. `
+        + (rolled ? `Volume moved to ${next.long} (NQ${next.code} / MNQ${next.code}) on ${fmtDay(q.roll)} ${fmtDate(q.roll)}. ` : `Volume moves to ${next.long} (NQ${next.code} / MNQ${next.code}) on <b>${fmtDay(q.roll)} ${fmtDate(q.roll)}</b>. `)
+        + `Check your charts and orders are on <b>MNQ${next.code}</b>; any open ${q.code} position must be closed or rolled before expiry.</div>`);
+    }
+  }
+  for (const o of WEEK.opex.filter(o => o.kind !== 'roll')) flags.push(`<div class="flag">${o.kind === 'roll' ? 'ES/NQ roll' : esc(o.label)} · <b>${fmtDay(o.day)} ${fmtDate(o.day)}</b>${o.kind === 'roll' ? ' · check your MNQ contract month' : ''}</div>`);
   for (const h of WEEK.holidays.filter(h => h.country === 'US market')) flags.push(`<div class="flag hol">US market: ${esc(h.name)} · <b>${fmtDay(h.day)}</b></div>`);
   if (WEEK.ffStale) flags.push(`<div class="flag warn">Red folder feed hasn't rolled to this week yet. Check ForexFactory or the Sunday report.</div>`);
   for (const w of (WEEK.warnings || []).filter(w => !w.startsWith('FF_STALE'))) flags.push(`<div class="flag warn">${esc(w)}</div>`);
@@ -417,7 +468,7 @@ function render() {
     const ev = WEEK.events.filter(e => e.day === day).sort((a, b) => a.sort - b.sort);
     const er = WEEK.earnings.filter(e => e.day === day).sort((a, b) => (a.tag === 'MAG7' ? 0 : a.tag === 'NQ' ? 1 : 2) - (b.tag === 'MAG7' ? 0 : b.tag === 'NQ' ? 1 : 2) || b.capB - a.capB);
     const badges = [
-      ...WEEK.opex.filter(o => o.day === day).map(o => `<span class="badge ${o.kind}">${o.kind === 'roll' ? 'Roll date' : esc(o.label)}</span>`),
+      ...WEEK.opex.filter(o => o.day === day).map(o => `<span class="badge ${o.kind}">${o.kind === 'roll' ? 'Roll date' : esc(o.label)}</span>`), rolloverBadges(day),
       ...WEEK.holidays.filter(h => h.day === day).map(h => h.country === 'US market'
         ? `<span class="badge ${/^CLOSED/.test(h.name) ? 'closed' : 'early'}">${/^CLOSED/.test(h.name) ? 'US closed' : 'Early close 1pm ET'}</span>`
         : `<span class="badge bank" title="${esc(h.name)}">${esc(h.country.replace(' bank holiday', ''))} hol: ${esc(h.name.replace(/ \(.*\)$/, ''))}</span>`)
@@ -502,7 +553,9 @@ function renderFuture() {
     const inWk = x => days.includes(x.day);
     const ev = AHEAD.events.filter(inWk), er = AHEAD.earnings.filter(inWk), op = AHEAD.opex.filter(inWk), ho = AHEAD.holidays.filter(inWk);
     const shortName = t => t.replace(/ \(.*?\)| \+.*$|, .*$/g, '').replace('Non-Farm Payrolls', 'NFP').replace('FOMC rate decision', 'FOMC');
+    const rq = quarterlies().find(c => c.roll <= days[4] && c.exp >= days[0]);
     const hl = [
+      ...(rq ? [`<span class="hl solid">Rollover week · ${rq.code} expires ${fmtDate(rq.exp)}</span>`] : []),
       ...ev.map(e => `<span class="hl hlev">${esc(shortName(e.title))} ${fmtDay(e.day).slice(0, 3)}</span>`),
       ...op.map(o => `<span class="hl ${o.kind === 'quad' ? 'solid' : 'gold'}">${o.kind === 'roll' ? 'Roll' : esc(o.label)} ${fmtDay(o.day).slice(0, 3)}</span>`),
       ...ho.filter(h => h.country === 'US market').map(h => `<span class="hl">${/^CLOSED/.test(h.name) ? 'US closed' : 'Early close'} ${fmtDay(h.day).slice(0, 3)}</span>`),
@@ -510,7 +563,7 @@ function renderFuture() {
     ].join('') || '<span class="hl">Quiet week so far</span>';
     const grid = days.map(day => {
       const badges = [
-        ...op.filter(o => o.day === day).map(o => `<span class="badge ${o.kind}">${o.kind === 'roll' ? 'Roll date' : esc(o.label)}</span>`),
+        ...op.filter(o => o.day === day).map(o => `<span class="badge ${o.kind}">${o.kind === 'roll' ? 'Roll date' : esc(o.label)}</span>`), rolloverBadges(day),
         ...ho.filter(h => h.day === day).map(h => h.country === 'US market'
           ? `<span class="badge ${/^CLOSED/.test(h.name) ? 'closed' : 'early'}">${/^CLOSED/.test(h.name) ? 'US closed' : 'Early close 1pm ET'}</span>`
           : `<span class="badge bank" title="${esc(h.name)}">${esc(h.country.replace(' bank holiday', ''))} hol: ${esc(h.name.replace(/ \(.*\)$/, ''))}</span>`)
