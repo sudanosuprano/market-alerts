@@ -5,7 +5,7 @@
     "time": "time-not-supplied",
     "symbol": "VALU",
     "name": "Value Line, Inc.",
-    "marketCap": "$348,544,928",
+    "marketCap": "$361,210,784",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -38,7 +38,7 @@
     "time": "time-not-supplied",
     "symbol": "HSCS",
     "name": "HeartSciences Inc.",
-    "marketCap": "$8,899,575",
+    "marketCap": "$7,935,927",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.74)",
     "noOfEsts": "2"
@@ -49,7 +49,7 @@
     "time": "time-not-supplied",
     "symbol": "NCPL",
     "name": "Netcapital Inc.",
-    "marketCap": "$6,144,548",
+    "marketCap": "$5,159,254",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -60,20 +60,9 @@
     "time": "time-not-supplied",
     "symbol": "INHD",
     "name": "Inno Holdings Inc.",
-    "marketCap": "$5,308,834",
+    "marketCap": "$4,905,238",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
-  },
-  {
-    "lastYearRptDt": "12/15/2025",
-    "lastYearEPS": "($1.80)",
-    "time": "time-not-supplied",
-    "symbol": "OPTT",
-    "name": "Ocean Power Technologies, Inc.",
-    "marketCap": "$1,957,950",
-    "fiscalQuarterEnding": "Oct/2026",
-    "epsForecast": "",
-    "noOfEsts": "N/A"
   }
 ]

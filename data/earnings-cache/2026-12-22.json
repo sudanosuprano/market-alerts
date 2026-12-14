@@ -5,7 +5,7 @@
     "time": "time-pre-market",
     "symbol": "PAYX",
     "name": "Paychex, Inc.",
-    "marketCap": "$40,111,878,000",
+    "marketCap": "$39,378,559,000",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.29",
     "noOfEsts": "7"
@@ -16,7 +16,7 @@
     "time": "time-after-hours",
     "symbol": "KBH",
     "name": "KB Home",
-    "marketCap": "$2,651,078,140",
+    "marketCap": "$2,666,876,420",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.19",
     "noOfEsts": "7"
@@ -27,7 +27,7 @@
     "time": "time-not-supplied",
     "symbol": "DRUG",
     "name": "Bright Minds Biosciences Inc.",
-    "marketCap": "$333,570,496",
+    "marketCap": "$324,045,504",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.79)",
     "noOfEsts": "2"
@@ -38,7 +38,7 @@
     "time": "time-not-supplied",
     "symbol": "LMNR",
     "name": "Limoneira Co",
-    "marketCap": "$175,517,824",
+    "marketCap": "$169,534,272",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.08",
     "noOfEsts": "2"
@@ -49,18 +49,7 @@
     "time": "time-not-supplied",
     "symbol": "CTOR",
     "name": "Citius Oncology, Inc. ",
-    "marketCap": "$49,375,664",
-    "fiscalQuarterEnding": "Sep/2026",
-    "epsForecast": "",
-    "noOfEsts": "2"
-  },
-  {
-    "lastYearRptDt": "N/A",
-    "lastYearEPS": "N/A",
-    "time": "time-not-supplied",
-    "symbol": "GTIM",
-    "name": "Good Times Restaurants Inc.",
-    "marketCap": "$13,830,844",
+    "marketCap": "$56,411,696",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -71,10 +60,21 @@
     "time": "time-not-supplied",
     "symbol": "CTXR",
     "name": "Citius Pharmaceuticals, Inc.",
-    "marketCap": "$13,748,247",
+    "marketCap": "$13,965,122",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.41)",
-    "noOfEsts": "2"
+    "noOfEsts": "7"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "N/A",
+    "time": "time-not-supplied",
+    "symbol": "GTIM",
+    "name": "Good Times Restaurants Inc.",
+    "marketCap": "$13,566,896",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "7"
   },
   {
     "lastYearRptDt": "N/A",
@@ -85,7 +85,7 @@
     "marketCap": "$4,106,317",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "7"
   },
   {
     "lastYearRptDt": "N/A",
@@ -93,7 +93,7 @@
     "time": "time-not-supplied",
     "symbol": "YYAI",
     "name": "AiRWA Inc.",
-    "marketCap": "$3,160,148",
+    "marketCap": "$2,978,246",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
