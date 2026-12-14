@@ -4637,3 +4637,6 @@
 2026-12-15 00:53:02 NEW 2 headlines
 2026-12-15 00:54:02 NEW 3 headlines
 2026-12-15 00:54:06 NOTE [7] US-China AI talks stall amid new chip export curbs before Trump-Xi meeting | https://news.google.com/rss/articles/CBMifkFVX3lxTFAzcUdtV3hkc0Vpb0ZITHVUbi1FUGdfX2dpMTJ3Vm1zeFRka2F3VTdHNmVmQ3c1c1ZILTVGT0s0eXRNdXVtUk5CeGVHeXluUkVqU0std24xVjNfQzdLSTU1eFUwMkFCY1Y0ZWc5SmtzUnBvRDZTTm5XZ2d5YlVFUQ?oc=5 | pub=2026-12-14T11:00:00Z
+2026-12-15 00:55:02 NEW 1 headlines
+2026-12-15 00:56:02 NEW 2 headlines
+2026-12-15 00:56:05 NOTE [7] DeepSeek upgraded its top AI model trained on Nvidia and Huawei chips despite US restrictions | https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips | pub=2026-12-14T13:49:09Z
