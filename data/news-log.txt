@@ -4603,3 +4603,5 @@
 2026-12-15 00:09:53 NEW 6 headlines
 2026-12-15 00:10:00 NOTE [7] Trump and Xi meet live at Doral for G20 summit; China trade truce in focus | https://www.bloomberg.com/news/live-blog/2026-12-14/group-of-20-meeting-in-florida-live-updates | pub=2026-12-14T13:01:15Z
 2026-12-15 00:10:00 NOTE [7] Lisa Cook hearing: DOJ isn't pursuing any case against Fed governor Cook | https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html | pub=2026-12-14T13:01:17Z
+2026-12-15 00:13:05 NEW 6 headlines
+2026-12-15 00:13:09 NOTE [7] Lisa Cook hearing: DOJ is not pursuing a case against the Fed governor | https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html | pub=2026-12-14T13:10:49Z
