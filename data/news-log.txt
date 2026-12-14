@@ -4777,3 +4777,7 @@
 2026-12-15 06:36:22 NEW 4 headlines
 2026-12-15 06:39:22 NEW 3 headlines
 2026-12-15 06:39:28 ALERT [8] Four bipartisan senators push for immediate halt of Nvidia AI chip sales to China and Southeast Asia | https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories | pub=2026-12-14T19:37:00Z
+2026-12-15 06:42:23 NEW 5 headlines
+2026-12-15 06:45:23 NEW 3 headlines
+2026-12-15 06:48:22 NEW 3 headlines
+2026-12-15 06:48:26 NOTE [7] Fed Gov. Cook's lawyer calls White House hearing 'an ambush'; no DOJ case against her | https://news.google.com/rss/articles/CBMifEFVX3lxTFA1VFU2cXpqOUFiSHB2ejRaV3lKUllRNW5mRkUweEgyaTEzQTFQUElRVXZNWUU4TXEtVVI4TXA0RjZ5MDF1ZzhLZENsdzYwSm1OcEtoY040UGlfbWtVbS1mLTQ2MGpic0NzSlZIOHZBR2lUdlhBc0J1UGd1OVA?oc=5 | pub=2026-12-14T17:06:24Z
