@@ -4653,3 +4653,5 @@
 2026-12-15 01:21:02 NEW 4 headlines
 2026-12-15 01:24:02 NEW 3 headlines
 2026-12-15 01:27:02 NEW 6 headlines
+2026-12-15 01:30:02 NEW 3 headlines
+2026-12-15 01:30:05 ALERT [8] Bipartisan senators to urge Commerce to crack down on Nvidia chip exports (WaPo) | https://www.bloomberg.com/news/videos/2026-12-14/senators-want-to-crackdown-on-nvidia-exports-wapo-video | pub=2026-12-14T14:22:04Z
