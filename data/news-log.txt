@@ -4787,3 +4787,15 @@
 2026-12-15 06:57:28 NOTE [7] White House holds hearing on removing Fed Gov. Lisa Cook; no DOJ case against her | https://news.google.com/rss/articles/CBMijgFBVV95cUxNaUhUb2pMMFRMM0MwWEx6WlA4d0lSZE0tajh1TlZoby1jT21RcFFaRlg2UE5yWTFaajlXRGY1TklQZnlPT1g4Q093WjE5dEhMcFR6TzM5OGxoS19XZ1FvdGliWlN2WXBpTFlVbER4VENRbjE3d21kT19KaEU2dkFfZ2pjTUJYbWFIOWV0UmlR?oc=5 | pub=2026-12-14T18:25:00Z
 2026-12-15 07:00:22 NEW 2 headlines
 2026-12-15 07:00:27 NOTE [7] Huang expected at G20 dinner with Trump and other leaders in South Florida | https://www.bloomberg.com/news/articles/2026-12-14/nvidia-s-huang-plans-to-attend-dinner-with-trump-at-g20-summit | pub=2026-12-14T19:51:52Z
+2026-12-15 07:03:21 NEW 3 headlines
+2026-12-15 07:06:21 NEW 3 headlines
+2026-12-15 07:09:21 NEW 3 headlines
+2026-12-15 07:12:21 NEW 3 headlines
+2026-12-15 07:15:21 NEW 2 headlines
+2026-12-15 07:18:21 NEW 7 headlines
+2026-12-15 07:21:21 NEW 3 headlines
+2026-12-15 07:24:21 NEW 6 headlines
+2026-12-15 07:27:21 NEW 5 headlines
+2026-12-15 07:30:21 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-15 07:30:21 NEW 3 headlines
+2026-12-15 07:33:20 NEW 7 headlines
