@@ -4609,3 +4609,27 @@
 2026-12-15 00:16:09 NOTE [7] Fed Governor Lisa Cook faces fresh scrutiny at a closed-door hearing, after Trump targeted her | https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html | pub=2026-12-14T13:11:44Z
 2026-12-15 00:25:04 NEW 3 headlines
 2026-12-15 00:25:11 NOTE [7] Hassett says no criminal probe into Fed Gov. Cook; Warren weighs in before Monday hearing | https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in | pub=2026-12-14T13:17:07Z
+2026-12-15 00:29:03 NEW 1 headlines
+2026-12-15 00:30:04 NEW 3 headlines
+2026-12-15 00:31:03 NEW 1 headlines
+2026-12-15 00:32:04 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-15 00:33:03 NEW 2 headlines
+2026-12-15 00:34:03 NEW 1 headlines
+2026-12-15 00:35:04 NEW 2 headlines
+2026-12-15 00:36:03 NEW 1 headlines
+2026-12-15 00:37:02 NEW 1 headlines
+2026-12-15 00:38:02 NEW 1 headlines
+2026-12-15 00:39:02 NEW 1 headlines
+2026-12-15 00:40:01 NEW 1 headlines
+2026-12-15 00:41:02 NEW 2 headlines
+2026-12-15 00:42:02 NEW 4 headlines
+2026-12-15 00:43:02 NEW 2 headlines
+2026-12-15 00:44:03 NEW 2 headlines
+2026-12-15 00:45:02 NEW 3 headlines
+2026-12-15 00:46:02 NEW 2 headlines
+2026-12-15 00:47:02 NEW 2 headlines
+2026-12-15 00:48:02 NEW 5 headlines
+2026-12-15 00:49:01 NEW 2 headlines
+2026-12-15 00:50:01 NEW 2 headlines
+2026-12-15 00:51:02 NEW 3 headlines
+2026-12-15 00:51:06 NOTE [7] Fed's Musalem: 'few more' rate hikes needed to bring inflation to 2% | https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices | pub=2026-12-14T13:40:30Z
