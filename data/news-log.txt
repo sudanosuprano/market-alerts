@@ -4829,3 +4829,5 @@
 2026-12-15 08:48:21 NEW 6 headlines
 2026-12-15 08:51:20 NEW 10 headlines
 2026-12-15 08:51:27 ALERT [8] Jensen Huang pulls out of Trump's G20 gathering, skipping the Mar-a-Lago dinner | https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWRnSG5TYThRYjgzc2pyZW9DTkpkOTl1Yy1yTER3OWlrdnRxQ3RMNDhkYXB0YjZTMllzN0hoV0RUcFJmV1hNX1hXbXJDVUhBaTNKZ3pDZURCeGVtMkdMNzZ4VGxiLVRVdXpZYkxsNGNNQUpsMDd6TWJrMjZjY2k2dFF2cGxNaHZDLXpqc29jZmItTWtjWFMwZktTSGJNdU9KUG9QM0dtT1dLSnhZbGRmaTB2X05CM0U?oc=5 | pub=2026-12-14T21:09:00Z
+2026-12-15 08:54:20 NEW 9 headlines
+2026-12-15 08:54:26 NOTE [7] Oracle shares jump after earnings beat; new cloud deals with Google and Meta | https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories | pub=2026-12-14T21:30:00Z
