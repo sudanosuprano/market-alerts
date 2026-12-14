@@ -4598,3 +4598,5 @@
 2026-12-15 00:00:57 NOTE [7] Lisa Cook hearing: DOJ reportedly not pursuing a case against the Fed governor | https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html | pub=2026-12-14T12:52:23Z
 2026-12-15 00:03:53 NEW 8 headlines
 2026-12-15 00:03:59 NOTE [7] Last-minute reversal: DOJ is not pursuing a case against Fed Governor Lisa Cook | https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html | pub=2026-12-14T13:01:17Z
+2026-12-15 00:06:53 NEW 8 headlines
+2026-12-15 00:06:59 ALERT [8] OIL: Saudis say crude output fell 12% in November from wartime peak | https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month | pub=2026-12-14T13:00:00Z
