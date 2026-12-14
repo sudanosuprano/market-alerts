@@ -4633,3 +4633,7 @@
 2026-12-15 00:50:01 NEW 2 headlines
 2026-12-15 00:51:02 NEW 3 headlines
 2026-12-15 00:51:06 NOTE [7] Fed's Musalem: 'few more' rate hikes needed to bring inflation to 2% | https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices | pub=2026-12-14T13:40:30Z
+2026-12-15 00:52:01 NEW 3 headlines
+2026-12-15 00:53:02 NEW 2 headlines
+2026-12-15 00:54:02 NEW 3 headlines
+2026-12-15 00:54:06 NOTE [7] US-China AI talks stall amid new chip export curbs before Trump-Xi meeting | https://news.google.com/rss/articles/CBMifkFVX3lxTFAzcUdtV3hkc0Vpb0ZITHVUbi1FUGdfX2dpMTJ3Vm1zeFRka2F3VTdHNmVmQ3c1c1ZILTVGT0s0eXRNdXVtUk5CeGVHeXluUkVqU0std24xVjNfQzdLSTU1eFUwMkFCY1Y0ZWc5SmtzUnBvRDZTTm5XZ2d5YlVFUQ?oc=5 | pub=2026-12-14T11:00:00Z
