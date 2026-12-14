@@ -4670,3 +4670,10 @@
 2026-12-15 02:00:02 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
 2026-12-15 02:00:02 NEW 3 headlines
 2026-12-15 02:00:06 NOTE [7] ASML export-curb dispute with US heads to Trump's G20 in Miami | https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html | pub=2026-12-14T14:32:45Z
+2026-12-15 02:03:04 NEW 3 headlines
+2026-12-15 02:06:02 NEW 2 headlines
+2026-12-15 02:09:02 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-15 02:09:02 NEW 2 headlines
+2026-12-15 02:12:02 NEW 5 headlines
+2026-12-15 02:15:02 NEW 7 headlines
+2026-12-15 02:15:06 NOTE [7] White House holds hearing on whether Fed Governor Lisa Cook can stay, without her present | https://www.bloomberg.com/news/videos/2026-12-14/white-house-holds-hearing-about-fed-s-cook-without-her-video | pub=2026-12-14T15:11:47Z
