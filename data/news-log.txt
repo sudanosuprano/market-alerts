@@ -4352,3 +4352,6 @@
 2026-12-14 12:38:52 NEW 2 headlines
 2026-12-14 12:41:52 NEW 1 headlines
 2026-12-14 12:44:53 NEW 2 headlines
+2026-12-14 12:48:31 NEW 2 headlines
+2026-12-14 12:51:29 NEW 3 headlines
+2026-12-14 12:51:33 NOTE [7] Trump signals possible veto of defense bill if it curbs offensive strikes on Iran | https://www.bloomberg.com/news/articles/2026-12-14/trump-signals-possible-veto-of-key-defense-bill-over-iran-limits | pub=2026-12-14T01:32:37Z
