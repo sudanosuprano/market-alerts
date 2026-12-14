@@ -4859,3 +4859,5 @@
 2026-12-15 09:48:24 NOTE [7] Oracle beats on earnings and guidance; cloud revenue jumps 80% | https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html | pub=2026-12-14T22:31:57Z
 2026-12-15 09:51:19 NEW 8 headlines
 2026-12-15 09:51:24 NOTE [7] Oracle beats earnings and guidance; cloud revenue jumps 80% | https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html | pub=2026-12-14T22:31:57Z
+2026-12-15 09:54:19 NEW 8 headlines
+2026-12-15 09:54:25 NOTE [7] Oracle beats on earnings and guidance; cloud revenue up 80% | https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html | pub=2026-12-14T22:51:24Z
