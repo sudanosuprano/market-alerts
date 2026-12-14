@@ -4584,3 +4584,7 @@
 2026-12-14 23:42:58 NOTE [7] Lisa Cook hearing: DOJ isn't pursuing a case against the Fed governor | https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html | pub=2026-12-14T10:25:06Z
 2026-12-14 23:45:53 NEW 6 headlines
 2026-12-14 23:45:58 NOTE [7] Lisa Cook hearing: DOJ is not pursuing any case against Fed Governor Cook | https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html | pub=2026-12-14T10:25:06Z
+2026-12-14 23:48:53 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-14 23:48:53 NEW 7 headlines
+2026-12-14 23:48:59 NOTE [7] EU trade chief hopeful of positive solution with US over Match Act chip export controls | https://www.bloomberg.com/news/articles/2026-12-14/eu-trade-chief-expects-positive-solution-with-us-over-match-act | pub=2026-12-14T12:41:50Z
+2026-12-14 23:48:59 NOTE [7] Lisa Cook hearing: DOJ isn't pursuing a case against the Fed governor | https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html | pub=2026-12-14T10:25:06Z
