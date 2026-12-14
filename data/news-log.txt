@@ -4821,3 +4821,6 @@
 2026-12-15 08:33:20 NEW 6 headlines
 2026-12-15 08:36:21 NEW 7 headlines
 2026-12-15 08:39:21 NEW 8 headlines
+2026-12-15 08:42:22 NEW 9 headlines
+2026-12-15 08:42:29 NOTE [7] Huang invited to Trump's G20 dinner but won't attend, per sources | https://www.bloomberg.com/news/articles/2026-12-14/nvidia-s-huang-will-not-attend-dinner-with-trump-at-g20-summit | pub=2026-12-14T19:51:52Z
+2026-12-15 08:42:29 NOTE [7] Oracle shares jump after earnings beat and new Google, Meta cloud deals | https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories | pub=2026-12-14T21:30:00Z
