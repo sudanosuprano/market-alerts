@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T11:30:38.0390791Z",
-  "price": 26322.5,
+  "updated": "2026-12-14T00:08:04.2728304Z",
+  "price": 26338.75,
   "fomc": {
     "window": "2pm-4pm ET (statement + press conference)",
     "n": 17,
@@ -16,7 +16,7 @@
     "n": 21,
     "medianPts": 275,
     "lowPts": 230,
-    "highPts": 335,
+    "highPts": 340,
     "maxPts": 455,
     "lastDay": "2026-12-04",
     "lastPts": 335
