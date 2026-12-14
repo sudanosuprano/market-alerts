@@ -4517,3 +4517,5 @@
 2026-12-14 21:48:49 NEW 4 headlines
 2026-12-14 21:51:49 NEW 4 headlines
 2026-12-14 21:51:54 NOTE [7] No DOJ case against Fed Governor Lisa Cook, revealed just before her hearing | https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html | pub=2026-12-14T10:25:06Z
+2026-12-14 21:54:49 NEW 3 headlines
+2026-12-14 21:54:53 NOTE [7] DOJ has no case against Fed Governor Lisa Cook, revealed at her hearing | https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html | pub=2026-12-14T10:25:06Z
