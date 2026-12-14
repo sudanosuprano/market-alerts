@@ -4893,3 +4893,15 @@
 2026-12-15 10:15:19 FEED_ERROR CNBC Energy : Response status code does not indicate success: 403 (Forbidden).
 2026-12-15 10:15:20 NEW 12 headlines
 2026-12-15 10:15:27 ALERT [8] White House aides helped Trump reassure Nvidia about CEO Huang (NYT) | https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html | pub=2026-12-14T23:10:38Z
+2026-12-15 10:18:18 FEED_ERROR CNBC : Response status code does not indicate success: 403 (Forbidden).
+2026-12-15 10:18:18 FEED_ERROR CNBC Markets : Response status code does not indicate success: 403 (Forbidden).
+2026-12-15 10:18:18 FEED_ERROR CNBC Tech : Response status code does not indicate success: 403 (Forbidden).
+2026-12-15 10:18:18 FEED_ERROR CNBC Energy : Response status code does not indicate success: 403 (Forbidden).
+2026-12-15 10:18:19 NEW 9 headlines
+2026-12-15 10:21:18 FEED_ERROR CNBC : Response status code does not indicate success: 403 (Forbidden).
+2026-12-15 10:21:18 FEED_ERROR CNBC Markets : Response status code does not indicate success: 403 (Forbidden).
+2026-12-15 10:21:19 FEED_ERROR CNBC Tech : Response status code does not indicate success: 403 (Forbidden).
+2026-12-15 10:21:19 FEED_ERROR CNBC Energy : Response status code does not indicate success: 403 (Forbidden).
+2026-12-15 10:21:20 NEW 9 headlines
+2026-12-15 10:24:20 NEW 11 headlines
+2026-12-15 10:24:28 NOTE [7] Oracle beats earnings and guidance, cloud revenue up 80%; shares jump on Google/Meta deals | https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html | pub=2026-12-14T22:51:24Z
