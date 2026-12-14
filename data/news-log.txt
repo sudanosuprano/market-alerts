@@ -4536,3 +4536,6 @@
 2026-12-14 22:27:49 NEW 5 headlines
 2026-12-14 22:27:54 NOTE [7] Iran says it struck a US drone communications center at a Kuwaiti air base | https://www.bloomberg.com/news/articles/2026-12-14/iran-targets-us-center-at-kuwait-base-for-aiding-oil-smuggling | pub=2026-12-14T10:41:21Z
 2026-12-14 22:27:54 NOTE [7] At Lisa Cook hearing, DOJ concedes it is not pursuing a case against the Fed governor | https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html | pub=2026-12-14T10:25:06Z
+2026-12-14 22:30:49 NEW 6 headlines
+2026-12-14 22:33:48 NEW 8 headlines
+2026-12-14 22:33:54 NOTE [7] DOJ isn't pursuing a case against Fed Governor Lisa Cook as her hearing is set to start | https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html | pub=2026-12-14T10:25:06Z
