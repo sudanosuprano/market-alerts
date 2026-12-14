@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T23:19:30",
-    "score": 8,
-    "headline": "Warren shifts to AI companies, cites Nvidia, suggests jail time for AI executives"
-  },
-  {
     "time": "2026-12-09T23:43:28",
     "score": 8,
     "headline": "Rubio says US agencies differ over chip exports and Nvidia-linked spy scandal"
@@ -248,5 +243,10 @@
     "time": "2026-12-14T19:39:29",
     "score": 8,
     "headline": "Four bipartisan senators push for immediate halt of Nvidia AI chip sales to China and Southeast Asia"
+  },
+  {
+    "time": "2026-12-14T21:51:27",
+    "score": 8,
+    "headline": "Jensen Huang pulls out of Trump's G20 gathering, skipping the Mar-a-Lago dinner"
   }
 ]
