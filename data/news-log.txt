@@ -4495,3 +4495,5 @@
 2026-12-14 21:00:49 NEW 1 headlines
 2026-12-14 21:03:48 NEW 2 headlines
 2026-12-14 21:06:48 NEW 4 headlines
+2026-12-14 21:09:48 NEW 8 headlines
+2026-12-14 21:09:53 NOTE [7] Lisa Cook hearing: DOJ is not pursuing a case against the Fed governor | https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html | pub=2026-12-14T10:00:01Z
