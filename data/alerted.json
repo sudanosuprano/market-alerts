@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-09T22:58:33",
-    "score": 8,
-    "headline": "Taiwan working with US to probe AI server transshipment to China"
-  },
-  {
     "time": "2026-12-09T23:19:30",
     "score": 8,
     "headline": "Warren shifts to AI companies, cites Nvidia, suggests jail time for AI executives"
@@ -248,5 +243,10 @@
     "time": "2026-12-14T14:30:05",
     "score": 8,
     "headline": "Bipartisan senators to urge Commerce to crack down on Nvidia chip exports (WaPo)"
+  },
+  {
+    "time": "2026-12-14T19:39:29",
+    "score": 8,
+    "headline": "Four bipartisan senators push for immediate halt of Nvidia AI chip sales to China and Southeast Asia"
   }
 ]

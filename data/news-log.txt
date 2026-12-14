@@ -4770,3 +4770,10 @@
 2026-12-15 06:18:24 NEW 4 headlines
 2026-12-15 06:21:23 NEW 5 headlines
 2026-12-15 06:21:28 NOTE [7] Trump and Xi at odds over tariffs as G20 summit begins | https://www.bloomberg.com/news/videos/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins | pub=2026-12-14T19:17:19Z
+2026-12-15 06:24:22 NEW 1 headlines
+2026-12-15 06:27:23 NEW 3 headlines
+2026-12-15 06:30:23 NEW 2 headlines
+2026-12-15 06:33:22 NEW 2 headlines
+2026-12-15 06:36:22 NEW 4 headlines
+2026-12-15 06:39:22 NEW 3 headlines
+2026-12-15 06:39:28 ALERT [8] Four bipartisan senators push for immediate halt of Nvidia AI chip sales to China and Southeast Asia | https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories | pub=2026-12-14T19:37:00Z
