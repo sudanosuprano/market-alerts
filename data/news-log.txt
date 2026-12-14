@@ -4683,3 +4683,5 @@
 2026-12-15 02:27:02 NEW 3 headlines
 2026-12-15 02:30:03 NEW 6 headlines
 2026-12-15 02:30:07 NOTE [7] Rare-earth shortages raise stakes for Trump's meeting with Xi | https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html | pub=2026-12-14T15:25:22Z
+2026-12-15 02:33:02 NEW 5 headlines
+2026-12-15 02:33:07 NOTE [7] Fed Gov. Lisa Cook faces fresh closed-door scrutiny; reveal: no DOJ case against her | https://news.google.com/rss/articles/CBMiekFVX3lxTFBmUThya0s5VDZZZjNRaC1pb2JvbUdHTkp4SmxhTzhsbXBKOXFiRE80UlQxNHRraThxcUt0cDUyY1lzOXd6T2c2ckEwaWhEejE4eXJPRElJb093ZnN5NGptMGpNOWJUSDV2UWJxbDk3bFVMQy1XU180Tkxn?oc=5 | pub=2026-12-14T13:49:40Z
