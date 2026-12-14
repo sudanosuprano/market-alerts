@@ -4362,3 +4362,5 @@
 2026-12-14 13:09:28 NEW 2 headlines
 2026-12-14 13:15:28 NEW 1 headlines
 2026-12-14 13:24:28 NEW 1 headlines
+2026-12-14 13:27:29 NEW 2 headlines
+2026-12-14 13:27:33 ALERT [8] Reports of a second romantic scandal involving Nvidia's Huang, alongside the new probe news | https://news.google.com/rss/articles/CBMipwFBVV95cUxNUDRNOUFpSTQwcl9OREZMa1VjUGMxY1QtSXg1T0lDeVhyVE5QN2RYQnBVMUN2aldKZUVZY1laUVVSLWVUbE5GN0p6VURUUDVqcFpObExWVXNja0ItTm41bkZkdXMxN096R2M1QTlsOWQtU2U0R3hhRDhrRmxQblpzc3lpSTdoblVZTk4xVW5fSzQ1c3EwMVNiYjZDbmRrY3JLSHZKeGxaYw?oc=5 | pub=2026-12-13T23:47:00Z
