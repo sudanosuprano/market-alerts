@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="refresh" content="300">
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#160812" id="themeColor">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -215,7 +215,25 @@
   .wk-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; padding: 0 10px 10px; }
   .fday { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; min-height: 90px; }
   .fday-name { font-size: 12.5px; font-weight: 700; }
-  .fday-name small { font-weight: 400; color: var(--dim); margin-left: 4px; }
+  /* "Be careful" day flags: your own notes per day */
+  .flag-btn { margin-left: auto; background: none; border: 1px solid transparent; border-radius: 6px; color: var(--dim); cursor: pointer; font-size: 14px; line-height: 1; padding: 3px 6px; }
+  .flag-btn:hover { color: var(--gold-ink); border-color: var(--line); }
+  .flag-btn.on { color: var(--red-text); border-color: var(--red); background: var(--red-soft); }
+  .day.careful { border-color: var(--red); box-shadow: 0 0 0 1px var(--red); }
+  .day.careful.today { box-shadow: 0 0 0 1px var(--gold), 0 0 0 3px var(--red), 0 8px 30px var(--gold-glow); }
+  .fday.careful { border-color: var(--red); }
+  .care { margin-top: 8px; padding: 7px 9px; border-radius: 7px; background: var(--red-soft); border-left: 3px solid var(--red); font-size: 12.5px; color: var(--text); white-space: pre-wrap; }
+  .care b { display: block; font-size: 10.5px; letter-spacing: .12em; color: var(--red-text); margin-bottom: 2px; }
+  .care .shared { font-size: 10px; color: var(--dim); }
+  dialog.note-dlg { border: 1px solid var(--gold); border-radius: 12px; background: var(--panel); color: var(--text); padding: 16px; width: min(420px, 92vw); }
+  dialog.note-dlg::backdrop { background: rgba(0, 0, 0, .55); }
+  .note-dlg h3 { margin: 0 0 8px; font-size: 14px; color: var(--gold-ink); letter-spacing: .08em; text-transform: uppercase; }
+  .note-dlg textarea { width: 100%; box-sizing: border-box; min-height: 90px; background: var(--base); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 8px; font: inherit; font-size: 14px; }
+  .note-dlg .row { display: flex; gap: 8px; margin-top: 10px; justify-content: flex-end; flex-wrap: wrap; }
+  .note-dlg button { font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 7px; border: 1px solid var(--line); background: var(--panel-2); color: var(--text); cursor: pointer; }
+  .note-dlg button.save { background: var(--gold); color: var(--on-gold); border-color: var(--gold); font-weight: 700; }
+  .note-dlg button.clear { margin-right: auto; color: var(--red-text); }
+  .note-dlg .hint { font-size: 11px; color: var(--dim); margin-top: 6px; }  .fday-name small { font-weight: 400; color: var(--dim); margin-left: 4px; }
   .fday .ev { padding: 5px 0; }
   .verify { font-size: 10px; color: var(--orange); border: 1px solid var(--orange); border-radius: 4px; padding: 0 5px; }
   .fday .tickers { margin-top: 6px; }
@@ -338,6 +356,12 @@
     </div>
   </aside>
 </div>
+<dialog class="note-dlg" id="noteDlg">
+  <h3 id="noteTitle">Be careful</h3>
+  <textarea id="noteText" placeholder="e.g. Quad witching, keep size small. MU earnings after close."></textarea>
+  <div class="hint">Saved on this device. Leave it empty and save, or press Clear, to remove the flag.</div>
+  <div class="row"><button class="clear" id="noteClear">Clear</button><button id="noteCancel">Cancel</button><button class="save" id="noteSave">Save</button></div>
+</dialog>
 <footer id="foot"></footer>
 
 <script>
@@ -2181,7 +2205,7 @@ const AHEAD = {
   "warnings": []
 }
 ;
-const BUILT = "2026-12-14T03:47:33.0967223+00:00";
+const BUILT = "2026-12-14T03:45:33.5144617+00:00";
 const MOVES = {
   "updated": "2026-12-14T00:08:04.2728304Z",
   "price": 26338.75,
@@ -2321,6 +2345,35 @@ function rolloverBadges(day) {
   if (day === c.expiring.roll) return '';   // the server already marks the roll date
   return `<span class="badge rollwk">Rollover · trade ${c.trade.code}</span>`;
 }
+// ---- "Be careful" day notes. Your own: saved on this device (localStorage). Shared: data/day-notes.json
+// in the repo (Claude can add these for you), shown on every device.
+const SHARED_NOTES = {};
+const myNotes = () => JSON.parse(localStorage.getItem('dayNotes') || '{}');
+function careHtml(day) {
+  const mine = myNotes()[day], shared = SHARED_NOTES[day];
+  if (!mine && !shared) return '';
+  return `<div class="care"><b>⚠ BE CAREFUL</b>${mine ? esc(mine) : ''}${shared ? `${mine ? '<br>' : ''}${esc(shared)} <span class="shared">(shared)</span>` : ''}</div>`;
+}
+const isCareful = day => !!(myNotes()[day] || SHARED_NOTES[day]);
+const flagBtn = day => `<button class="flag-btn ${myNotes()[day] ? 'on' : ''}" data-flag="${day}" title="Flag this day and add a note" aria-label="Flag ${day}">⚑</button>`;
+let noteDay = null;
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-flag]'); if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  noteDay = b.dataset.flag;
+  $('noteTitle').textContent = `Be careful · ${fmtDay(noteDay)} ${fmtDate(noteDay)}`;
+  $('noteText').value = myNotes()[noteDay] || '';
+  $('noteDlg').showModal(); $('noteText').focus();
+});
+function saveNote(text) {
+  const n = myNotes(); text = (text || '').trim();
+  if (text) n[noteDay] = text; else delete n[noteDay];
+  // Drop notes older than 30 days
+  const cut = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+  for (const k of Object.keys(n)) if (k < cut) delete n[k];
+  localStorage.setItem('dayNotes', JSON.stringify(n));
+  $('noteDlg').close(); render();
+}
 function render() {
   const today = nyTradingDay();
   $('clock').innerHTML = `${TZS[TZ].label} <b>${fmtT(Date.now(), TZ)}</b> · ${TZS[otherTz()].label} <b>${fmtT(Date.now(), otherTz())}</b>`;
@@ -2387,11 +2440,12 @@ function render() {
     const groups = [['BMO', 'Before open'], ['AMC', 'After close'], ['TBC', 'Time TBC']]
       .map(([k, label]) => { const l = er.filter(x => x.time === k); return l.length ? `<div class="earn-group">${label}</div><div class="tickers">${tk(l)}</div>` : ''; }).join('');
     const cls = day === today ? 'today' : day < today ? 'past' : '';
-    return `<section class="day ${cls}">
+    return `<section class="day ${cls} ${isCareful(day) ? 'careful' : ''}">
       <div class="day-head">
-        <div class="day-name">${fmtDay(day)}${day === today ? '<span class="today-pill">TODAY</span>' : ''}</div>
+        <div class="day-name">${fmtDay(day)}${day === today ? '<span class="today-pill">TODAY</span>' : ''}${flagBtn(day)}</div>
         <div class="day-date">${fmtDate(day)} · opens ${sessionOpen(day)}</div>
         ${badges ? `<div class="badges">${badges}</div>` : ''}
+        ${careHtml(day)}
       </div>
       <div class="section"><div class="sec-title">Economic events</div>${evHtml}</div>
       <div class="section"><div class="sec-title">Earnings</div>${groups || '<div class="empty">No major earnings</div>'}</div>
@@ -2472,7 +2526,7 @@ function renderFuture() {
           ${e.status === 'verify' ? `<div class="ev-meta"><span class="verify" title="${esc(e.source)}">verify date</span></div>` : ''}</div></div>`).join('');
       const tks = er.filter(x => x.day === day).sort((a, b) => tagRank(a.tag) - tagRank(b.tag) || b.capB - a.capB)
         .map(x => `<span class="tk ${x.tag}" title="${esc(x.name)} · $${x.capB}B · ${x.time === 'BMO' ? 'before open' : x.time === 'AMC' ? 'after close' : 'time TBC'}">${esc(x.symbol)}<small>${x.time === 'TBC' ? '' : x.time}</small></span>`).join('');
-      return `<div class="fday"><div class="fday-name">${fmtDay(day).slice(0, 3)}<small>${fmtDate(day)}</small></div>
+      return `<div class="fday ${isCareful(day) ? 'careful' : ''}"><div class="fday-name" style="display:flex;align-items:center">${fmtDay(day).slice(0, 3)}<small>${fmtDate(day)}</small>${flagBtn(day)}</div>${careHtml(day)}
         ${badges ? `<div class="badges">${badges}</div>` : ''}${evs}${tks ? `<div class="tickers">${tks}</div>` : ''}
         ${!badges && !evs && !tks ? '<div class="empty" style="margin-top:6px">Nothing major</div>' : ''}</div>`;
     }).join('');
@@ -2616,8 +2670,14 @@ async function pollResults() {
     if (r.ok) { RES = await r.json(); renderCountdown(); render(); }
   } catch (e) { /* offline or not published yet */ }
 }
+$('noteSave').addEventListener('click', () => saveNote($('noteText').value));
+$('noteClear').addEventListener('click', () => saveNote(''));
+$('noteCancel').addEventListener('click', () => $('noteDlg').close());
+
 render();
 renderCountdown();
+// Reload every 5 min for fresh data, but never while you're typing a note
+setInterval(() => { if (!$('noteDlg').open) location.reload(); }, 300000);
 setInterval(() => { $('clock') && render(); }, 60000);
 setInterval(renderCountdown, 1000);
 setInterval(pollResults, 20000);

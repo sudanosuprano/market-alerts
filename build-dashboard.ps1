@@ -18,6 +18,9 @@ $ahead = if (Test-Path $aheadFile) { [IO.File]::ReadAllText($aheadFile).TrimStar
 
 $resultsFile = Join-Path $dataDir 'event-results.json'
 $results = if (Test-Path $resultsFile) { [IO.File]::ReadAllText($resultsFile).TrimStart([char]0xFEFF) } else { '{}' }
+# Shared 'be careful' day notes (Claude can add these; the page also keeps your own per device)
+$notesFile = Join-Path $dataDir 'day-notes.json'
+$dayNotes = if (Test-Path $notesFile) { [IO.File]::ReadAllText($notesFile).TrimStart([char]0xFEFF).Trim() } else { '{}' }
 $movesFile = Join-Path $dataDir 'event-moves.json'
 $moves = if (Test-Path $movesFile) { [IO.File]::ReadAllText($movesFile).TrimStart([char]0xFEFF) } else { 'null' }
 
@@ -48,7 +51,7 @@ $reports = Get-ChildItem (Join-Path $root 'reports') -Filter '*-weekly.md' -Erro
 $reportHref = if ($reports) { 'reports/' + $reports.Name } else { '' }
 
 $template = [IO.File]::ReadAllText((Join-Path $root 'dashboard-template.html'))
-$html = $template.Replace('/*WEEK_DATA*/null', $week).Replace('/*AHEAD_DATA*/null', $ahead).Replace('/*MOVES_DATA*/null', $moves).Replace('/*RESULTS_DATA*/{}', $results).Replace('/*NEWS_DATA*/[]', $newsJson).Replace('/*REPORT_HREF*/', $reportHref).Replace('/*BUILT_AT*/', [DateTimeOffset]::UtcNow.ToString('o'))
+$html = $template.Replace('/*WEEK_DATA*/null', $week).Replace('/*AHEAD_DATA*/null', $ahead).Replace('/*MOVES_DATA*/null', $moves).Replace('/*RESULTS_DATA*/{}', $results).Replace('/*DAYNOTES_DATA*/{}', $dayNotes).Replace('/*NEWS_DATA*/[]', $newsJson).Replace('/*REPORT_HREF*/', $reportHref).Replace('/*BUILT_AT*/', [DateTimeOffset]::UtcNow.ToString('o'))
 [IO.File]::WriteAllText((Join-Path $root 'dashboard.html'), $html, (New-Object Text.UTF8Encoding $false))
 
 # On GitHub: also publish to docs\ (served by GitHub Pages) with the latest Sunday report next to it
