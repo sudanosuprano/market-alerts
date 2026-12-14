@@ -28,7 +28,7 @@
       "source": "Kalshi/Polymarket prediction markets; CME FedWatch not found"
     }
   },
-  "generated": "2026-12-14T20:30:44.2875919+00:00",
+  "generated": "2026-12-14T21:53:56.4248536+00:00",
   "eventsUpdated": "2026-12-13",
   "weeks": [
     "2026-12-21",
@@ -123,7 +123,7 @@
       "day": "2027-01-12",
       "symbol": "BNY",
       "name": "The Bank Of New York Mellon Corporation ",
-      "capB": 94.0,
+      "capB": 93.0,
       "tag": "",
       "time": "TBC"
     },
@@ -131,7 +131,7 @@
       "day": "2027-01-12",
       "symbol": "DAL",
       "name": "Delta Air Lines, Inc.",
-      "capB": 53.0,
+      "capB": 56.0,
       "tag": "",
       "time": "TBC"
     },
@@ -139,7 +139,7 @@
       "day": "2027-01-13",
       "symbol": "INFY",
       "name": "Infosys Limited",
-      "capB": 53.0,
+      "capB": 52.0,
       "tag": "",
       "time": "TBC"
     },
@@ -147,7 +147,7 @@
       "day": "2027-01-14",
       "symbol": "JPM",
       "name": "J P Morgan Chase & Co",
-      "capB": 805.0,
+      "capB": 804.0,
       "tag": "",
       "time": "BMO"
     },
@@ -155,7 +155,7 @@
       "day": "2027-01-14",
       "symbol": "WFC",
       "name": "Wells Fargo & Company",
-      "capB": 231.0,
+      "capB": 227.0,
       "tag": "",
       "time": "BMO"
     },
@@ -163,7 +163,7 @@
       "day": "2027-01-14",
       "symbol": "C",
       "name": "Citigroup Inc.",
-      "capB": 180.0,
+      "capB": 178.0,
       "tag": "",
       "time": "BMO"
     },
@@ -179,7 +179,7 @@
       "day": "2027-01-15",
       "symbol": "HDB",
       "name": "HDFC Bank Limited",
-      "capB": 142.0,
+      "capB": 147.0,
       "tag": "",
       "time": "TBC"
     },
@@ -187,7 +187,7 @@
       "day": "2027-01-15",
       "symbol": "IBN",
       "name": "ICICI Bank Limited",
-      "capB": 133.0,
+      "capB": 134.0,
       "tag": "",
       "time": "TBC"
     },
@@ -195,7 +195,7 @@
       "day": "2027-01-15",
       "symbol": "USB",
       "name": "U.S. Bancorp",
-      "capB": 83.0,
+      "capB": 82.0,
       "tag": "",
       "time": "BMO"
     },
@@ -203,7 +203,7 @@
       "day": "2027-01-15",
       "symbol": "PNC",
       "name": "PNC Financial Services Group, Inc. (The)",
-      "capB": 80.0,
+      "capB": 78.0,
       "tag": "",
       "time": "BMO"
     }

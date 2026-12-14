@@ -5,7 +5,7 @@
     "time": "time-not-supplied",
     "symbol": "BNY",
     "name": "The Bank Of New York Mellon Corporation ",
-    "marketCap": "$94,104,855,000",
+    "marketCap": "$93,008,028,000",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$2.36",
     "noOfEsts": "7"
@@ -16,9 +16,9 @@
     "time": "time-not-supplied",
     "symbol": "DAL",
     "name": "Delta Air Lines, Inc.",
-    "marketCap": "$52,738,257,000",
+    "marketCap": "$56,304,140,000",
     "fiscalQuarterEnding": "Dec/2026",
-    "epsForecast": "$1.42",
+    "epsForecast": "$1.41",
     "noOfEsts": "8"
   },
   {
@@ -27,7 +27,7 @@
     "time": "time-not-supplied",
     "symbol": "BMNR",
     "name": "BitMine Immersion Technologies, Inc.",
-    "marketCap": "$7,298,154,500",
+    "marketCap": "$7,085,161,000",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "($3.92)",
     "noOfEsts": "1"
@@ -38,9 +38,20 @@
     "time": "time-not-supplied",
     "symbol": "CNXC",
     "name": "Concentrix Corporation",
-    "marketCap": "$1,907,711,870",
+    "marketCap": "$1,816,664,700",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$2.57",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "$0.15",
+    "time": "time-not-supplied",
+    "symbol": "PKE",
+    "name": "Park Aerospace Corp.",
+    "marketCap": "$556,288,700",
+    "fiscalQuarterEnding": "Nov/2026",
+    "epsForecast": "",
     "noOfEsts": "1"
   },
   {
@@ -49,21 +60,10 @@
     "time": "time-not-supplied",
     "symbol": "UNTY",
     "name": "Unity Bancorp, Inc.",
-    "marketCap": "$543,328,640",
+    "marketCap": "$537,789,630",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$1.55",
     "noOfEsts": "2"
-  },
-  {
-    "lastYearRptDt": "N/A",
-    "lastYearEPS": "$0.15",
-    "time": "time-not-supplied",
-    "symbol": "PKE",
-    "name": "Park Aerospace Corp.",
-    "marketCap": "$532,274,624",
-    "fiscalQuarterEnding": "Nov/2026",
-    "epsForecast": "",
-    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "1/13/2026",
@@ -71,7 +71,7 @@
     "time": "time-not-supplied",
     "symbol": "BBCP",
     "name": "Concrete Pumping Holdings, Inc. ",
-    "marketCap": "$469,666,688",
+    "marketCap": "$490,327,968",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.12",
     "noOfEsts": "1"
@@ -82,7 +82,7 @@
     "time": "time-not-supplied",
     "symbol": "SOTK",
     "name": "Sono-Tek Corporation",
-    "marketCap": "$65,527,224",
+    "marketCap": "$64,739,636",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.01",
     "noOfEsts": "1"
@@ -93,7 +93,7 @@
     "time": "time-not-supplied",
     "symbol": "LEXX",
     "name": "Lexaria Bioscience Corp.",
-    "marketCap": "$11,185,664",
+    "marketCap": "$11,480,578",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -104,10 +104,10 @@
     "time": "time-not-supplied",
     "symbol": "RMCF",
     "name": "Rocky Mountain Chocolate Factory, Inc.",
-    "marketCap": "$7,139,479",
+    "marketCap": "$7,162,522",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "",
-    "noOfEsts": "N/A"
+    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "N/A",
@@ -115,7 +115,7 @@
     "time": "time-not-supplied",
     "symbol": "VMAR",
     "name": "Vision Marine Technologies Inc.",
-    "marketCap": "$3,266,688",
+    "marketCap": "$3,645,307",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "",
     "noOfEsts": "1"

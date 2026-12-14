@@ -1,56 +1,72 @@
 {
-  "generated": "2026-12-13T21:53:51.0755374+00:00",
+  "generated": "2026-12-14T21:52:56.7312279+00:00",
   "mode": "daily",
-  "title": "Trading day Mon 14 Dec (NY): Mon 14 Dec 10:00AM to Tue 15 Dec 9:00AM Sydney time",
+  "title": "Trading day Tue 15 Dec (NY): Tue 15 Dec 10:00AM to Wed 16 Dec 9:00AM Sydney time",
   "days": [
-    "2026-12-14"
+    "2026-12-15"
   ],
   "events": [
     {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "impact": "High",
-      "country": "CAD",
-      "title": "CPI m/m",
-      "forecast": "-0.4%",
-      "previous": "0.2%",
-      "session": "NY open",
-      "local": "Tue 12:30AM",
-      "ny": "Mon 8:30AM ET",
-      "sort": 1797255000
+      "country": "GBP",
+      "title": "Unemployment Rate",
+      "forecast": "4.6%",
+      "previous": "4.6%",
+      "session": "Asia",
+      "local": "Tue 6:00PM",
+      "ny": "Tue 2:00AM ET",
+      "sort": 1797318000
     },
     {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "impact": "High",
-      "country": "CAD",
-      "title": "Median CPI y/y",
-      "forecast": "2.1%",
-      "previous": "2.0%",
+      "country": "USD",
+      "title": "Core PPI m/m",
+      "forecast": "0.2%",
+      "previous": "0.3%",
       "session": "NY open",
-      "local": "Tue 12:30AM",
-      "ny": "Mon 8:30AM ET",
-      "sort": 1797255000
+      "local": "Wed 12:30AM",
+      "ny": "Tue 8:30AM ET",
+      "sort": 1797341400
     },
     {
-      "day": "2026-12-14",
+      "day": "2026-12-15",
       "impact": "High",
-      "country": "CAD",
-      "title": "Trimmed CPI y/y",
-      "forecast": "1.9%",
-      "previous": "1.8%",
+      "country": "USD",
+      "title": "PPI m/m",
+      "forecast": "-0.1%",
+      "previous": "0.3%",
       "session": "NY open",
-      "local": "Tue 12:30AM",
-      "ny": "Mon 8:30AM ET",
-      "sort": 1797255000
+      "local": "Wed 12:30AM",
+      "ny": "Tue 8:30AM ET",
+      "sort": 1797341400
     }
   ],
   "earnings": [
     {
-      "day": "2026-12-14",
-      "symbol": "ORCL",
-      "name": "Oracle Corporation",
-      "capB": 293.0,
+      "day": "2026-12-15",
+      "symbol": "BHP",
+      "name": "BHP Group Limited",
+      "capB": 189.0,
+      "time": "TBC",
+      "tag": ""
+    },
+    {
+      "day": "2026-12-15",
+      "symbol": "HEI",
+      "name": "Heico Corporation",
+      "capB": 51.0,
       "time": "AMC",
-      "tag": "NQ"
+      "tag": ""
+    },
+    {
+      "day": "2026-12-15",
+      "symbol": "HEI.A",
+      "name": "Heico Corporation",
+      "capB": 51.0,
+      "time": "AMC",
+      "tag": ""
     }
   ],
   "opex": [],
