@@ -4371,3 +4371,12 @@
 2026-12-14 14:03:29 NEW 1 headlines
 2026-12-14 14:12:29 NEW 1 headlines
 2026-12-14 14:12:32 ALERT [8] Trump says US could go on 'offensive' against Iran as war enters tenth month | https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html | pub=2026-12-14T03:10:30Z
+2026-12-14 14:15:29 NEW 2 headlines
+2026-12-14 14:18:29 NEW 4 headlines
+2026-12-14 14:24:30 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-14 14:24:30 NEW 2 headlines
+2026-12-14 14:27:28 NEW 1 headlines
+2026-12-14 14:33:29 NEW 1 headlines
+2026-12-14 14:36:29 NEW 1 headlines
+2026-12-14 14:42:28 NEW 2 headlines
+2026-12-14 14:45:28 NEW 1 headlines
