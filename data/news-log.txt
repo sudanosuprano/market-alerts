@@ -4905,3 +4905,5 @@
 2026-12-15 10:21:20 NEW 9 headlines
 2026-12-15 10:24:20 NEW 11 headlines
 2026-12-15 10:24:28 NOTE [7] Oracle beats earnings and guidance, cloud revenue up 80%; shares jump on Google/Meta deals | https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html | pub=2026-12-14T22:51:24Z
+2026-12-15 10:27:20 NEW 12 headlines
+2026-12-15 10:27:25 NOTE [7] Oracle beats on earnings and guidance; cloud revenue jumps 80% | https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html | pub=2026-12-14T22:51:24Z
