@@ -5319,3 +5319,9 @@
 2026-12-16 05:59:52 NEW 1 headlines
 2026-12-16 06:02:52 NEW 2 headlines
 2026-12-16 06:02:57 NOTE [7] US unsure if China trade truce will be extended past Jan 10; Trump, Xi dine after G20 | https://www.bloomberg.com/news/videos/2026-12-15/us-not-sure-if-china-trade-truce-will-be-extended-video | pub=2026-12-15T18:58:38Z
+2026-12-16 06:05:51 NEW 6 headlines
+2026-12-16 06:08:52 NEW 3 headlines
+2026-12-16 06:11:52 NEW 3 headlines
+2026-12-16 06:14:53 NEW 2 headlines
+2026-12-16 06:17:52 NEW 3 headlines
+2026-12-16 06:17:57 ALERT [8] Records show China's military became an eager buyer of Nvidia chips; banned chips now power several Chinese defense projects | https://news.google.com/rss/articles/CBMibEFVX3lxTE8wRER6UnFaVVpKTnNyeXhvcjJLcG9GN0Nmek5NVHFLSE5aN0xDM0xTck9TVE9nNlE2MW1abGtiejQtUURsMktMSjl6NTVmM2xSZzRhQ1cwNlVsWWRoSURmRjQyRTJXX3FZZ3BXdw?oc=5 | pub=2026-12-15T19:07:24Z
