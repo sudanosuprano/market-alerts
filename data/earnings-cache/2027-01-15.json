@@ -5,7 +5,7 @@
     "time": "time-pre-market",
     "symbol": "BAC",
     "name": "Bank of America Corporation",
-    "marketCap": "$312,786,485,000",
+    "marketCap": "$305,403,265,000",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$1.12",
     "noOfEsts": "7"
@@ -16,7 +16,7 @@
     "time": "time-not-supplied",
     "symbol": "HDB",
     "name": "HDFC Bank Limited",
-    "marketCap": "$146,698,797,000",
+    "marketCap": "$146,750,112,000",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$0.41",
     "noOfEsts": "2"
@@ -27,7 +27,7 @@
     "time": "time-not-supplied",
     "symbol": "IBN",
     "name": "ICICI Bank Limited",
-    "marketCap": "$133,822,505,000",
+    "marketCap": "$133,357,093,000",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$0.43",
     "noOfEsts": "2"
@@ -38,10 +38,10 @@
     "time": "time-pre-market",
     "symbol": "USB",
     "name": "U.S. Bancorp",
-    "marketCap": "$81,790,378,000",
+    "marketCap": "$80,076,349,000",
     "fiscalQuarterEnding": "Dec/2026",
-    "epsForecast": "$1.43",
-    "noOfEsts": "10"
+    "epsForecast": "$1.41",
+    "noOfEsts": "9"
   },
   {
     "lastYearRptDt": "1/16/2026",
@@ -49,7 +49,7 @@
     "time": "time-pre-market",
     "symbol": "PNC",
     "name": "PNC Financial Services Group, Inc. (The)",
-    "marketCap": "$78,339,850,000",
+    "marketCap": "$76,776,546,000",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$5.09",
     "noOfEsts": "8"
@@ -60,7 +60,7 @@
     "time": "time-not-supplied",
     "symbol": "STT",
     "name": "State Street Corporation",
-    "marketCap": "$42,185,699,000",
+    "marketCap": "$41,796,628,000",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$3.64",
     "noOfEsts": "7"
@@ -71,7 +71,7 @@
     "time": "time-not-supplied",
     "symbol": "MTB",
     "name": "M&T Bank Corporation",
-    "marketCap": "$27,368,724,500",
+    "marketCap": "$26,971,410,400",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$5",
     "noOfEsts": "8"
@@ -82,7 +82,7 @@
     "time": "time-not-supplied",
     "symbol": "WIT",
     "name": "Wipro Limited",
-    "marketCap": "$21,688,774,700",
+    "marketCap": "$21,490,702,300",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$0.04",
     "noOfEsts": "2"
@@ -93,7 +93,7 @@
     "time": "time-not-supplied",
     "symbol": "RF",
     "name": "Regions Financial Corporation",
-    "marketCap": "$20,711,874,600",
+    "marketCap": "$20,312,916,000",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$0.70",
     "noOfEsts": "10"
@@ -104,7 +104,7 @@
     "time": "time-not-supplied",
     "symbol": "BOKF",
     "name": "BOK Financial Corporation",
-    "marketCap": "$6,656,123,400",
+    "marketCap": "$6,565,593,100",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$2.57",
     "noOfEsts": "4"
@@ -115,7 +115,7 @@
     "time": "time-not-supplied",
     "symbol": "HIFS",
     "name": "Hingham Institution for Savings",
-    "marketCap": "$563,391,870",
+    "marketCap": "$551,559,680",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -126,7 +126,7 @@
     "time": "time-not-supplied",
     "symbol": "PBAM",
     "name": "Private Bancorp of America, Inc.",
-    "marketCap": "$433,997,312",
+    "marketCap": "$440,701,536",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$2.08",
     "noOfEsts": "4"
@@ -137,7 +137,7 @@
     "time": "time-not-supplied",
     "symbol": "BVC",
     "name": "BitVentures Limited",
-    "marketCap": "$41,574,448",
+    "marketCap": "$57,525,460",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -159,7 +159,7 @@
     "time": "time-not-supplied",
     "symbol": "SUGP",
     "name": "SU Group Holdings Limited",
-    "marketCap": "$1,378,685",
+    "marketCap": "$1,255,829",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
