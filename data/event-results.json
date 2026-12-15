@@ -34,5 +34,11 @@
     "verdict": "miss",
     "src": "headlines",
     "t": "2026-12-11T07:14:33.6161132+00:00"
+  },
+  "1797341400|USD": {
+    "text": "PPI -0.1% m/m vs -0.1% expected; core 0.4% vs 0.2% expected",
+    "verdict": "mixed",
+    "src": "headlines",
+    "t": "2026-12-15T13:38:35.0840963+00:00"
   }
 }
