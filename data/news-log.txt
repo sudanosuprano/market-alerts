@@ -5125,3 +5125,14 @@
 2026-12-15 20:39:05 NEW 4 headlines
 2026-12-15 20:42:05 NEW 3 headlines
 2026-12-15 20:45:04 NEW 2 headlines
+2026-12-15 20:48:05 NEW 2 headlines
+2026-12-15 20:51:05 NEW 4 headlines
+2026-12-15 20:54:04 NEW 3 headlines
+2026-12-15 20:57:04 NEW 4 headlines
+2026-12-15 21:00:04 NEW 3 headlines
+2026-12-15 21:03:04 NEW 3 headlines
+2026-12-15 21:06:04 NEW 8 headlines
+2026-12-15 21:09:04 NEW 3 headlines
+2026-12-15 21:12:04 NEW 4 headlines
+2026-12-15 21:15:04 NEW 4 headlines
+2026-12-15 21:15:10 ALERT [8] Meta fined €275M by French watchdog for abusing dominance in local ad market | https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification | pub=2026-12-15T10:00:44Z
