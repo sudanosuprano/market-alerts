@@ -5206,3 +5206,14 @@
 2026-12-16 00:47:28 NEW 5 headlines
 2026-12-16 00:50:28 NEW 10 headlines
 2026-12-16 00:50:34 NOTE [7] Core PPI +0.4% m/m, +4.9% y/y; energy-shock pass-through keeps inflation pressure high | https://www.bloomberg.com/news/videos/2026-12-15/key-us-ppi-gauge-shows-persistent-inflation-pressures-video | pub=2026-12-15T13:47:58Z
+2026-12-16 00:53:27 NEW 5 headlines
+2026-12-16 00:56:28 NEW 7 headlines
+2026-12-16 00:59:28 NEW 4 headlines
+2026-12-16 01:02:28 NEW 14 headlines
+2026-12-16 01:05:27 NEW 5 headlines
+2026-12-16 01:08:27 NEW 7 headlines
+2026-12-16 01:11:27 NEW 7 headlines
+2026-12-16 01:14:27 NEW 9 headlines
+2026-12-16 01:17:26 NEW 6 headlines
+2026-12-16 01:20:27 NEW 8 headlines
+2026-12-16 01:23:27 NEW 11 headlines
