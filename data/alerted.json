@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T06:59:12",
-    "score": 8,
-    "headline": "Ex-Supermicro sales director sues, says he was fired for flagging possible Nvidia chip export violation"
-  },
-  {
     "time": "2026-12-10T10:09:17",
     "score": 8,
     "headline": "Jensen Huang returns to Capitol Hill for House Intelligence Panel grilling"
@@ -248,5 +243,10 @@
     "time": "2026-12-15T19:53:59",
     "score": 8,
     "headline": "NY Fed's Williams points to more rate hikes, citing AI's impact on inflation"
+  },
+  {
+    "time": "2026-12-15T23:14:56",
+    "score": 9,
+    "headline": "Trump says Nvidia board was right to rehire CEO Huang after affair-linked resignation"
   }
 ]

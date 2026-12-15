@@ -5408,3 +5408,14 @@
 2026-12-16 09:38:52 NEW 7 headlines
 2026-12-16 09:41:52 NEW 11 headlines
 2026-12-16 09:44:52 NEW 7 headlines
+2026-12-16 09:47:52 NEW 5 headlines
+2026-12-16 09:50:52 NEW 8 headlines
+2026-12-16 09:53:52 NEW 6 headlines
+2026-12-16 09:56:52 NEW 9 headlines
+2026-12-16 09:59:52 NEW 7 headlines
+2026-12-16 10:02:51 NEW 8 headlines
+2026-12-16 10:05:51 NEW 7 headlines
+2026-12-16 10:08:51 NEW 8 headlines
+2026-12-16 10:11:51 NEW 6 headlines
+2026-12-16 10:14:51 NEW 7 headlines
+2026-12-16 10:14:56 ALERT [9] Trump says Nvidia board was right to rehire CEO Huang after affair-linked resignation | https://www.bloomberg.com/news/videos/2026-12-15/trump-says-board-was-right-to-bring-back-huang-video | pub=2026-12-15T23:07:43Z
