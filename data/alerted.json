@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T06:47:15",
-    "score": 8,
-    "headline": "Mamdani and NYC Council reach deal on bill regulating Amazon delivery network"
-  },
-  {
     "time": "2026-12-10T06:59:12",
     "score": 8,
     "headline": "Ex-Supermicro sales director sues, says he was fired for flagging possible Nvidia chip export violation"
@@ -248,5 +243,10 @@
     "time": "2026-12-15T19:17:57",
     "score": 8,
     "headline": "Records show China's military became an eager buyer of Nvidia chips; banned chips now power several Chinese defense projects"
+  },
+  {
+    "time": "2026-12-15T19:53:59",
+    "score": 8,
+    "headline": "NY Fed's Williams points to more rate hikes, citing AI's impact on inflation"
   }
 ]
