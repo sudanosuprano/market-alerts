@@ -5298,3 +5298,7 @@
 2026-12-16 05:05:53 NEW 4 headlines
 2026-12-16 05:08:53 NEW 4 headlines
 2026-12-16 05:11:52 NEW 1 headlines
+2026-12-16 05:14:53 NEW 2 headlines
+2026-12-16 05:17:53 NEW 1 headlines
+2026-12-16 05:20:54 NEW 4 headlines
+2026-12-16 05:20:59 NOTE [7] NY Fed's Williams says more rate hikes needed to curb inflation, cites AI's impact | https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html | pub=2026-12-15T18:20:12Z
