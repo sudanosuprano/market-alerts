@@ -5267,3 +5267,14 @@
 2026-12-16 03:35:25 NEW 9 headlines
 2026-12-16 03:38:25 NEW 11 headlines
 2026-12-16 03:38:33 NOTE [7] Trump hosts Xi for G20 dinner tonight; US-China ties and dialogue in focus | https://www.bloomberg.com/news/videos/2026-12-15/us-has-great-dialogue-with-china-says-pigott-video | pub=2026-12-15T16:34:39Z
+2026-12-16 03:41:25 NEW 9 headlines
+2026-12-16 03:44:25 NEW 11 headlines
+2026-12-16 03:47:25 NEW 12 headlines
+2026-12-16 03:50:24 NEW 11 headlines
+2026-12-16 03:53:26 NEW 12 headlines
+2026-12-16 03:56:25 NEW 11 headlines
+2026-12-16 03:59:24 NEW 12 headlines
+2026-12-16 04:02:24 NEW 10 headlines
+2026-12-16 04:05:25 NEW 12 headlines
+2026-12-16 04:08:26 NEW 13 headlines
+2026-12-16 04:11:26 NEW 10 headlines
