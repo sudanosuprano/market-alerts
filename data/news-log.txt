@@ -5314,3 +5314,5 @@
 2026-12-16 05:50:53 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
 2026-12-16 05:50:53 NEW 6 headlines
 2026-12-16 05:53:52 NEW 1 headlines
+2026-12-16 05:56:52 NEW 4 headlines
+2026-12-16 05:56:59 NOTE [7] Fed's Williams says more rate tightening needed to curb 'too high' inflation | https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video | pub=2026-12-15T18:51:03Z
