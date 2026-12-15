@@ -5264,3 +5264,6 @@
 2026-12-16 03:29:26 NEW 11 headlines
 2026-12-16 03:32:26 NEW 10 headlines
 2026-12-16 03:32:32 ALERT [8] Core wholesale prices rose 0.4% in November, hotter than expected, keeping a January Fed hike in play | https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTjJyUGR3S3RXQ1VmaDByenVwelpMeERBQ1lEMnA5TWlzZGdqWWYybHgwX2xtUHlWa2I2ZWxnc1p5T2ZvVWJWM2xuUE9DYy1Nb0FqcTk2MjdQZlRGdkdyNUJjYWZPTDRwTmxOSHBKV3dLZ1kyT192N2pRQ25UX0dmdnUyeTAwX0FjZFFRckpXZWVTclBwWllhbFVxejgyOV9BRHBKNF8zbWtFUUhORE9Eb01Mb2RmUWNsM0U4ZzZBUWJvZHJGdTlYTHFJT1kzdWJqODROal8zVXNUWkND?oc=5 | pub=2026-12-15T14:34:50Z
+2026-12-16 03:35:25 NEW 9 headlines
+2026-12-16 03:38:25 NEW 11 headlines
+2026-12-16 03:38:33 NOTE [7] Trump hosts Xi for G20 dinner tonight; US-China ties and dialogue in focus | https://www.bloomberg.com/news/videos/2026-12-15/us-has-great-dialogue-with-china-says-pigott-video | pub=2026-12-15T16:34:39Z
