@@ -4917,3 +4917,14 @@
 2026-12-15 10:39:32 ALERT [8] Oracle beats earnings and guidance; cloud revenue jumps 80% | https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html | pub=2026-12-14T23:28:34Z
 2026-12-15 10:42:21 NEW 12 headlines
 2026-12-15 10:42:28 NOTE [7] GOLD: RBA sold about 36 tons of gold, just under half its holdings, plus Canadian dollars | https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings | pub=2026-12-14T22:54:08Z
+2026-12-15 10:45:21 NEW 10 headlines
+2026-12-15 10:48:21 NEW 9 headlines
+2026-12-15 10:51:21 NEW 10 headlines
+2026-12-15 10:54:21 NEW 10 headlines
+2026-12-15 10:57:21 NEW 12 headlines
+2026-12-15 11:00:20 NEW 11 headlines
+2026-12-15 11:03:20 NEW 14 headlines
+2026-12-15 11:06:20 NEW 11 headlines
+2026-12-15 11:09:20 NEW 11 headlines
+2026-12-15 11:12:20 NEW 11 headlines
+2026-12-15 11:15:20 NEW 13 headlines
