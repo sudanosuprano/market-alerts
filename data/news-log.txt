@@ -5261,3 +5261,6 @@
 2026-12-16 03:23:26 NEW 8 headlines
 2026-12-16 03:26:26 NEW 9 headlines
 2026-12-16 03:26:32 NOTE [7] Tesla wins EU-wide approval for its assisted driving (FSD) system | https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnpVa3NRMGN3OUJpOHpVZGZIWDFSWTc2RXlDLUJ5Njl0emMyTnNQUlJSSWpsT3VxNjdDemw1MWZYNldCRWxMZXRCeUp1eEpiQnRyUzZkcjREcnlZQ1dNOVZQb0owNmEyQV9EWDhQbmZNM09KQ2U1NnhBeEVvazh1dGZFSWMwNi0zcHFFQ3lYVDNvaTRJcEtYZHNtcGV3Ym9pQVU5MHRWZ1dUWWVn?oc=5 | pub=2026-12-15T15:56:12Z
+2026-12-16 03:29:26 NEW 11 headlines
+2026-12-16 03:32:26 NEW 10 headlines
+2026-12-16 03:32:32 ALERT [8] Core wholesale prices rose 0.4% in November, hotter than expected, keeping a January Fed hike in play | https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTjJyUGR3S3RXQ1VmaDByenVwelpMeERBQ1lEMnA5TWlzZGdqWWYybHgwX2xtUHlWa2I2ZWxnc1p5T2ZvVWJWM2xuUE9DYy1Nb0FqcTk2MjdQZlRGdkdyNUJjYWZPTDRwTmxOSHBKV3dLZ1kyT192N2pRQ25UX0dmdnUyeTAwX0FjZFFRckpXZWVTclBwWllhbFVxejgyOV9BRHBKNF8zbWtFUUhORE9Eb01Mb2RmUWNsM0U4ZzZBUWJvZHJGdTlYTHFJT1kzdWJqODROal8zVXNUWkND?oc=5 | pub=2026-12-15T14:34:50Z
