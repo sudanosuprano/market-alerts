@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-15T01:48:51.9131481Z",
-  "price": 26272.5,
+  "updated": "2026-12-15T13:50:17.1042984Z",
+  "price": 26431.75,
   "fomc": {
     "window": "2pm-4pm ET (statement + press conference)",
     "n": 17,
     "medianPts": 290,
     "lowPts": 240,
-    "highPts": 515,
-    "maxPts": 1010,
+    "highPts": 520,
+    "maxPts": 1015,
     "lastDay": "2026-12-09",
-    "lastPts": 515
+    "lastPts": 520
   },
   "nfp": {
     "window": "8am-10am ET (release + NY open)",
     "n": 21,
     "medianPts": 275,
     "lowPts": 230,
-    "highPts": 335,
+    "highPts": 340,
     "maxPts": 455,
     "lastDay": "2026-12-04",
     "lastPts": 335
