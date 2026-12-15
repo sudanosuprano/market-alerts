@@ -5136,3 +5136,15 @@
 2026-12-15 21:12:04 NEW 4 headlines
 2026-12-15 21:15:04 NEW 4 headlines
 2026-12-15 21:15:10 ALERT [8] Meta fined €275M by French watchdog for abusing dominance in local ad market | https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification | pub=2026-12-15T10:00:44Z
+2026-12-15 21:18:04 NEW 3 headlines
+2026-12-15 21:21:05 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-15 21:21:05 NEW 3 headlines
+2026-12-15 21:24:05 NEW 1 headlines
+2026-12-15 21:27:05 NEW 2 headlines
+2026-12-15 21:30:05 NEW 3 headlines
+2026-12-15 21:33:07 NEW 4 headlines
+2026-12-15 21:36:06 NEW 2 headlines
+2026-12-15 21:39:07 NEW 2 headlines
+2026-12-15 21:42:06 NEW 2 headlines
+2026-12-15 21:45:07 NEW 2 headlines
+2026-12-15 21:48:07 NEW 1 headlines
