@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T00:07:31",
-    "score": 9,
-    "headline": "Senate stumbles on funding; shutdown looms as government funding lapses Friday"
-  },
-  {
     "time": "2026-12-10T00:55:44",
     "score": 8,
     "headline": "Sen. Daines says Nvidia's board must 'tighten up' governance amid the chip-smuggling scandal"
@@ -248,5 +243,10 @@
     "time": "2026-12-14T23:39:32",
     "score": 8,
     "headline": "Oracle beats earnings and guidance; cloud revenue jumps 80%"
+  },
+  {
+    "time": "2026-12-15T06:56:16",
+    "score": 8,
+    "headline": "Alibaba exec's firm was a big client of alleged Nvidia smuggler's affiliates"
   }
 ]
