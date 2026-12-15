@@ -5252,3 +5252,12 @@
 2026-12-16 02:56:25 NEW 9 headlines
 2026-12-16 02:59:25 NEW 8 headlines
 2026-12-16 03:02:25 NEW 10 headlines
+2026-12-16 03:05:26 NEW 9 headlines
+2026-12-16 03:08:25 NEW 8 headlines
+2026-12-16 03:11:25 NEW 12 headlines
+2026-12-16 03:14:31 NEW 13 headlines
+2026-12-16 03:17:27 NEW 10 headlines
+2026-12-16 03:20:26 NEW 9 headlines
+2026-12-16 03:23:26 NEW 8 headlines
+2026-12-16 03:26:26 NEW 9 headlines
+2026-12-16 03:26:32 NOTE [7] Tesla wins EU-wide approval for its assisted driving (FSD) system | https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnpVa3NRMGN3OUJpOHpVZGZIWDFSWTc2RXlDLUJ5Njl0emMyTnNQUlJSSWpsT3VxNjdDemw1MWZYNldCRWxMZXRCeUp1eEpiQnRyUzZkcjREcnlZQ1dNOVZQb0owNmEyQV9EWDhQbmZNM09KQ2U1NnhBeEVvazh1dGZFSWMwNi0zcHFFQ3lYVDNvaTRJcEtYZHNtcGV3Ym9pQVU5MHRWZ1dUWWVn?oc=5 | pub=2026-12-15T15:56:12Z
