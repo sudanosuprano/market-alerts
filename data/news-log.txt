@@ -5099,3 +5099,17 @@
 2026-12-15 19:45:08 NEW 4 headlines
 2026-12-15 19:48:07 NEW 6 headlines
 2026-12-15 19:48:11 NOTE [7] Trump announces trade deals with India and Vietnam, easing tariff threats | https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html | pub=2026-12-15T08:45:52Z
+2026-12-15 19:51:07 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-15 19:51:07 NEW 5 headlines
+2026-12-15 19:54:07 NEW 5 headlines
+2026-12-15 19:57:07 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-15 19:57:07 NEW 5 headlines
+2026-12-15 20:00:06 NEW 3 headlines
+2026-12-15 20:03:06 NEW 3 headlines
+2026-12-15 20:06:06 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-15 20:06:06 NEW 3 headlines
+2026-12-15 20:09:08 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-15 20:09:08 NEW 3 headlines
+2026-12-15 20:12:06 NEW 5 headlines
+2026-12-15 20:12:16 ALERT [8] Lettall chairman quits after US accuses him of smuggling Nvidia chips to China | https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling | pub=2026-12-15T08:48:01Z
+2026-12-15 20:12:16 ALERT [8] Nvidia halts China shipments of compliant AI chips, sources say (Reuters) | https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5 | pub=2026-12-15T07:55:59Z

@@ -1,15 +1,5 @@
 [
   {
-    "time": "2026-12-10T00:55:44",
-    "score": 8,
-    "headline": "Sen. Daines says Nvidia's board must 'tighten up' governance amid the chip-smuggling scandal"
-  },
-  {
-    "time": "2026-12-10T00:58:46",
-    "score": 8,
-    "headline": "US charges China executive with smuggling Nvidia chips into China"
-  },
-  {
     "time": "2026-12-10T01:28:47",
     "score": 8,
     "headline": "Warsh says he isn't focused on stock swings; Wall Street doubts the Fed put"
@@ -248,5 +238,15 @@
     "time": "2026-12-15T06:56:16",
     "score": 8,
     "headline": "Alibaba exec's firm was a big client of alleged Nvidia smuggler's affiliates"
+  },
+  {
+    "time": "2026-12-15T09:12:16",
+    "score": 8,
+    "headline": "Lettall chairman quits after US accuses him of smuggling Nvidia chips to China"
+  },
+  {
+    "time": "2026-12-15T09:12:16",
+    "score": 8,
+    "headline": "Nvidia halts China shipments of compliant AI chips, sources say (Reuters)"
   }
 ]
