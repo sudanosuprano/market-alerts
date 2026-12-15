@@ -1,74 +1,61 @@
 {
-  "generated": "2026-12-14T21:52:56.7312279+00:00",
+  "generated": "2026-12-15T21:59:16.2243881+00:00",
   "mode": "daily",
-  "title": "Trading day Tue 15 Dec (NY): Tue 15 Dec 10:00AM to Wed 16 Dec 9:00AM Sydney time",
+  "title": "Trading day Wed 16 Dec (NY): Wed 16 Dec 10:00AM to Thu 17 Dec 9:00AM Sydney time",
   "days": [
-    "2026-12-15"
+    "2026-12-16"
   ],
   "events": [
     {
-      "day": "2026-12-15",
+      "day": "2026-12-16",
       "impact": "High",
       "country": "GBP",
-      "title": "Unemployment Rate",
-      "forecast": "4.6%",
-      "previous": "4.6%",
+      "title": "CPI y/y",
+      "forecast": "3.7%",
+      "previous": "3.6%",
       "session": "Asia",
-      "local": "Tue 6:00PM",
-      "ny": "Tue 2:00AM ET",
-      "sort": 1797318000
+      "local": "Wed 6:00PM",
+      "ny": "Wed 2:00AM ET",
+      "sort": 1797404400
     },
     {
-      "day": "2026-12-15",
+      "day": "2026-12-16",
       "impact": "High",
       "country": "USD",
-      "title": "Core PPI m/m",
-      "forecast": "0.2%",
-      "previous": "0.3%",
-      "session": "NY open",
-      "local": "Wed 12:30AM",
-      "ny": "Tue 8:30AM ET",
-      "sort": 1797341400
-    },
-    {
-      "day": "2026-12-15",
-      "impact": "High",
-      "country": "USD",
-      "title": "PPI m/m",
+      "title": "Core Retail Sales m/m",
       "forecast": "-0.1%",
-      "previous": "0.3%",
+      "previous": "0.6%",
       "session": "NY open",
-      "local": "Wed 12:30AM",
-      "ny": "Tue 8:30AM ET",
-      "sort": 1797341400
-    }
-  ],
-  "earnings": [
-    {
-      "day": "2026-12-15",
-      "symbol": "BHP",
-      "name": "BHP Group Limited",
-      "capB": 189.0,
-      "time": "TBC",
-      "tag": ""
+      "local": "Thu 12:30AM",
+      "ny": "Wed 8:30AM ET",
+      "sort": 1797427800
     },
     {
-      "day": "2026-12-15",
-      "symbol": "HEI",
-      "name": "Heico Corporation",
-      "capB": 51.0,
-      "time": "AMC",
-      "tag": ""
+      "day": "2026-12-16",
+      "impact": "High",
+      "country": "USD",
+      "title": "Retail Sales m/m",
+      "forecast": "0.0%",
+      "previous": "0.2%",
+      "session": "NY open",
+      "local": "Thu 12:30AM",
+      "ny": "Wed 8:30AM ET",
+      "sort": 1797427800
     },
     {
-      "day": "2026-12-15",
-      "symbol": "HEI.A",
-      "name": "Heico Corporation",
-      "capB": 51.0,
-      "time": "AMC",
-      "tag": ""
+      "day": "2026-12-16",
+      "impact": "High",
+      "country": "NZD",
+      "title": "GDP q/q",
+      "forecast": "0.5%",
+      "previous": "0.2%",
+      "session": "NY pm",
+      "local": "Thu 8:45AM",
+      "ny": "Wed 4:45PM ET",
+      "sort": 1797457500
     }
   ],
+  "earnings": [],
   "opex": [],
   "holidays": [],
   "mag7Ahead": [],
