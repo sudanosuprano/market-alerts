@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T23:15:05",
-    "score": 8,
-    "headline": "Nvidia CEO vows tighter chip security as lawmakers blast safeguard weaknesses"
-  },
-  {
     "time": "2026-12-11T01:03:15",
     "score": 8,
     "headline": "Reuters: Megaspeed disavowed indicted Chinese exec, yet records show business dealings"
@@ -248,5 +243,10 @@
     "time": "2026-12-16T18:27:12",
     "score": 8,
     "headline": "Fed Gov. Bowman warns AI investment risks could trigger a stock correction; says watch impact of 50bp of tightening"
+  },
+  {
+    "time": "2026-12-16T20:09:13",
+    "score": 8,
+    "headline": "Sen. Warner to probe whether Nvidia chip smuggling to China was broader, via Megaspeed-linked units"
   }
 ]
