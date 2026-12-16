@@ -1,6 +1,6 @@
 # Market data pack: weekly
 Week of Mon 14 Dec 2026 (NY time)
-Generated Thu 17 Dec 2:48AM local (Australia/Sydney). Local times first, NY time in brackets.
+Generated Thu 17 Dec 3:49AM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
 - Tue 15 Dec 12:30AM (Mon 8:30AM ET) **CAD** CPI m/m | fcst -0.4% | prev 0.2%
@@ -33,9 +33,9 @@ USD orange folder (medium), for reference:
 ## Earnings (market cap >= $50 B)
 MAG7 = Magnificent 7. NQ = other Nasdaq-100 heavyweights. Others are any company worth $50B+.
 - Mon 14 Dec NY: **NQ** ORCL (time TBC, $328B)
-- Tue 15 Dec NY: HEI (time TBC, $51B), HEI.A (time TBC, $51B)
+- Tue 15 Dec NY: none
 - Wed 16 Dec NY: none
-- Thu 17 Dec NY: **NQ** MU (after close, $838B), ACN (before open, $157B), CTAS (before open, $88B), NKE (after close, $51B)
+- Thu 17 Dec NY: **NQ** MU (after close, $842B), ACN (before open, $153B), CTAS (before open, $86B), NKE (after close, $50B)
 - Fri 18 Dec NY: none
 - Coming up (next 9 weeks, Mag 7 only; may be estimated dates): MSFT Wed 27 Jan, META Wed 27 Jan, TSLA Wed 27 Jan, GOOG Wed 3 Feb, GOOGL Wed 3 Feb, AAPL Thu 4 Feb, AMZN Thu 4 Feb
 
