@@ -5745,3 +5745,6 @@
 2026-12-17 01:41:47 NEW 12 headlines
 2026-12-17 01:44:48 NEW 11 headlines
 2026-12-17 01:44:53 ALERT [8] Meta launches US teen safety changes following $18bn settlement | https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KanlVdUdESnhtWHNMOFpoZURWc0NtclR4VjNBT0dHc2hxVjk0WDJ2UXEyX3FLS3Q2NW1XTTNrWFprTFo4ZlhZampCc0tKd3Y0bFg1U3hLVVJadzg?oc=5 | pub=2026-12-16T13:31:55Z
+2026-12-17 01:47:47 NEW 16 headlines
+2026-12-17 01:50:48 NEW 11 headlines
+2026-12-17 01:50:54 ALERT [8] Nvidia gives Powell's duties to interim exec as she's on leave over Huang affair | https://www.bloomberg.com/news/articles/2026-12-16/nvidia-promotes-healthcare-executive-after-huang-affair-with-vp | pub=2026-12-16T14:38:14Z

@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T19:53:59",
-    "score": 8,
-    "headline": "Rubio and Vance diverge on Nvidia, Iran and 'America First' policy"
-  },
-  {
     "time": "2026-12-10T20:44:58",
     "score": 8,
     "headline": "Defense act containing chip export controls fails to advance in House vote"
@@ -248,5 +243,10 @@
     "time": "2026-12-16T14:44:53",
     "score": 8,
     "headline": "Meta launches US teen safety changes following $18bn settlement"
+  },
+  {
+    "time": "2026-12-16T14:50:54",
+    "score": 8,
+    "headline": "Nvidia gives Powell's duties to interim exec as she's on leave over Huang affair"
   }
 ]
