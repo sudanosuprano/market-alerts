@@ -40,5 +40,11 @@
     "verdict": "mixed",
     "src": "headlines",
     "t": "2026-12-15T13:38:35.0840963+00:00"
+  },
+  "1797404400|GBP": {
+    "text": "CPI 3.6% y/y vs 3.7% expected; unchanged from previous 3.6%",
+    "verdict": "cooler",
+    "src": "headlines",
+    "t": "2026-12-16T07:04:41.4451674+00:00"
   }
 }
