@@ -5645,3 +5645,5 @@
 2026-12-16 21:37:30 NEW 3 headlines
 2026-12-16 21:40:30 NEW 2 headlines
 2026-12-16 21:43:30 NEW 3 headlines
+2026-12-16 21:46:29 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-16 21:46:29 NEW 3 headlines
