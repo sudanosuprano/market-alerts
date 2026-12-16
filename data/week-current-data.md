@@ -1,6 +1,6 @@
 # Market data pack: weekly
 Week of Mon 14 Dec 2026 (NY time)
-Generated Wed 16 Dec 10:52PM local (Australia/Sydney). Local times first, NY time in brackets.
+Generated Thu 17 Dec 12:00AM local (Australia/Sydney). Local times first, NY time in brackets.
 
 ## Red folder (high impact) events
 - Tue 15 Dec 12:30AM (Mon 8:30AM ET) **CAD** CPI m/m | fcst -0.4% | prev 0.2%
@@ -33,7 +33,7 @@ USD orange folder (medium), for reference:
 ## Earnings (market cap >= $50 B)
 MAG7 = Magnificent 7. NQ = other Nasdaq-100 heavyweights. Others are any company worth $50B+.
 - Mon 14 Dec NY: **NQ** ORCL (time TBC, $298B)
-- Tue 15 Dec NY: BHP (time TBC, $181B), HEI (after close, $51B), HEI.A (after close, $51B)
+- Tue 15 Dec NY: HEI (time TBC, $51B), HEI.A (time TBC, $51B)
 - Wed 16 Dec NY: none
 - Thu 17 Dec NY: **NQ** MU (after close, $838B), ACN (before open, $157B), CTAS (before open, $88B), NKE (after close, $51B)
 - Fri 18 Dec NY: none

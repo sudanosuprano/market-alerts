@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T11:52:56.6046644+00:00",
+  "generated": "2026-12-16T13:00:18.2693021+00:00",
   "mode": "weekly",
   "title": "Week of Mon 14 Dec 2026 (NY time)",
   "days": [
@@ -310,18 +310,10 @@
     },
     {
       "day": "2026-12-15",
-      "symbol": "BHP",
-      "name": "BHP Group Limited",
-      "capB": 181.0,
-      "time": "TBC",
-      "tag": ""
-    },
-    {
-      "day": "2026-12-15",
       "symbol": "HEI",
       "name": "Heico Corporation",
       "capB": 51.0,
-      "time": "AMC",
+      "time": "TBC",
       "tag": ""
     },
     {
@@ -329,7 +321,7 @@
       "symbol": "HEI.A",
       "name": "Heico Corporation",
       "capB": 51.0,
-      "time": "AMC",
+      "time": "TBC",
       "tag": ""
     },
     {
