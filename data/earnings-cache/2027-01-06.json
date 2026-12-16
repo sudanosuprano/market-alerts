@@ -52,7 +52,7 @@
     "marketCap": "$5,624,298,000",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "",
-    "noOfEsts": "5"
+    "noOfEsts": "6"
   },
   {
     "lastYearRptDt": "1/07/2026",
@@ -68,7 +68,7 @@
   {
     "lastYearRptDt": "1/07/2026",
     "lastYearEPS": "$1.52",
-    "time": "time-not-supplied",
+    "time": "time-after-hours",
     "symbol": "AZZ",
     "name": "AZZ Inc.",
     "marketCap": "$3,700,550,140",
@@ -95,8 +95,8 @@
     "name": "Applied Digital Corporation",
     "marketCap": "$3,126,683,140",
     "fiscalQuarterEnding": "Nov/2026",
-    "epsForecast": "($0.44)",
-    "noOfEsts": "5"
+    "epsForecast": "($0.47)",
+    "noOfEsts": "6"
   },
   {
     "lastYearRptDt": "N/A",
@@ -107,7 +107,7 @@
     "marketCap": "$3,095,979,520",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "",
-    "noOfEsts": "5"
+    "noOfEsts": "6"
   },
   {
     "lastYearRptDt": "N/A",
@@ -118,7 +118,7 @@
     "marketCap": "$2,189,329,410",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "5"
+    "noOfEsts": "6"
   },
   {
     "lastYearRptDt": "12/17/2025",
@@ -173,7 +173,7 @@
     "marketCap": "$218,856,768",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "",
-    "noOfEsts": "5"
+    "noOfEsts": "6"
   },
   {
     "lastYearRptDt": "1/07/2026",
