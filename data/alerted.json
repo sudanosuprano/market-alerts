@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T18:48:02",
-    "score": 8,
-    "headline": "Huang apologizes for affair with suspected Chinese spy at House Intelligence hearing"
-  },
-  {
     "time": "2026-12-10T18:50:58",
     "score": 8,
     "headline": "Nvidia vows to control where its chips are used, keep ownership, after smuggling claims"
@@ -248,5 +243,10 @@
     "time": "2026-12-16T12:43:53",
     "score": 8,
     "headline": "Four states sue Alphabet, Anthropic, OpenAI, Meta, SpaceX over AI safety"
+  },
+  {
+    "time": "2026-12-16T13:04:55",
+    "score": 8,
+    "headline": "Senate grills Commerce Sec. Lutnick over Nvidia tomorrow; he may be pushed out"
   }
 ]
