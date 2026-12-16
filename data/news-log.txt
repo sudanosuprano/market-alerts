@@ -5748,3 +5748,11 @@
 2026-12-17 01:47:47 NEW 16 headlines
 2026-12-17 01:50:48 NEW 11 headlines
 2026-12-17 01:50:54 ALERT [8] Nvidia gives Powell's duties to interim exec as she's on leave over Huang affair | https://www.bloomberg.com/news/articles/2026-12-16/nvidia-promotes-healthcare-executive-after-huang-affair-with-vp | pub=2026-12-16T14:38:14Z
+2026-12-17 01:53:48 NEW 11 headlines
+2026-12-17 01:56:48 NEW 7 headlines
+2026-12-17 01:59:48 NEW 7 headlines
+2026-12-17 02:02:48 NEW 10 headlines
+2026-12-17 02:05:48 NEW 5 headlines
+2026-12-17 02:08:48 NEW 8 headlines
+2026-12-17 02:11:50 NEW 8 headlines
+2026-12-17 02:11:54 ALERT [9] PRICE: QQQ (NQ proxy) +0.79% in 15 min (635.88)
