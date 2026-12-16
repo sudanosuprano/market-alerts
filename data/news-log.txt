@@ -5697,3 +5697,20 @@
 2026-12-17 00:01:47 NEW 3 headlines
 2026-12-17 00:04:48 NEW 7 headlines
 2026-12-17 00:04:55 ALERT [8] Senate grills Commerce Sec. Lutnick over Nvidia tomorrow; he may be pushed out | https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories | pub=2026-12-16T13:00:00Z
+2026-12-17 00:07:47 NEW 6 headlines
+2026-12-17 00:10:47 NEW 6 headlines
+2026-12-17 00:13:47 NEW 6 headlines
+2026-12-17 00:16:48 NEW 10 headlines
+2026-12-17 00:19:47 NEW 8 headlines
+2026-12-17 00:22:48 NEW 7 headlines
+2026-12-17 00:25:47 NEW 7 headlines
+2026-12-17 00:26:48 NEW 6 headlines
+2026-12-17 00:27:48 NEW 7 headlines
+2026-12-17 00:28:47 NEW 7 headlines
+2026-12-17 00:29:48 NEW 6 headlines
+2026-12-17 00:30:48 NEW 6 headlines
+2026-12-17 00:31:48 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-17 00:31:48 NEW 5 headlines
+2026-12-17 00:32:47 NEW 8 headlines
+2026-12-17 00:33:48 NEW 7 headlines
+2026-12-17 00:33:54 NOTE [7] NYT: 'Another Jensen Huang Bombshell' (headline only, details not visible) | https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html | pub=2026-12-16T13:28:55Z
