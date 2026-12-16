@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T17:57:02",
-    "score": 8,
-    "headline": "Huang set for 3rd congressional appearance in 10 days; Warner seeks Senate Intel testimony"
-  },
-  {
     "time": "2026-12-10T17:59:59",
     "score": 8,
     "headline": "US November CPI falls 0.1% m/m, first decline since June; core CPI eases"
@@ -248,5 +243,10 @@
     "time": "2026-12-16T07:10:39",
     "score": 8,
     "headline": "Trump calls Nvidia CEO Huang a 'genius with a chip' but jabs 'maybe not with other things' at G20"
+  },
+  {
+    "time": "2026-12-16T07:13:41",
+    "score": 8,
+    "headline": "Trump tells Xi US is willing to export more AI chips to China, per Xinhua"
   }
 ]
