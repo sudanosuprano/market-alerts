@@ -5895,3 +5895,14 @@
 2026-12-17 07:57:08 NEW 10 headlines
 2026-12-17 08:00:08 NEW 8 headlines
 2026-12-17 08:00:17 NOTE [7] More US states sue OpenAI, Anthropic and other labs to halt frontier AI development | https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5 | pub=2026-12-16T19:53:43Z
+2026-12-17 08:03:18 NEW 6 headlines
+2026-12-17 08:06:08 NEW 7 headlines
+2026-12-17 08:09:07 NEW 9 headlines
+2026-12-17 08:12:07 NEW 8 headlines
+2026-12-17 08:15:09 NEW 7 headlines
+2026-12-17 08:18:08 NEW 10 headlines
+2026-12-17 08:21:07 NEW 7 headlines
+2026-12-17 08:24:07 NEW 6 headlines
+2026-12-17 08:27:06 NEW 10 headlines
+2026-12-17 08:30:07 NEW 11 headlines
+2026-12-17 08:30:15 NOTE [7] Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal (FT) | https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUFlT3oxZnJRS0lXc1pwdEcybm5kZ203a2ktODJTWWJzNzB1ZjlfQS1IM0ZVcngyeXdtN3dYdElOYl9zYkdEX1dLdnVDVE5McGJMSGx5OWNPQUVYZ25fZXYwS0Jlc2FuZ3VYZ1lSaW5QdjR3ZkJSQXJIbzAtN3NGWE8xVW4?oc=5 | pub=2026-12-16T19:06:40Z
