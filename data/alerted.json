@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T20:44:58",
-    "score": 8,
-    "headline": "Defense act containing chip export controls fails to advance in House vote"
-  },
-  {
     "time": "2026-12-10T22:08:59",
     "score": 8,
     "headline": "Huang back before House Intel panel in closed session; Nvidia files 10-Q"
@@ -248,5 +243,10 @@
     "time": "2026-12-16T14:50:54",
     "score": 8,
     "headline": "Nvidia gives Powell's duties to interim exec as she's on leave over Huang affair"
+  },
+  {
+    "time": "2026-12-16T17:03:14",
+    "score": 8,
+    "headline": "Google settles FTC privacy case: parents and schools can opt out of AI in Search"
   }
 ]

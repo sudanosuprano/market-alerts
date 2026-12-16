@@ -5795,3 +5795,5 @@
 2026-12-17 03:54:11 NEW 4 headlines
 2026-12-17 03:57:07 NEW 3 headlines
 2026-12-17 04:00:08 NEW 1 headlines
+2026-12-17 04:03:07 NEW 6 headlines
+2026-12-17 04:03:14 ALERT [8] Google settles FTC privacy case: parents and schools can opt out of AI in Search | https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal | pub=2026-12-16T16:49:54Z
