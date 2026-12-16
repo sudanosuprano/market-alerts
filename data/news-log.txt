@@ -5452,3 +5452,9 @@
 2026-12-16 11:45:15 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
 2026-12-16 11:45:15 NEW 2 headlines
 2026-12-16 11:48:15 NEW 3 headlines
+2026-12-16 11:51:15 NEW 3 headlines
+2026-12-16 11:54:16 NEW 1 headlines
+2026-12-16 11:57:15 NEW 2 headlines
+2026-12-16 12:00:15 NEW 2 headlines
+2026-12-16 12:03:16 NEW 3 headlines
+2026-12-16 12:03:23 ALERT [8] Amazon doubles down on moving NYC delivery ops over Mamdani-backed bill; weighs lawsuit | https://news.google.com/rss/articles/CBMi7wFBVV95cUxQV0xaTlVEYWZHMjN5ZnpkRWZKekU4d0FuZzBLSUFuOWRnbm1Bb0ZRT0FTSVNsUmpVQXZGSDVFam1ZYWQxOFB5LTItVVBPNkZ6b21OODRyTk9rQmFRMm43eXhvT21rX0xnMmh2RGl4SGNkNjZSbXBHRWNLaERyQ3hJU2RNUVBDeFhkRjF5UFJETW0zejZiak5rdTdDcVFILWpHb0ozSlZZX244TlZRUjNvWVFsOHZNRkFlUlNSd3c3UmRRUjdDMmduOGVBR3lWakt1alNHOFBvODdWdTRqUHZEWkJaU2dkZmE0aGlrZ2g4bw?oc=5 | pub=2026-12-15T22:17:57Z
