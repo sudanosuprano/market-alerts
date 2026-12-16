@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T12:15:49",
-    "score": 8,
-    "headline": "Republicans split over Nvidia CEO Jensen Huang on national security and economic concerns"
-  },
-  {
     "time": "2026-12-10T13:24:42",
     "score": 8,
     "headline": "China vows countermeasures if US Congress passes tighter chip and AI export curbs"
@@ -248,5 +243,10 @@
     "time": "2026-12-16T01:21:22",
     "score": 8,
     "headline": "Trump: Huang 'ten years ahead' of rivals; mistreating him could push him to China"
+  },
+  {
+    "time": "2026-12-16T01:30:21",
+    "score": 8,
+    "headline": "Trump says he raised Huang allegations with Xi, blames the row for hurting the US economy"
   }
 ]

@@ -5466,3 +5466,7 @@
 2026-12-16 12:21:16 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
 2026-12-16 12:21:16 NEW 5 headlines
 2026-12-16 12:21:22 ALERT [8] Trump: Huang 'ten years ahead' of rivals; mistreating him could push him to China | https://www.bloomberg.com/news/articles/2026-12-16/trump-warns-against-pushing-jensen-huang-s-chip-genius-to-china | pub=2026-12-16T01:09:32Z
+2026-12-16 12:24:16 NEW 1 headlines
+2026-12-16 12:27:16 NEW 2 headlines
+2026-12-16 12:30:16 NEW 2 headlines
+2026-12-16 12:30:21 ALERT [8] Trump says he raised Huang allegations with Xi, blames the row for hurting the US economy | https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html | pub=2026-12-16T01:14:13Z
