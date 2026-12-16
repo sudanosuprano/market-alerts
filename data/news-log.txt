@@ -5731,3 +5731,10 @@
 2026-12-17 01:05:48 NEW 8 headlines
 2026-12-17 01:08:46 NEW 7 headlines
 2026-12-17 01:08:54 ALERT [8] Trump: 'I don't want to preside over a depression' while defending Nvidia CEO Huang | https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkgzMDYwMTRQOHIwS2hMdzRkeVFSRVhpeGZJMVN6dWFTakZNU0RLckc0dlRHV05kMF9YVXB3eFJ4dmpqVVlqNF95Y3QyUE45S3lLOWw4TnNjOFRTd1JXajgwbTJETnNYU05FNzZtTzlkOEJfQVRYRXBndDNJV21QRmpfM2VuMDJSR0pvaWxXa3J3ZzVpaEROYTA4anFTNzBOZWFyeTgxbXpyTnFpN2JPbUJWOWU0ZC16eThzcEhGNTNYNERqVDg4NUtn?oc=5 | pub=2026-12-16T11:50:24Z
+2026-12-17 01:11:47 NEW 8 headlines
+2026-12-17 01:14:46 NEW 7 headlines
+2026-12-17 01:17:46 NEW 8 headlines
+2026-12-17 01:20:46 NEW 8 headlines
+2026-12-17 01:23:46 NEW 5 headlines
+2026-12-17 01:26:47 NEW 6 headlines
+2026-12-17 01:26:52 NOTE [7] Families of sailors killed in Strait of Hormuz struggle to bring remains home | https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html | pub=2026-12-16T11:42:17Z
