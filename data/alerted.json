@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T14:38:46",
-    "score": 8,
-    "headline": "Sticky CPI report: Dow falls 500+ points, tech leads declines"
-  },
-  {
     "time": "2026-12-10T17:23:45",
     "score": 8,
     "headline": "Congress tries to squeeze chip export controls into year-end spending logjam"
@@ -248,5 +243,10 @@
     "time": "2026-12-16T03:57:21",
     "score": 8,
     "headline": "NY Attorney General opens probe into Nvidia over Huang's affairs and Megaspeed dealings"
+  },
+  {
+    "time": "2026-12-16T04:57:21",
+    "score": 8,
+    "headline": "China's state media says Trump vowed to 'cooperate' on chips at Xi dinner"
   }
 ]
