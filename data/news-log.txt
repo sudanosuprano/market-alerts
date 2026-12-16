@@ -5719,3 +5719,12 @@
 2026-12-17 00:36:48 NEW 7 headlines
 2026-12-17 00:37:47 NEW 6 headlines
 2026-12-17 00:38:47 NEW 7 headlines
+2026-12-17 00:41:47 NEW 6 headlines
+2026-12-17 00:44:47 NEW 7 headlines
+2026-12-17 00:47:47 NEW 11 headlines
+2026-12-17 00:50:46 NEW 7 headlines
+2026-12-17 00:53:46 NEW 11 headlines
+2026-12-17 00:56:46 NEW 8 headlines
+2026-12-17 00:59:46 NEW 6 headlines
+2026-12-17 01:02:46 NEW 9 headlines
+2026-12-17 01:02:56 NOTE [7] November retail sales rose sharply as gasoline prices plunged, boosting holiday shopping | https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories | pub=2026-12-16T13:46:00Z
