@@ -5756,3 +5756,15 @@
 2026-12-17 02:08:48 NEW 8 headlines
 2026-12-17 02:11:50 NEW 8 headlines
 2026-12-17 02:11:54 ALERT [9] PRICE: QQQ (NQ proxy) +0.79% in 15 min (635.88)
+2026-12-17 02:14:48 NEW 13 headlines
+2026-12-17 02:17:49 NEW 8 headlines
+2026-12-17 02:20:47 NEW 8 headlines
+2026-12-17 02:23:47 NEW 9 headlines
+2026-12-17 02:26:47 NEW 9 headlines
+2026-12-17 02:29:46 NEW 7 headlines
+2026-12-17 02:32:46 NEW 12 headlines
+2026-12-17 02:35:47 NEW 8 headlines
+2026-12-17 02:38:47 NEW 8 headlines
+2026-12-17 02:41:47 NEW 6 headlines
+2026-12-17 02:44:46 NEW 8 headlines
+2026-12-17 02:44:51 NOTE [7] ECB, BoE and BoJ all expected to raise rates this week in a synchronized move | https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories | pub=2026-12-16T15:41:00Z
