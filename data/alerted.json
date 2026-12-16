@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T17:23:45",
-    "score": 8,
-    "headline": "Congress tries to squeeze chip export controls into year-end spending logjam"
-  },
-  {
     "time": "2026-12-10T17:57:02",
     "score": 8,
     "headline": "Huang set for 3rd congressional appearance in 10 days; Warner seeks Senate Intel testimony"
@@ -248,5 +243,10 @@
     "time": "2026-12-16T04:57:21",
     "score": 8,
     "headline": "China's state media says Trump vowed to 'cooperate' on chips at Xi dinner"
+  },
+  {
+    "time": "2026-12-16T07:10:39",
+    "score": 8,
+    "headline": "Trump calls Nvidia CEO Huang a 'genius with a chip' but jabs 'maybe not with other things' at G20"
   }
 ]

@@ -5567,3 +5567,6 @@
 2026-12-16 18:02:35 NEW 1 headlines
 2026-12-16 18:03:36 NEW 1 headlines
 2026-12-16 18:04:35 NEW 2 headlines
+2026-12-16 18:07:35 NEW 1 headlines
+2026-12-16 18:10:35 NEW 2 headlines
+2026-12-16 18:10:39 ALERT [8] Trump calls Nvidia CEO Huang a 'genius with a chip' but jabs 'maybe not with other things' at G20 | https://www.bloomberg.com/news/videos/2026-12-16/trump-calls-huang-unique-and-a-genius-with-a-chip-video | pub=2026-12-16T07:06:31Z
