@@ -46,5 +46,11 @@
     "verdict": "cooler",
     "src": "headlines",
     "t": "2026-12-16T07:04:41.4451674+00:00"
+  },
+  "1797427800|USD": {
+    "text": "Retail sales little changed in Nov vs 0.0% forecast; core not in headlines",
+    "verdict": "in line",
+    "src": "headlines",
+    "t": "2026-12-16T13:38:57.0514862+00:00"
   }
 }

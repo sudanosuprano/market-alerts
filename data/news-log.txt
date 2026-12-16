@@ -5714,3 +5714,8 @@
 2026-12-17 00:32:47 NEW 8 headlines
 2026-12-17 00:33:48 NEW 7 headlines
 2026-12-17 00:33:54 NOTE [7] NYT: 'Another Jensen Huang Bombshell' (headline only, details not visible) | https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html | pub=2026-12-16T13:28:55Z
+2026-12-17 00:34:48 NEW 8 headlines
+2026-12-17 00:35:49 NEW 6 headlines
+2026-12-17 00:36:48 NEW 7 headlines
+2026-12-17 00:37:47 NEW 6 headlines
+2026-12-17 00:38:47 NEW 7 headlines
