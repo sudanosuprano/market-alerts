@@ -5875,3 +5875,6 @@
 2026-12-17 07:12:08 NEW 7 headlines
 2026-12-17 07:15:08 NEW 10 headlines
 2026-12-17 07:15:15 NOTE [7] Bank stocks' record losing streak plunges the sector into a bear market | https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWNUbGI0YzB2WVJDdjA0VEYtVm9zU3BlRnRXUUlUMzVfOU5hWjRjc3B5SG5tV0xmd3F1WnVGUE5ZaGtTX2wzbUtKdExBMGRabkhyMlBral9QQ2hTYWNTRVZMbzVCUUsxN01FdktFWGVrcUFfUzlRMkVLcTBid2dveVVkb3owUnBCU0c4cXNfLWpjdGVGd3BLOFo1dWXSAaIBQVVfeXFMUGlmV1NaMGN4dTljWS13TjVMMWhwNnBVQ1k5bmI4ZXJSWm9nRGxHSFVPRG83YXFySEhIYkJzOWNKcDcwWnZGZ0RPalVMREhhQ3RmY2dGQkV3QkRydWttXzBYMWRuek9pQmFmREtHZzNQYjZMV2NfWlJTd0dzNGM1bGpoM2pscGU2VVVWbjBmS01ZemZNUjhUQWR4d1hHWkdxMUZB?oc=5 | pub=2026-12-16T17:23:58Z
+2026-12-17 07:18:09 NEW 7 headlines
+2026-12-17 07:21:09 NEW 7 headlines
+2026-12-17 07:21:13 NOTE [7] Bessent says Fed looks backward and its rate-hike concerns are hitting stocks | https://www.bloomberg.com/news/articles/2026-12-16/bessent-says-fed-looking-backwards-signals-it-s-hitting-stocks | pub=2026-12-16T20:16:47Z
