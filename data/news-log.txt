@@ -5911,3 +5911,17 @@
 2026-12-17 08:36:06 NEW 5 headlines
 2026-12-17 08:39:06 NEW 8 headlines
 2026-12-17 08:39:13 NOTE [7] Nvidia turmoil deepens as AI stocks rebound; Anthropic revives the AI trade | https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-open-interest-12-16-2026-video | pub=2026-12-16T19:38:18Z
+2026-12-17 08:42:05 NEW 10 headlines
+2026-12-17 08:43:06 NEW 9 headlines
+2026-12-17 08:44:06 NEW 10 headlines
+2026-12-17 08:45:06 NEW 9 headlines
+2026-12-17 08:46:07 NEW 8 headlines
+2026-12-17 08:47:07 NEW 8 headlines
+2026-12-17 08:48:07 NEW 9 headlines
+2026-12-17 08:49:07 NEW 9 headlines
+2026-12-17 08:50:09 NEW 9 headlines
+2026-12-17 08:51:06 NEW 9 headlines
+2026-12-17 08:52:08 NEW 10 headlines
+2026-12-17 08:53:06 NEW 8 headlines
+2026-12-17 08:54:07 NEW 7 headlines
+2026-12-17 08:55:06 NEW 8 headlines

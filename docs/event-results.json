@@ -52,5 +52,11 @@
     "verdict": "in line",
     "src": "headlines",
     "t": "2026-12-16T13:38:57.0514862+00:00"
+  },
+  "1797457500|NZD": {
+    "text": "GDP q/q below 0.5% forecast; exact figure not in headlines",
+    "verdict": "miss",
+    "src": "headlines",
+    "t": "2026-12-16T21:55:15.2790703+00:00"
   }
 }
