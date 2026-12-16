@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T13:24:42",
-    "score": 8,
-    "headline": "China vows countermeasures if US Congress passes tighter chip and AI export curbs"
-  },
-  {
     "time": "2026-12-10T14:38:46",
     "score": 8,
     "headline": "Sticky CPI report: Dow falls 500+ points, tech leads declines"
@@ -248,5 +243,10 @@
     "time": "2026-12-16T01:30:21",
     "score": 8,
     "headline": "Trump says he raised Huang allegations with Xi, blames the row for hurting the US economy"
+  },
+  {
+    "time": "2026-12-16T03:57:21",
+    "score": 8,
+    "headline": "NY Attorney General opens probe into Nvidia over Huang's affairs and Megaspeed dealings"
   }
 ]
