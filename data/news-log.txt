@@ -5804,3 +5804,11 @@
 2026-12-17 04:15:07 NEW 6 headlines
 2026-12-17 04:15:16 NOTE [7] Fed vice-chair Bowman warns AI boom threatens financial stability; equities could tumble | https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1 | pub=2026-12-16T16:29:09Z
 2026-12-17 04:15:16 ALERT [8] OIL: Iran steps up attacks on tankers around Hormuz; heaviest week since war began | https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1 | pub=2026-12-16T16:36:33Z
+2026-12-17 04:18:07 NEW 6 headlines
+2026-12-17 04:21:06 NEW 5 headlines
+2026-12-17 04:24:06 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-17 04:24:06 NEW 1 headlines
+2026-12-17 04:27:06 NEW 4 headlines
+2026-12-17 04:33:07 NEW 3 headlines
+2026-12-17 04:36:06 NEW 2 headlines
+2026-12-17 04:36:15 ALERT [8] WaPo: Commerce fast-tracked Nvidia licenses while delaying other firms' applications | https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXdGcmRKNHFIcjFaUUxTdHFtOG03WEdzV1cyeElRWGw3YXhzMzMwZmtJRExVSWxDVGRhTlJ0dnhjclVKUmU0QXNSUjFkS2JvaTRKeVB3ZG93VXBHMVY2LUFJbXAyQ2lERnY2VHhBYjh3eThxaDZvZ1oyckxBVGhEZjhXb3VUc29XUXNDblF1WkJpTXlHbmJ3bGViTEJLWHp3dEhBeEUyYzE5WVU2SExRYWV3X1pEaGxG?oc=5 | pub=2026-12-16T16:18:36Z
