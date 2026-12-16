@@ -5878,3 +5878,10 @@
 2026-12-17 07:18:09 NEW 7 headlines
 2026-12-17 07:21:09 NEW 7 headlines
 2026-12-17 07:21:13 NOTE [7] Bessent says Fed looks backward and its rate-hike concerns are hitting stocks | https://www.bloomberg.com/news/articles/2026-12-16/bessent-says-fed-looking-backwards-signals-it-s-hitting-stocks | pub=2026-12-16T20:16:47Z
+2026-12-17 07:24:09 NEW 7 headlines
+2026-12-17 07:27:09 NEW 9 headlines
+2026-12-17 07:30:08 NEW 9 headlines
+2026-12-17 07:33:09 NEW 9 headlines
+2026-12-17 07:36:09 NEW 9 headlines
+2026-12-17 07:39:09 NEW 8 headlines
+2026-12-17 07:39:17 NOTE [7] Nvidia faces fresh turmoil as AI stocks rebound on Anthropic news | https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-open-interest-12-16-2026-video | pub=2026-12-16T19:38:18Z
