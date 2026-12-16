@@ -5728,3 +5728,6 @@
 2026-12-17 00:59:46 NEW 6 headlines
 2026-12-17 01:02:46 NEW 9 headlines
 2026-12-17 01:02:56 NOTE [7] November retail sales rose sharply as gasoline prices plunged, boosting holiday shopping | https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories | pub=2026-12-16T13:46:00Z
+2026-12-17 01:05:48 NEW 8 headlines
+2026-12-17 01:08:46 NEW 7 headlines
+2026-12-17 01:08:54 ALERT [8] Trump: 'I don't want to preside over a depression' while defending Nvidia CEO Huang | https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkgzMDYwMTRQOHIwS2hMdzRkeVFSRVhpeGZJMVN6dWFTakZNU0RLckc0dlRHV05kMF9YVXB3eFJ4dmpqVVlqNF95Y3QyUE45S3lLOWw4TnNjOFRTd1JXajgwbTJETnNYU05FNzZtTzlkOEJfQVRYRXBndDNJV21QRmpfM2VuMDJSR0pvaWxXa3J3ZzVpaEROYTA4anFTNzBOZWFyeTgxbXpyTnFpN2JPbUJWOWU0ZC16eThzcEhGNTNYNERqVDg4NUtn?oc=5 | pub=2026-12-16T11:50:24Z

@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T18:50:58",
-    "score": 8,
-    "headline": "Nvidia vows to control where its chips are used, keep ownership, after smuggling claims"
-  },
-  {
     "time": "2026-12-10T19:48:00",
     "score": 8,
     "headline": "Huang lays out sweeping export controls in statement to House Intelligence Committee"
@@ -248,5 +243,10 @@
     "time": "2026-12-16T13:04:55",
     "score": 8,
     "headline": "Senate grills Commerce Sec. Lutnick over Nvidia tomorrow; he may be pushed out"
+  },
+  {
+    "time": "2026-12-16T14:08:54",
+    "score": 8,
+    "headline": "Trump: 'I don't want to preside over a depression' while defending Nvidia CEO Huang"
   }
 ]
