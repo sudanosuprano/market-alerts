@@ -5906,3 +5906,8 @@
 2026-12-17 08:27:06 NEW 10 headlines
 2026-12-17 08:30:07 NEW 11 headlines
 2026-12-17 08:30:15 NOTE [7] Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal (FT) | https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUFlT3oxZnJRS0lXc1pwdEcybm5kZ203a2ktODJTWWJzNzB1ZjlfQS1IM0ZVcngyeXdtN3dYdElOYl9zYkdEX1dLdnVDVE5McGJMSGx5OWNPQUVYZ25fZXYwS0Jlc2FuZ3VYZ1lSaW5QdjR3ZkJSQXJIbzAtN3NGWE8xVW4?oc=5 | pub=2026-12-16T19:06:40Z
+2026-12-17 08:33:06 NEW 6 headlines
+2026-12-17 08:36:06 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-17 08:36:06 NEW 5 headlines
+2026-12-17 08:39:06 NEW 8 headlines
+2026-12-17 08:39:13 NOTE [7] Nvidia turmoil deepens as AI stocks rebound; Anthropic revives the AI trade | https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-open-interest-12-16-2026-video | pub=2026-12-16T19:38:18Z
