@@ -5612,3 +5612,14 @@
 2026-12-16 20:01:30 NEW 2 headlines
 2026-12-16 20:04:33 NEW 3 headlines
 2026-12-16 20:04:39 NOTE [7] Nvidia down half from peak as Huang scrutiny deepens; fresh cyberattacks hit global firms | https://www.bloomberg.com/news/videos/2026-12-16/horizons-middle-east-africa-12-16-2026-video | pub=2026-12-16T08:08:49Z
+2026-12-16 20:07:30 NEW 3 headlines
+2026-12-16 20:10:30 NEW 3 headlines
+2026-12-16 20:13:30 NEW 2 headlines
+2026-12-16 20:16:30 NEW 4 headlines
+2026-12-16 20:19:30 NEW 2 headlines
+2026-12-16 20:22:29 NEW 2 headlines
+2026-12-16 20:25:30 NEW 3 headlines
+2026-12-16 20:28:31 NEW 3 headlines
+2026-12-16 20:31:30 NEW 2 headlines
+2026-12-16 20:34:30 NEW 2 headlines
+2026-12-16 20:37:29 NEW 3 headlines
