@@ -5885,3 +5885,10 @@
 2026-12-17 07:36:09 NEW 9 headlines
 2026-12-17 07:39:09 NEW 8 headlines
 2026-12-17 07:39:17 NOTE [7] Nvidia faces fresh turmoil as AI stocks rebound on Anthropic news | https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-open-interest-12-16-2026-video | pub=2026-12-16T19:38:18Z
+2026-12-17 07:42:08 NEW 10 headlines
+2026-12-17 07:45:08 NEW 9 headlines
+2026-12-17 07:48:08 NEW 7 headlines
+2026-12-17 07:51:08 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-17 07:51:08 NEW 8 headlines
+2026-12-17 07:54:09 NEW 10 headlines
+2026-12-17 07:54:17 NOTE [7] More US states sue AI labs (OpenAI, Anthropic, others) to halt frontier AI development | https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5 | pub=2026-12-16T19:45:36Z
