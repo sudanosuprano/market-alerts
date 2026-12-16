@@ -5572,3 +5572,15 @@
 2026-12-16 18:10:39 ALERT [8] Trump calls Nvidia CEO Huang a 'genius with a chip' but jabs 'maybe not with other things' at G20 | https://www.bloomberg.com/news/videos/2026-12-16/trump-calls-huang-unique-and-a-genius-with-a-chip-video | pub=2026-12-16T07:06:31Z
 2026-12-16 18:13:34 NEW 4 headlines
 2026-12-16 18:13:41 ALERT [8] Trump tells Xi US is willing to export more AI chips to China, per Xinhua | https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html | pub=2026-12-16T07:10:07Z
+2026-12-16 18:16:34 NEW 1 headlines
+2026-12-16 18:19:34 NEW 1 headlines
+2026-12-16 18:22:34 NEW 2 headlines
+2026-12-16 18:25:34 NEW 1 headlines
+2026-12-16 18:28:34 NEW 3 headlines
+2026-12-16 18:31:34 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-16 18:31:34 NEW 1 headlines
+2026-12-16 18:34:33 NEW 3 headlines
+2026-12-16 18:37:34 NEW 1 headlines
+2026-12-16 18:40:33 NEW 3 headlines
+2026-12-16 18:43:32 NEW 2 headlines
+2026-12-16 18:46:32 NEW 2 headlines
