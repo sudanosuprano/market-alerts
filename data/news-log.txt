@@ -5687,3 +5687,5 @@
 2026-12-16 23:37:46 NEW 2 headlines
 2026-12-16 23:40:46 NEW 4 headlines
 2026-12-16 23:40:54 ALERT [8] Four states sue Anthropic, OpenAI, Meta, SpaceX over AI safety; seek mandatory oversight | https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html | pub=2026-12-16T12:39:26Z
+2026-12-16 23:43:46 NEW 3 headlines
+2026-12-16 23:43:53 ALERT [8] Four states sue Alphabet, Anthropic, OpenAI, Meta, SpaceX over AI safety | https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html | pub=2026-12-16T12:42:00Z
