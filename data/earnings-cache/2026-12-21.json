@@ -5,10 +5,65 @@
     "time": "time-not-supplied",
     "symbol": "VALU",
     "name": "Value Line, Inc.",
-    "marketCap": "$361,210,784",
+    "marketCap": "$353,236,000",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "$0.35",
+    "time": "time-not-supplied",
+    "symbol": "HTT",
+    "name": "High Templar Tech Limited",
+    "marketCap": "$220,502,576",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "N/A",
+    "time": "time-not-supplied",
+    "symbol": "AIV",
+    "name": "Apartment Investment and Management Company",
+    "marketCap": "$179,421,616",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "11/24/2025",
+    "lastYearEPS": "($0.10)",
+    "time": "time-not-supplied",
+    "symbol": "LOT",
+    "name": "Lotus Technology Inc.",
+    "marketCap": "$147,680,672",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "N/A"
+  },
+  {
+    "lastYearRptDt": "11/24/2025",
+    "lastYearEPS": "$1.32",
+    "time": "time-not-supplied",
+    "symbol": "GDEV",
+    "name": "GDEV Inc.",
+    "marketCap": "$119,793,224",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "$1.33",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "11/10/2025",
+    "lastYearEPS": "$0.03",
+    "time": "time-not-supplied",
+    "symbol": "CBAT",
+    "name": "CBAK Energy Technology Limited",
+    "marketCap": "$77,565,104",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "N/A"
   },
   {
     "lastYearRptDt": "1/14/2026",
@@ -16,10 +71,21 @@
     "time": "time-after-hours",
     "symbol": "RFIL",
     "name": "RF Industries, Ltd.",
-    "marketCap": "$77,127,584",
+    "marketCap": "$77,344,536",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.18",
     "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "$0.05",
+    "time": "time-not-supplied",
+    "symbol": "CURR",
+    "name": "Currenc Group Inc.",
+    "marketCap": "$70,737,584",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "2"
   },
   {
     "lastYearRptDt": "N/A",
@@ -27,7 +93,7 @@
     "time": "time-not-supplied",
     "symbol": "IHT",
     "name": "InnSuites Hospitality Trust",
-    "marketCap": "$9,653,129",
+    "marketCap": "$9,609,354",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -38,20 +104,9 @@
     "time": "time-not-supplied",
     "symbol": "HSCS",
     "name": "HeartSciences Inc.",
-    "marketCap": "$7,935,927",
+    "marketCap": "$7,539,130",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "($0.74)",
-    "noOfEsts": "2"
-  },
-  {
-    "lastYearRptDt": "N/A",
-    "lastYearEPS": "($0.44)",
-    "time": "time-not-supplied",
-    "symbol": "NCPL",
-    "name": "Netcapital Inc.",
-    "marketCap": "$5,159,254",
-    "fiscalQuarterEnding": "Oct/2026",
-    "epsForecast": "",
     "noOfEsts": "2"
   },
   {
@@ -60,7 +115,51 @@
     "time": "time-not-supplied",
     "symbol": "INHD",
     "name": "Inno Holdings Inc.",
-    "marketCap": "$4,905,238",
+    "marketCap": "$4,625,826",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "($0.44)",
+    "time": "time-not-supplied",
+    "symbol": "NCPL",
+    "name": "Netcapital Inc.",
+    "marketCap": "$4,325,109",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "$40",
+    "time": "time-not-supplied",
+    "symbol": "GDC",
+    "name": "GD Culture Group Limited",
+    "marketCap": "$2,497,500",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "12/15/2025",
+    "lastYearEPS": "($11.89)",
+    "time": "time-not-supplied",
+    "symbol": "OPTT",
+    "name": "Ocean Power Technologies, Inc.",
+    "marketCap": "$1,352,835",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "",
+    "noOfEsts": "N/A"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "$1",
+    "time": "time-not-supplied",
+    "symbol": "IPST",
+    "name": "IP Strategy Holdings, Inc.",
+    "marketCap": "$1,190,140",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
