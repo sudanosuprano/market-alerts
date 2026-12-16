@@ -5931,3 +5931,11 @@
 2026-12-17 09:07:07 NEW 8 headlines
 2026-12-17 09:07:14 NOTE [7] Nvidia drops 3.1% to $123.62, lowest close since May 2025 | https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html | pub=2026-12-16T22:00:23Z
 2026-12-17 09:10:06 NEW 7 headlines
+2026-12-17 09:13:33 NEW 8 headlines
+2026-12-17 09:19:33 NEW 4 headlines
+2026-12-17 09:22:33 NEW 2 headlines
+2026-12-17 09:25:32 NEW 4 headlines
+2026-12-17 09:28:33 NEW 3 headlines
+2026-12-17 09:31:33 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-17 09:31:33 NEW 3 headlines
+2026-12-17 09:31:39 ALERT [8] Google agrees to record $1 billion settlement over AI for kids | https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_markets_main | pub=2026-12-16T22:28:00Z
