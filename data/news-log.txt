@@ -5432,3 +5432,11 @@
 2026-12-16 10:48:14 NEW 1 headlines
 2026-12-16 10:51:14 NEW 4 headlines
 2026-12-16 10:54:14 NEW 1 headlines
+2026-12-16 10:57:14 NEW 2 headlines
+2026-12-16 11:00:14 NEW 3 headlines
+2026-12-16 11:03:14 NEW 2 headlines
+2026-12-16 11:06:15 NEW 2 headlines
+2026-12-16 11:09:15 NEW 4 headlines
+2026-12-16 11:12:15 NEW 2 headlines
+2026-12-16 11:15:16 NEW 5 headlines
+2026-12-16 11:15:20 ALERT [8] NYT: Huang admitted sex with more foreign women, prompting security concerns | https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html | pub=2026-12-16T00:12:23Z
