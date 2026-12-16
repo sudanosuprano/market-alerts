@@ -5679,3 +5679,11 @@
 2026-12-16 23:16:45 NEW 4 headlines
 2026-12-16 23:19:45 NEW 3 headlines
 2026-12-16 23:22:45 NEW 3 headlines
+2026-12-16 23:25:45 NEW 5 headlines
+2026-12-16 23:28:45 NEW 3 headlines
+2026-12-16 23:31:46 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-16 23:31:46 NEW 4 headlines
+2026-12-16 23:34:46 NEW 4 headlines
+2026-12-16 23:37:46 NEW 2 headlines
+2026-12-16 23:40:46 NEW 4 headlines
+2026-12-16 23:40:54 ALERT [8] Four states sue Anthropic, OpenAI, Meta, SpaceX over AI safety; seek mandatory oversight | https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html | pub=2026-12-16T12:39:26Z
