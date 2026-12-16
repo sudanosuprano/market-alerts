@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T22:12:00",
-    "score": 8,
-    "headline": "Nvidia 10-Q: SEC, DOJ, Commerce investigating Megaspeed and other matters; stock falls"
-  },
-  {
     "time": "2026-12-10T22:20:58",
     "score": 8,
     "headline": "Republicans unhappy with Huang's answers after closed-door House Intelligence meeting"
@@ -248,5 +243,10 @@
     "time": "2026-12-16T17:06:12",
     "score": 8,
     "headline": "$200M of Nvidia chips found in stolen tractor-trailers in California"
+  },
+  {
+    "time": "2026-12-16T17:15:16",
+    "score": 8,
+    "headline": "OIL: Iran steps up attacks on tankers around Hormuz; heaviest week since war began"
   }
 ]

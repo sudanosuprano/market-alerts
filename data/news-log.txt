@@ -5799,3 +5799,8 @@
 2026-12-17 04:03:14 ALERT [8] Google settles FTC privacy case: parents and schools can opt out of AI in Search | https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal | pub=2026-12-16T16:49:54Z
 2026-12-17 04:06:06 NEW 4 headlines
 2026-12-17 04:06:12 ALERT [8] $200M of Nvidia chips found in stolen tractor-trailers in California | https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html | pub=2026-12-16T16:57:30Z
+2026-12-17 04:09:06 NEW 4 headlines
+2026-12-17 04:12:07 NEW 1 headlines
+2026-12-17 04:15:07 NEW 6 headlines
+2026-12-17 04:15:16 NOTE [7] Fed vice-chair Bowman warns AI boom threatens financial stability; equities could tumble | https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1 | pub=2026-12-16T16:29:09Z
+2026-12-17 04:15:16 ALERT [8] OIL: Iran steps up attacks on tankers around Hormuz; heaviest week since war began | https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1 | pub=2026-12-16T16:36:33Z
