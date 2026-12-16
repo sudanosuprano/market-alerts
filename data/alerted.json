@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T22:08:59",
-    "score": 8,
-    "headline": "Huang back before House Intel panel in closed session; Nvidia files 10-Q"
-  },
-  {
     "time": "2026-12-10T22:12:00",
     "score": 8,
     "headline": "Nvidia 10-Q: SEC, DOJ, Commerce investigating Megaspeed and other matters; stock falls"
@@ -248,5 +243,10 @@
     "time": "2026-12-16T17:03:14",
     "score": 8,
     "headline": "Google settles FTC privacy case: parents and schools can opt out of AI in Search"
+  },
+  {
+    "time": "2026-12-16T17:06:12",
+    "score": 8,
+    "headline": "$200M of Nvidia chips found in stolen tractor-trailers in California"
   }
 ]
