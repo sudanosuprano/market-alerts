@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T23:02:58",
-    "score": 8,
-    "headline": "House passes measure to limit Trump's power to continue war with Iran"
-  },
-  {
     "time": "2026-12-10T23:15:05",
     "score": 8,
     "headline": "Nvidia CEO vows tighter chip security as lawmakers blast safeguard weaknesses"
@@ -248,5 +243,10 @@
     "time": "2026-12-16T17:36:15",
     "score": 8,
     "headline": "WaPo: Commerce fast-tracked Nvidia licenses while delaying other firms' applications"
+  },
+  {
+    "time": "2026-12-16T18:27:12",
+    "score": 8,
+    "headline": "Fed Gov. Bowman warns AI investment risks could trigger a stock correction; says watch impact of 50bp of tightening"
   }
 ]

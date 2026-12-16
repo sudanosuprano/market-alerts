@@ -5824,3 +5824,10 @@
 2026-12-17 05:03:08 NEW 3 headlines
 2026-12-17 05:06:07 NEW 4 headlines
 2026-12-17 05:09:07 NEW 2 headlines
+2026-12-17 05:12:08 NEW 1 headlines
+2026-12-17 05:15:08 NEW 2 headlines
+2026-12-17 05:18:08 NEW 5 headlines
+2026-12-17 05:21:08 NEW 5 headlines
+2026-12-17 05:24:08 NEW 4 headlines
+2026-12-17 05:27:08 NEW 6 headlines
+2026-12-17 05:27:12 ALERT [8] Fed Gov. Bowman warns AI investment risks could trigger a stock correction; says watch impact of 50bp of tightening | https://news.google.com/rss/articles/CBMinAFBVV95cUxPVXpLTzEzQ2NCcFc0VXVkNV9mUlpzcE9GeU40bFBTUDlNWnFwNkVPZG1wVmx3OGo3b2ctbW9FVkFIZmJPZGxLSjB4a19KVi1Ea3B3alFoelJCS0ljOHRtR0c1U2tCa3RsLTJxWEdIc09rdDdKMFBaR3Azb0N6b2VQZC1SX3JnYlB5dndKQmpSZll1M2Q0dWE4aUtFbUQ?oc=5 | pub=2026-12-16T15:49:23Z
