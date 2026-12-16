@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-11T07:44:27",
-    "score": 8,
-    "headline": "Trump says US will extend China trade truce before Xi G20 meeting next week"
-  },
-  {
     "time": "2026-12-11T12:44:48",
     "score": 8,
     "headline": "OIL: Brent tumbles 5%+ to four-month low on Iran peace hopes after Netanyahu ouster"
@@ -248,5 +243,10 @@
     "time": "2026-12-16T22:31:39",
     "score": 8,
     "headline": "Google agrees to record $1 billion settlement over AI for kids"
+  },
+  {
+    "time": "2026-12-16T23:49:41",
+    "score": 8,
+    "headline": "State Dept cable cites 'systemic, industrial-scale' diversion of Nvidia chips to China"
   }
 ]

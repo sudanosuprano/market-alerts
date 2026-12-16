@@ -5962,3 +5962,8 @@
 2026-12-17 10:31:32 NEW 5 headlines
 2026-12-17 10:34:32 NEW 4 headlines
 2026-12-17 10:37:32 NEW 3 headlines
+2026-12-17 10:40:32 NEW 4 headlines
+2026-12-17 10:43:32 NEW 5 headlines
+2026-12-17 10:46:33 NEW 6 headlines
+2026-12-17 10:49:32 NEW 6 headlines
+2026-12-17 10:49:41 ALERT [8] State Dept cable cites 'systemic, industrial-scale' diversion of Nvidia chips to China | https://news.google.com/rss/articles/CBMimgFBVV95cUxPMFpxYU01cUVfTTNQRTJYR2RzS19JNVFnbWNXREc5MUh1bkV1VS1lMUJWeXlsTE12eHdqSkFMZ3hpc2RLLVlwby1YYXAzRURIMDZIMEdIdXphWTd4X1RwQWZpY2wtNGVab2k0d1FocTBXZV9KemFDZzY1dTMydmNkZzRJcUNfdHpZVFV2VzBzTG95SjFncjZpZ1d3?oc=5 | pub=2026-12-16T23:18:44Z
