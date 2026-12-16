@@ -1,17 +1,6 @@
 [
   {
     "lastYearRptDt": "N/A",
-    "lastYearEPS": "$0.60",
-    "time": "time-not-supplied",
-    "symbol": "VALU",
-    "name": "Value Line, Inc.",
-    "marketCap": "$353,236,000",
-    "fiscalQuarterEnding": "Oct/2026",
-    "epsForecast": "",
-    "noOfEsts": "2"
-  },
-  {
-    "lastYearRptDt": "N/A",
     "lastYearEPS": "$0.35",
     "time": "time-not-supplied",
     "symbol": "HTT",
@@ -19,7 +8,7 @@
     "marketCap": "$220,502,576",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "N/A",
@@ -30,7 +19,7 @@
     "marketCap": "$179,421,616",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "11/24/2025",
@@ -85,7 +74,7 @@
     "marketCap": "$70,737,584",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "N/A",
@@ -96,18 +85,7 @@
     "marketCap": "$9,609,354",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
-  },
-  {
-    "lastYearRptDt": "12/15/2025",
-    "lastYearEPS": "($0.85)",
-    "time": "time-not-supplied",
-    "symbol": "HSCS",
-    "name": "HeartSciences Inc.",
-    "marketCap": "$7,539,130",
-    "fiscalQuarterEnding": "Oct/2026",
-    "epsForecast": "($0.74)",
-    "noOfEsts": "2"
+    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "N/A",
@@ -118,7 +96,7 @@
     "marketCap": "$4,625,826",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "N/A",
@@ -129,7 +107,7 @@
     "marketCap": "$4,325,109",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "N/A",
@@ -140,7 +118,7 @@
     "marketCap": "$2,497,500",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "12/15/2025",
@@ -162,6 +140,6 @@
     "marketCap": "$1,190,140",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
-    "noOfEsts": "2"
+    "noOfEsts": "1"
   }
 ]

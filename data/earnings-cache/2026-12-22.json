@@ -1,11 +1,22 @@
 [
   {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "N/A",
+    "time": "time-not-supplied",
+    "symbol": "BHP",
+    "name": "BHP Group Limited",
+    "marketCap": "$180,945,273,000",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "2"
+  },
+  {
     "lastYearRptDt": "12/19/2025",
     "lastYearEPS": "$1.26",
     "time": "time-pre-market",
     "symbol": "PAYX",
     "name": "Paychex, Inc.",
-    "marketCap": "$38,901,547,000",
+    "marketCap": "$37,869,203,000",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.29",
     "noOfEsts": "7"
@@ -16,10 +27,21 @@
     "time": "time-after-hours",
     "symbol": "KBH",
     "name": "KB Home",
-    "marketCap": "$2,533,198,340",
+    "marketCap": "$2,483,980,540",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.19",
     "noOfEsts": "7"
+  },
+  {
+    "lastYearRptDt": "11/04/2025",
+    "lastYearEPS": "$0.32",
+    "time": "time-not-supplied",
+    "symbol": "DRVN",
+    "name": "Driven Brands Holdings Inc.",
+    "marketCap": "$1,761,984,380",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "$0.26",
+    "noOfEsts": "2"
   },
   {
     "lastYearRptDt": "12/23/2025",
@@ -27,7 +49,7 @@
     "time": "time-not-supplied",
     "symbol": "DRUG",
     "name": "Bright Minds Biosciences Inc.",
-    "marketCap": "$347,416,064",
+    "marketCap": "$361,654,432",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.79)",
     "noOfEsts": "2"
@@ -38,9 +60,31 @@
     "time": "time-not-supplied",
     "symbol": "LMNR",
     "name": "Limoneira Co",
-    "marketCap": "$168,355,680",
+    "marketCap": "$172,072,752",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "$0.08",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "11/11/2025",
+    "lastYearEPS": "($0.25)",
+    "time": "time-not-supplied",
+    "symbol": "ZENA",
+    "name": "ZenaTech, Inc.",
+    "marketCap": "$72,879,504",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "($0.18)",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "11/11/2025",
+    "lastYearEPS": "$0.04",
+    "time": "time-not-supplied",
+    "symbol": "DAVA",
+    "name": "Endava plc",
+    "marketCap": "$58,673,812",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "$0.03",
     "noOfEsts": "2"
   },
   {
@@ -49,7 +93,51 @@
     "time": "time-not-supplied",
     "symbol": "CTOR",
     "name": "Citius Oncology, Inc. ",
-    "marketCap": "$61,748,068",
+    "marketCap": "$56,971,920",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "11/25/2025",
+    "lastYearEPS": "($0.11)",
+    "time": "time-not-supplied",
+    "symbol": "AVXL",
+    "name": "Anavex Life Sciences Corp.",
+    "marketCap": "$54,348,160",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "($0.11)",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "11/04/2025",
+    "lastYearEPS": "($0.32)",
+    "time": "time-not-supplied",
+    "symbol": "EVTL",
+    "name": "Vertical Aerospace Ltd.",
+    "marketCap": "$46,863,384",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "($0.35)",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "$0.51",
+    "time": "time-not-supplied",
+    "symbol": "YRD",
+    "name": "Yiren Digital Ltd.",
+    "marketCap": "$26,561,496",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "N/A",
+    "time": "time-not-supplied",
+    "symbol": "GTIM",
+    "name": "Good Times Restaurants Inc.",
+    "marketCap": "$14,464,318",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -60,20 +148,9 @@
     "time": "time-not-supplied",
     "symbol": "CTXR",
     "name": "Citius Pharmaceuticals, Inc.",
-    "marketCap": "$14,549,862",
+    "marketCap": "$13,479,212",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "($0.41)",
-    "noOfEsts": "2"
-  },
-  {
-    "lastYearRptDt": "N/A",
-    "lastYearEPS": "N/A",
-    "time": "time-not-supplied",
-    "symbol": "GTIM",
-    "name": "Good Times Restaurants Inc.",
-    "marketCap": "$14,042,002",
-    "fiscalQuarterEnding": "Sep/2026",
-    "epsForecast": "",
     "noOfEsts": "2"
   },
   {
@@ -82,7 +159,7 @@
     "time": "time-not-supplied",
     "symbol": "TRIB",
     "name": "Trinity Biotech plc",
-    "marketCap": "$4,106,317",
+    "marketCap": "$4,451,898",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
@@ -93,8 +170,19 @@
     "time": "time-not-supplied",
     "symbol": "YYAI",
     "name": "AiRWA Inc.",
-    "marketCap": "$3,298,522",
+    "marketCap": "$3,180,767",
     "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "",
+    "noOfEsts": "2"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "($99.99)",
+    "time": "time-not-supplied",
+    "symbol": "FRGT",
+    "name": "Freight Technologies, Inc.",
+    "marketCap": "$492,656",
+    "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "2"
   }
