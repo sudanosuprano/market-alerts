@@ -6416,3 +6416,12 @@
 2026-12-18 06:20:33 NEW 7 headlines
 2026-12-18 06:23:33 NEW 8 headlines
 2026-12-18 06:23:41 ALERT [8] OIL: Iran attacks at least five tankers in Gulf and Hormuz; oil up nearly 4% | https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html | pub=2026-12-17T19:22:31Z
+2026-12-18 06:26:34 NEW 7 headlines
+2026-12-18 06:29:35 NEW 8 headlines
+2026-12-18 06:32:34 NEW 6 headlines
+2026-12-18 06:35:33 NEW 6 headlines
+2026-12-18 06:38:34 NEW 8 headlines
+2026-12-18 06:41:34 NEW 6 headlines
+2026-12-18 06:44:34 NEW 9 headlines
+2026-12-18 06:47:34 NEW 11 headlines
+2026-12-18 06:47:44 ALERT [8] Lutnick reverses, says Nvidia CEO Jensen Huang should be investigated at Senate hearing | https://news.google.com/rss/articles/CBMingFBVV95cUxNNnlkanZNelltMXFfSGYwYWxBTDNqYzh5blZMT1NLbmcxUlhiTjgyUkJhMEIwdHQyYVNaTWQwdlRpWnpkU2xNck10WjVnTWhyVG81ZldyVW5aR0FhZl9VQ25Udm1KQmpZQ2JUdUp0aXRSUldmSXVWa18yeHR6VWNybDBYam1FbnJiaXdyazBkM3lfMGJHbmRIOVBFVWRFdw?oc=5 | pub=2026-12-17T17:15:02Z
