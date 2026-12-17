@@ -6141,3 +6141,11 @@
 2026-12-17 19:44:53 NEW 3 headlines
 2026-12-17 19:47:54 NEW 2 headlines
 2026-12-17 19:50:53 NEW 4 headlines
+2026-12-17 19:53:54 NEW 2 headlines
+2026-12-17 19:56:54 NEW 7 headlines
+2026-12-17 19:59:53 NEW 2 headlines
+2026-12-17 20:02:53 NEW 7 headlines
+2026-12-17 20:05:57 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-17 20:05:57 NEW 2 headlines
+2026-12-17 20:08:53 NEW 4 headlines
+2026-12-17 20:08:58 NOTE [7] Taiwan hikes rates for first time since March 2024 amid record stock selloff over AI trade | https://www.bloomberg.com/news/articles/2026-12-17/taiwan-delivers-first-rate-hike-since-2024-despite-stock-selloff | pub=2026-12-17T08:51:25Z
