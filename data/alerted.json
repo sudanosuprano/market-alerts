@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-14T13:06:59",
-    "score": 8,
-    "headline": "OIL: Saudis say crude output fell 12% in November from wartime peak"
-  },
-  {
     "time": "2026-12-14T14:30:05",
     "score": 8,
     "headline": "Bipartisan senators to urge Commerce to crack down on Nvidia chip exports (WaPo)"
@@ -248,5 +243,10 @@
     "time": "2026-12-17T15:26:34",
     "score": 8,
     "headline": "Lutnick says Bessent was wrong about Megaspeed blacklisting, in a new Treasury-Commerce clash over Nvidia chips"
+  },
+  {
+    "time": "2026-12-17T16:26:37",
+    "score": 8,
+    "headline": "Lutnick: indictments coming for Alice Huang and Kang Wei in Nvidia chip smuggling case"
   }
 ]
