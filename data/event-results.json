@@ -58,5 +58,11 @@
     "verdict": "miss",
     "src": "headlines",
     "t": "2026-12-16T21:55:15.2790703+00:00"
+  },
+  "1797467400|AUD": {
+    "text": "Unemployment unexpectedly fell in November; exact rate not stated",
+    "verdict": "beat",
+    "src": "headlines",
+    "t": "2026-12-17T00:50:45.0091397+00:00"
   }
 }
