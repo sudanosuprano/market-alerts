@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-15T09:12:16",
-    "score": 8,
-    "headline": "Nvidia halts China shipments of compliant AI chips, sources say (Reuters)"
-  },
-  {
     "time": "2026-12-15T10:15:10",
     "score": 8,
     "headline": "Meta fined €275M by French watchdog for abusing dominance in local ad market"
@@ -248,5 +243,10 @@
     "time": "2026-12-17T19:47:44",
     "score": 8,
     "headline": "Lutnick reverses, says Nvidia CEO Jensen Huang should be investigated at Senate hearing"
+  },
+  {
+    "time": "2026-12-17T20:17:42",
+    "score": 8,
+    "headline": "Lutnick tells Senate Nvidia chips 'unlikely' went directly to China; tech adds $1.5T"
   }
 ]
