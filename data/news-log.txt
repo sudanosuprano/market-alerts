@@ -6276,3 +6276,13 @@
 2026-12-18 00:46:09 NEW 8 headlines
 2026-12-18 00:46:15 NOTE [7] Jobless claims fall to 1960s lows as cyberattacks knock several state systems offline | https://www.bloomberg.com/news/articles/2026-12-17/us-jobless-claims-drop-to-181-000-amid-state-cyberattack-fallout | pub=2026-12-17T13:35:17Z
 2026-12-18 00:47:08 NEW 8 headlines
+2026-12-18 00:50:09 NEW 8 headlines
+2026-12-18 00:53:11 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-18 00:53:11 NEW 8 headlines
+2026-12-18 00:56:08 NEW 8 headlines
+2026-12-18 00:59:08 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-18 00:59:08 NEW 7 headlines
+2026-12-18 01:02:08 NEW 9 headlines
+2026-12-18 01:05:09 NEW 11 headlines
+2026-12-18 01:08:08 NEW 10 headlines
+2026-12-18 01:08:15 ALERT [8] Lutnick defends Nvidia chip handling at Senate hearing, touting 'much stronger' rules | https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories | pub=2026-12-17T14:03:00Z

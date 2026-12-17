@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-13T15:50:45",
-    "score": 8,
-    "headline": "Rep. Quigley seeks independent probe, intel assessment of alleged Nvidia chip diversion"
-  },
-  {
     "time": "2026-12-13T20:26:56",
     "score": 8,
     "headline": "Megaspeed watchdog says it's 'just the tip of the iceberg'; Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm after leaving"
@@ -248,5 +243,10 @@
     "time": "2026-12-17T13:16:16",
     "score": 8,
     "headline": "ECB follows the Fed with an interest rate hike"
+  },
+  {
+    "time": "2026-12-17T14:08:15",
+    "score": 8,
+    "headline": "Lutnick defends Nvidia chip handling at Senate hearing, touting 'much stronger' rules"
   }
 ]
