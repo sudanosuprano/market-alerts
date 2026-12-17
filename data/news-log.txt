@@ -6204,3 +6204,16 @@
 2026-12-17 22:30:11 NEW 4 headlines
 2026-12-17 22:33:12 NEW 1 headlines
 2026-12-17 22:36:11 NEW 3 headlines
+2026-12-17 22:39:10 NEW 2 headlines
+2026-12-17 22:42:11 NEW 2 headlines
+2026-12-17 22:45:10 NEW 2 headlines
+2026-12-17 22:48:10 NEW 3 headlines
+2026-12-17 22:51:11 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-17 22:51:11 NEW 4 headlines
+2026-12-17 22:54:10 NEW 4 headlines
+2026-12-17 22:57:10 NEW 3 headlines
+2026-12-17 22:58:10 NEW 1 headlines
+2026-12-17 22:59:10 NEW 3 headlines
+2026-12-17 23:00:11 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-17 23:00:11 NEW 2 headlines
+2026-12-17 23:00:18 ALERT [8] Lutnick took a softer line on Nvidia as calls for tougher chip controls grew | https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/lutnick-took-a-softer-line-on-nvidia-as-calls-for-tougher-controls-grew | pub=2026-12-17T11:55:24Z
