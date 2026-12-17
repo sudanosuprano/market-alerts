@@ -6238,3 +6238,14 @@
 2026-12-17 23:32:12 NEW 6 headlines
 2026-12-17 23:35:11 NEW 8 headlines
 2026-12-17 23:35:16 NOTE [7] BOE holds rates at 4% in surprise 5-4 vote; economists had expected a hike | https://www.bloomberg.com/news/videos/2026-12-17/boe-keeps-rates-on-hold-in-surprise-5-4-decision-video | pub=2026-12-17T12:29:00Z
+2026-12-17 23:38:10 NEW 6 headlines
+2026-12-17 23:41:11 NEW 6 headlines
+2026-12-17 23:44:10 NEW 8 headlines
+2026-12-17 23:47:10 NEW 6 headlines
+2026-12-17 23:50:10 NEW 9 headlines
+2026-12-17 23:53:11 NEW 7 headlines
+2026-12-17 23:56:11 NEW 9 headlines
+2026-12-17 23:59:11 NEW 8 headlines
+2026-12-18 00:02:11 NEW 9 headlines
+2026-12-18 00:05:11 NEW 9 headlines
+2026-12-18 00:05:20 NOTE [7] Fed's Hammack says 'a few more' rate hikes needed in 2027 to cool inflation | https://www.bloomberg.com/news/articles/2026-12-17/fed-s-hammack-says-a-few-more-rate-hikes-needed-in-2027 | pub=2026-12-17T12:48:36Z
