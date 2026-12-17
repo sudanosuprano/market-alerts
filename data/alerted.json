@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-11T15:17:42",
-    "score": 8,
-    "headline": "Bill Gates calls Trump's push to reinstate Huang as Nvidia CEO 'very unusual'"
-  },
-  {
     "time": "2026-12-11T15:23:40",
     "score": 9,
     "headline": "US government could start shutting down at midnight; Senate to vote on House stopgap funding through March 19"
@@ -248,5 +243,10 @@
     "time": "2026-12-17T01:14:36",
     "score": 8,
     "headline": "Documents show Google staff feared the 'hardcore' push of Gemini to kids and safeguards were sidelined"
+  },
+  {
+    "time": "2026-12-17T08:17:57",
+    "score": 8,
+    "headline": "OIL: Iran says four tankers burning in Strait of Hormuz as new shipping controls start; oil extends gains"
   }
 ]
