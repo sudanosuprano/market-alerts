@@ -6249,3 +6249,13 @@
 2026-12-18 00:02:11 NEW 9 headlines
 2026-12-18 00:05:11 NEW 9 headlines
 2026-12-18 00:05:20 NOTE [7] Fed's Hammack says 'a few more' rate hikes needed in 2027 to cool inflation | https://www.bloomberg.com/news/articles/2026-12-17/fed-s-hammack-says-a-few-more-rate-hikes-needed-in-2027 | pub=2026-12-17T12:48:36Z
+2026-12-18 00:08:11 NEW 8 headlines
+2026-12-18 00:11:11 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-18 00:11:11 NEW 7 headlines
+2026-12-18 00:12:10 NEW 7 headlines
+2026-12-18 00:13:11 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-18 00:13:11 NEW 5 headlines
+2026-12-18 00:14:10 NEW 7 headlines
+2026-12-18 00:15:09 NEW 9 headlines
+2026-12-18 00:16:10 NEW 9 headlines
+2026-12-18 00:16:16 ALERT [8] ECB follows the Fed with an interest rate hike | https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html | pub=2026-12-17T13:15:41Z

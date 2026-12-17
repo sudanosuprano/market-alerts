@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-13T13:44:27",
-    "score": 8,
-    "headline": "OIL: Iran says three tankers hit mines and caught fire in Hormuz despite US escorts"
-  },
-  {
     "time": "2026-12-13T15:50:45",
     "score": 8,
     "headline": "Rep. Quigley seeks independent probe, intel assessment of alleged Nvidia chip diversion"
@@ -248,5 +243,10 @@
     "time": "2026-12-17T12:08:17",
     "score": 8,
     "headline": "Lutnick enters Senate hearing on Nvidia scandal; lawmakers skeptical, may push him out"
+  },
+  {
+    "time": "2026-12-17T13:16:16",
+    "score": 8,
+    "headline": "ECB follows the Fed with an interest rate hike"
   }
 ]

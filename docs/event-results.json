@@ -70,5 +70,11 @@
     "verdict": "hold",
     "src": "headlines",
     "t": "2026-12-17T12:05:19.0028113+00:00"
+  },
+  "1797513300|EUR": {
+    "text": "Rate hike announced; level not in headlines (fcst 2.90%, prev 2.65%)",
+    "verdict": "hike",
+    "src": "headlines",
+    "t": "2026-12-17T13:16:20.3913555+00:00"
   }
 }
