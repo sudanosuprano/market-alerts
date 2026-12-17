@@ -6014,3 +6014,11 @@
 2026-12-17 12:11:31 NEW 4 headlines
 2026-12-17 12:14:31 NEW 4 headlines
 2026-12-17 12:14:36 ALERT [8] Documents show Google staff feared the 'hardcore' push of Gemini to kids and safeguards were sidelined | https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show | pub=2026-12-17T01:10:17Z
+2026-12-17 12:17:31 NEW 6 headlines
+2026-12-17 12:20:31 NEW 2 headlines
+2026-12-17 12:23:31 NEW 4 headlines
+2026-12-17 12:26:32 NEW 4 headlines
+2026-12-17 12:29:31 NEW 3 headlines
+2026-12-17 12:32:31 NEW 2 headlines
+2026-12-17 12:35:31 NEW 5 headlines
+2026-12-17 12:35:37 NOTE [7] US official: chip export policy, Taiwan stance unchanged despite China's Trump-Xi account | https://www.bloomberg.com/news/articles/2026-12-17/us-policy-on-chip-exports-taiwan-unchanged-official-says | pub=2026-12-17T00:54:40Z
