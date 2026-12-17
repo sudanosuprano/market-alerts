@@ -6409,3 +6409,10 @@
 2026-12-18 05:59:33 NEW 5 headlines
 2026-12-18 06:02:32 NEW 6 headlines
 2026-12-18 06:05:33 NEW 10 headlines
+2026-12-18 06:08:33 NEW 9 headlines
+2026-12-18 06:11:33 NEW 9 headlines
+2026-12-18 06:14:33 NEW 7 headlines
+2026-12-18 06:17:33 NEW 8 headlines
+2026-12-18 06:20:33 NEW 7 headlines
+2026-12-18 06:23:33 NEW 8 headlines
+2026-12-18 06:23:41 ALERT [8] OIL: Iran attacks at least five tankers in Gulf and Hormuz; oil up nearly 4% | https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html | pub=2026-12-17T19:22:31Z
