@@ -6436,3 +6436,14 @@
 2026-12-18 07:14:35 NEW 7 headlines
 2026-12-18 07:17:34 NEW 9 headlines
 2026-12-18 07:17:42 ALERT [8] Lutnick tells Senate Nvidia chips 'unlikely' went directly to China; tech adds $1.5T | https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5 | pub=2026-12-17T18:50:11Z
+2026-12-18 07:20:34 NEW 8 headlines
+2026-12-18 07:23:34 NEW 9 headlines
+2026-12-18 07:26:34 NEW 8 headlines
+2026-12-18 07:29:34 NEW 11 headlines
+2026-12-18 07:32:34 NEW 10 headlines
+2026-12-18 07:35:34 NEW 8 headlines
+2026-12-18 07:38:37 NEW 9 headlines
+2026-12-18 07:41:35 NEW 9 headlines
+2026-12-18 07:44:35 NEW 8 headlines
+2026-12-18 07:47:35 NEW 8 headlines
+2026-12-18 07:50:35 NEW 11 headlines
