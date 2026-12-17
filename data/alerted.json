@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-14T12:34:02",
-    "score": 8,
-    "headline": "Politico: Meta's Project Vellum trained AI on millions of books without paying authors"
-  },
-  {
     "time": "2026-12-14T13:06:59",
     "score": 8,
     "headline": "OIL: Saudis say crude output fell 12% in November from wartime peak"
@@ -248,5 +243,10 @@
     "time": "2026-12-17T15:08:26",
     "score": 8,
     "headline": "NYT probe: Nvidia's secretive, high-pressure influence campaign reshaped US AI rules"
+  },
+  {
+    "time": "2026-12-17T15:26:34",
+    "score": 8,
+    "headline": "Lutnick says Bessent was wrong about Megaspeed blacklisting, in a new Treasury-Commerce clash over Nvidia chips"
   }
 ]

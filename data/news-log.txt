@@ -6321,3 +6321,7 @@
 2026-12-18 02:20:32 NEW 11 headlines
 2026-12-18 02:20:38 NOTE [7] BOE holds rates at 4% in surprise 5-4 vote; economists had expected a hike | https://www.bloomberg.com/news/videos/2026-12-17/boe-keeps-rates-on-hold-in-surprise-5-4-decision-video | pub=2026-12-17T12:29:00Z
 2026-12-18 02:20:39 ALERT [9] PRICE: ES +1.13% in 60 min (7,195.25)
+2026-12-18 02:23:31 NEW 7 headlines
+2026-12-18 02:26:31 NEW 1 headlines
+2026-12-18 02:26:34 ALERT [8] Lutnick says Bessent was wrong about Megaspeed blacklisting, in a new Treasury-Commerce clash over Nvidia chips | https://www.bloomberg.com/news/videos/2026-12-17/bessent-was-wrong-about-megaspeed-blacklist-lutnick-video | pub=2026-12-17T15:07:48Z
+2026-12-18 02:26:34 ALERT [9] PRICE: NQ +1.52% in 60 min (27,377.75)
