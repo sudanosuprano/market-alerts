@@ -6173,3 +6173,14 @@
 2026-12-17 21:09:24 NOTE [7] NYT: Nvidia's secretive, high-pressure influence campaign reshaped AI rules | https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html | pub=2026-12-17T10:03:13Z
 2026-12-17 21:09:24 ALERT [8] House Democrat probes DOJ, FBI heads over Huang affair and Nvidia security risks | https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat | pub=2026-12-17T09:45:00Z
 2026-12-17 21:09:24 ALERT [8] NYT: Lutnick seen as having stalled chip smuggling crackdowns before Nvidia scandal | https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html | pub=2026-12-17T10:04:18Z
+2026-12-17 21:12:12 NEW 1 headlines
+2026-12-17 21:15:12 NEW 2 headlines
+2026-12-17 21:18:12 NEW 2 headlines
+2026-12-17 21:21:12 NEW 2 headlines
+2026-12-17 21:24:12 NEW 3 headlines
+2026-12-17 21:27:12 NEW 2 headlines
+2026-12-17 21:30:12 NEW 2 headlines
+2026-12-17 21:33:12 NEW 6 headlines
+2026-12-17 21:36:12 NEW 2 headlines
+2026-12-17 21:39:12 NEW 3 headlines
+2026-12-17 21:42:12 NEW 1 headlines
