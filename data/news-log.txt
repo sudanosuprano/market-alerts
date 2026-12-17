@@ -6259,3 +6259,19 @@
 2026-12-18 00:15:09 NEW 9 headlines
 2026-12-18 00:16:10 NEW 9 headlines
 2026-12-18 00:16:16 ALERT [8] ECB follows the Fed with an interest rate hike | https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html | pub=2026-12-17T13:15:41Z
+2026-12-18 00:19:10 NEW 11 headlines
+2026-12-18 00:22:10 NEW 10 headlines
+2026-12-18 00:25:10 NEW 10 headlines
+2026-12-18 00:28:10 NEW 9 headlines
+2026-12-18 00:31:09 NEW 7 headlines
+2026-12-18 00:34:10 NEW 8 headlines
+2026-12-18 00:37:09 NEW 7 headlines
+2026-12-18 00:40:10 NEW 8 headlines
+2026-12-18 00:41:09 NEW 7 headlines
+2026-12-18 00:42:09 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-18 00:42:09 NEW 8 headlines
+2026-12-18 00:43:10 NEW 7 headlines
+2026-12-18 00:44:09 NEW 8 headlines
+2026-12-18 00:45:10 NEW 7 headlines
+2026-12-18 00:46:09 NEW 8 headlines
+2026-12-18 00:46:15 NOTE [7] Jobless claims fall to 1960s lows as cyberattacks knock several state systems offline | https://www.bloomberg.com/news/articles/2026-12-17/us-jobless-claims-drop-to-181-000-amid-state-cyberattack-fallout | pub=2026-12-17T13:35:17Z
