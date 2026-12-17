@@ -1,161 +1,89 @@
 {
-  "generated": "2026-12-16T21:29:09.9724118+00:00",
+  "generated": "2026-12-17T21:28:07.4567419+00:00",
   "mode": "daily",
-  "title": "Trading day Thu 17 Dec (NY): Thu 17 Dec 10:00AM to Fri 18 Dec 9:00AM Sydney time",
+  "title": "Trading day Fri 18 Dec (NY): Fri 18 Dec 10:00AM to Sat 19 Dec 9:00AM Sydney time",
   "days": [
-    "2026-12-17"
+    "2026-12-18"
   ],
   "events": [
     {
-      "day": "2026-12-17",
+      "day": "2026-12-18",
       "impact": "High",
-      "country": "AUD",
-      "title": "Employment Change",
-      "forecast": "21.5K",
-      "previous": "-43.5K",
+      "country": "JPY",
+      "title": "BOJ Policy Rate",
+      "forecast": "<1.50%",
+      "previous": "<1.25%",
       "session": "Asia",
-      "local": "Thu 11:30AM",
-      "ny": "Wed 7:30PM ET",
-      "sort": 1797467400
+      "local": "Fri 2:30PM",
+      "ny": "Thu 10:30PM ET",
+      "sort": 1797564600
     },
     {
-      "day": "2026-12-17",
+      "day": "2026-12-18",
       "impact": "High",
-      "country": "AUD",
-      "title": "Unemployment Rate",
-      "forecast": "4.9%",
-      "previous": "4.9%",
-      "session": "Asia",
-      "local": "Thu 11:30AM",
-      "ny": "Wed 7:30PM ET",
-      "sort": 1797467400
-    },
-    {
-      "day": "2026-12-17",
-      "impact": "High",
-      "country": "GBP",
-      "title": "Monetary Policy Summary",
-      "forecast": "",
-      "previous": "",
-      "session": "London",
-      "local": "Thu 11:00PM",
-      "ny": "Thu 7:00AM ET",
-      "sort": 1797508800
-    },
-    {
-      "day": "2026-12-17",
-      "impact": "High",
-      "country": "GBP",
-      "title": "MPC Official Bank Rate Votes",
-      "forecast": "5-0-4",
-      "previous": "9-0-0",
-      "session": "London",
-      "local": "Thu 11:00PM",
-      "ny": "Thu 7:00AM ET",
-      "sort": 1797508800
-    },
-    {
-      "day": "2026-12-17",
-      "impact": "High",
-      "country": "GBP",
-      "title": "Official Bank Rate",
-      "forecast": "4.25%",
-      "previous": "4.00%",
-      "session": "London",
-      "local": "Thu 11:00PM",
-      "ny": "Thu 7:00AM ET",
-      "sort": 1797508800
-    },
-    {
-      "day": "2026-12-17",
-      "impact": "High",
-      "country": "EUR",
-      "title": "Main Refinancing Rate",
-      "forecast": "2.90%",
-      "previous": "2.65%",
-      "session": "NY open",
-      "local": "Fri 12:15AM",
-      "ny": "Thu 8:15AM ET",
-      "sort": 1797513300
-    },
-    {
-      "day": "2026-12-17",
-      "impact": "High",
-      "country": "EUR",
+      "country": "JPY",
       "title": "Monetary Policy Statement",
       "forecast": "",
       "previous": "",
-      "session": "NY open",
-      "local": "Fri 12:15AM",
-      "ny": "Thu 8:15AM ET",
-      "sort": 1797513300
+      "session": "Asia",
+      "local": "Fri 2:30PM",
+      "ny": "Thu 10:30PM ET",
+      "sort": 1797564600
     },
     {
-      "day": "2026-12-17",
+      "day": "2026-12-18",
       "impact": "High",
-      "country": "EUR",
-      "title": "ECB Press Conference",
+      "country": "JPY",
+      "title": "BOJ Press Conference",
       "forecast": "",
       "previous": "",
-      "session": "NY open",
-      "local": "Fri 12:45AM",
-      "ny": "Thu 8:45AM ET",
-      "sort": 1797515100
+      "session": "Asia",
+      "local": "Fri 5:30PM",
+      "ny": "Fri 1:30AM ET",
+      "sort": 1797575400
     },
     {
-      "day": "2026-12-17",
+      "day": "2026-12-18",
       "impact": "Medium",
       "country": "USD",
-      "title": "Philly Fed Manufacturing Index",
-      "forecast": "12.3",
-      "previous": "6.3",
+      "title": "Revised UoM Consumer Sentiment",
+      "forecast": "55.8",
+      "previous": "55.7",
       "session": "NY open",
-      "local": "Fri 12:30AM",
-      "ny": "Thu 8:30AM ET",
-      "sort": 1797514200
+      "local": "Sat 2:00AM",
+      "ny": "Fri 10:00AM ET",
+      "sort": 1797606000
+    },
+    {
+      "day": "2026-12-18",
+      "impact": "Medium",
+      "country": "USD",
+      "title": "Revised UoM Inflation Expectations",
+      "forecast": "",
+      "previous": "3.5%",
+      "session": "NY open",
+      "local": "Sat 2:00AM",
+      "ny": "Fri 10:00AM ET",
+      "sort": 1797606000
     }
   ],
-  "earnings": [
+  "earnings": [],
+  "opex": [
     {
-      "day": "2026-12-17",
-      "symbol": "MU",
-      "name": "Micron Technology, Inc.",
-      "capB": 842.0,
-      "time": "AMC",
-      "tag": "NQ"
-    },
-    {
-      "day": "2026-12-17",
-      "symbol": "ACN",
-      "name": "Accenture plc",
-      "capB": 153.0,
-      "time": "BMO",
-      "tag": ""
-    },
-    {
-      "day": "2026-12-17",
-      "symbol": "CTAS",
-      "name": "Cintas Corporation",
-      "capB": 86.0,
-      "time": "BMO",
-      "tag": ""
-    },
-    {
-      "day": "2026-12-17",
-      "symbol": "NKE",
-      "name": "Nike, Inc.",
-      "capB": 50.0,
-      "time": "AMC",
-      "tag": ""
+      "day": "2026-12-18",
+      "kind": "quad",
+      "label": "Quad witching"
     }
   ],
-  "opex": [],
   "holidays": [],
   "mag7Ahead": [],
   "nextOpex": {
     "day": "2026-12-18",
     "quad": true
   },
-  "warnings": [],
+  "warnings": [
+    "EARNINGS_ERROR 2026-12-17: The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing.",
+    "EARNINGS_ERROR 2026-12-18: The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing."
+  ],
   "ffStale": false
 }
