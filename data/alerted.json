@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-14T14:30:05",
-    "score": 8,
-    "headline": "Bipartisan senators to urge Commerce to crack down on Nvidia chip exports (WaPo)"
-  },
-  {
     "time": "2026-12-14T19:39:29",
     "score": 8,
     "headline": "Four bipartisan senators push for immediate halt of Nvidia AI chip sales to China and Southeast Asia"
@@ -248,5 +243,10 @@
     "time": "2026-12-17T16:26:37",
     "score": 8,
     "headline": "Lutnick: indictments coming for Alice Huang and Kang Wei in Nvidia chip smuggling case"
+  },
+  {
+    "time": "2026-12-17T16:29:39",
+    "score": 8,
+    "headline": "Lutnick: Commerce wanted many firms blacklisted, trade team waited; Van Hollen presses"
   }
 ]

@@ -6350,3 +6350,5 @@
 2026-12-18 03:23:30 NEW 3 headlines
 2026-12-18 03:26:31 NEW 6 headlines
 2026-12-18 03:26:36 ALERT [8] Lutnick: indictments coming for Alice Huang and Kang Wei in Nvidia chip smuggling case | https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html | pub=2026-12-17T16:24:19Z
+2026-12-18 03:29:31 NEW 4 headlines
+2026-12-18 03:29:39 ALERT [8] Lutnick: Commerce wanted many firms blacklisted, trade team waited; Van Hollen presses | https://www.bloomberg.com/news/videos/2026-12-17/wanted-cos-blacklisted-trade-team-waited-says-lutnick-video | pub=2026-12-17T16:22:17Z
