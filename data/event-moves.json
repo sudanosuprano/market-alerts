@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-16T14:57:07.3543183Z",
-  "price": 26304.5,
+  "updated": "2026-12-17T03:00:27.0113982Z",
+  "price": 26777.5,
   "fomc": {
     "window": "2pm-4pm ET (statement + press conference)",
     "n": 17,
-    "medianPts": 290,
-    "lowPts": 240,
-    "highPts": 515,
-    "maxPts": 1010,
+    "medianPts": 295,
+    "lowPts": 245,
+    "highPts": 525,
+    "maxPts": 1030,
     "lastDay": "2026-12-09",
-    "lastPts": 515
+    "lastPts": 525
   },
   "nfp": {
     "window": "8am-10am ET (release + NY open)",
     "n": 21,
-    "medianPts": 275,
-    "lowPts": 230,
-    "highPts": 335,
-    "maxPts": 455,
+    "medianPts": 280,
+    "lowPts": 235,
+    "highPts": 345,
+    "maxPts": 465,
     "lastDay": "2026-12-04",
-    "lastPts": 335
+    "lastPts": 340
   },
   "note": "High-low range of NQ futures in that window on past release days, scaled to today's price. History, not a forecast."
 }

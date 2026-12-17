@@ -5,7 +5,7 @@
     "time": "time-not-supplied",
     "symbol": "HTT",
     "name": "High Templar Tech Limited",
-    "marketCap": "$220,502,576",
+    "marketCap": "$223,608,240",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "1"
@@ -16,7 +16,7 @@
     "time": "time-not-supplied",
     "symbol": "AIV",
     "name": "Apartment Investment and Management Company",
-    "marketCap": "$179,421,616",
+    "marketCap": "$180,880,320",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "1"
@@ -27,7 +27,7 @@
     "time": "time-not-supplied",
     "symbol": "LOT",
     "name": "Lotus Technology Inc.",
-    "marketCap": "$147,680,672",
+    "marketCap": "$129,702,152",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
@@ -38,9 +38,20 @@
     "time": "time-not-supplied",
     "symbol": "GDEV",
     "name": "GDEV Inc.",
-    "marketCap": "$119,793,224",
+    "marketCap": "$122,515,800",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "$1.33",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "1/14/2026",
+    "lastYearEPS": "$0.18",
+    "time": "time-after-hours",
+    "symbol": "RFIL",
+    "name": "RF Industries, Ltd.",
+    "marketCap": "$76,476,712",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "$0.18",
     "noOfEsts": "1"
   },
   {
@@ -49,21 +60,10 @@
     "time": "time-not-supplied",
     "symbol": "CBAT",
     "name": "CBAK Energy Technology Limited",
-    "marketCap": "$77,565,104",
+    "marketCap": "$75,801,056",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
-  },
-  {
-    "lastYearRptDt": "1/14/2026",
-    "lastYearEPS": "$0.18",
-    "time": "time-after-hours",
-    "symbol": "RFIL",
-    "name": "RF Industries, Ltd.",
-    "marketCap": "$77,344,536",
-    "fiscalQuarterEnding": "Oct/2026",
-    "epsForecast": "$0.18",
-    "noOfEsts": "1"
   },
   {
     "lastYearRptDt": "N/A",
@@ -71,7 +71,7 @@
     "time": "time-not-supplied",
     "symbol": "CURR",
     "name": "Currenc Group Inc.",
-    "marketCap": "$70,737,584",
+    "marketCap": "$70,625,304",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "1"
@@ -82,7 +82,7 @@
     "time": "time-not-supplied",
     "symbol": "IHT",
     "name": "InnSuites Hospitality Trust",
-    "marketCap": "$9,609,354",
+    "marketCap": "$9,851,804",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "1"
@@ -93,7 +93,7 @@
     "time": "time-not-supplied",
     "symbol": "INHD",
     "name": "Inno Holdings Inc.",
-    "marketCap": "$4,625,826",
+    "marketCap": "$4,936,284",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "1"
@@ -104,7 +104,7 @@
     "time": "time-not-supplied",
     "symbol": "NCPL",
     "name": "Netcapital Inc.",
-    "marketCap": "$4,325,109",
+    "marketCap": "$3,848,223",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "1"
@@ -115,7 +115,18 @@
     "time": "time-not-supplied",
     "symbol": "GDC",
     "name": "GD Culture Group Limited",
-    "marketCap": "$2,497,500",
+    "marketCap": "$2,527,054",
+    "fiscalQuarterEnding": "Sep/2026",
+    "epsForecast": "",
+    "noOfEsts": "1"
+  },
+  {
+    "lastYearRptDt": "N/A",
+    "lastYearEPS": "$1",
+    "time": "time-not-supplied",
+    "symbol": "IPST",
+    "name": "IP Strategy Holdings, Inc.",
+    "marketCap": "$983,982",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "1"
@@ -126,20 +137,9 @@
     "time": "time-not-supplied",
     "symbol": "OPTT",
     "name": "Ocean Power Technologies, Inc.",
-    "marketCap": "$1,352,835",
+    "marketCap": "$832,727",
     "fiscalQuarterEnding": "Oct/2026",
     "epsForecast": "",
     "noOfEsts": "N/A"
-  },
-  {
-    "lastYearRptDt": "N/A",
-    "lastYearEPS": "$1",
-    "time": "time-not-supplied",
-    "symbol": "IPST",
-    "name": "IP Strategy Holdings, Inc.",
-    "marketCap": "$1,190,140",
-    "fiscalQuarterEnding": "Sep/2026",
-    "epsForecast": "",
-    "noOfEsts": "1"
   }
 ]
