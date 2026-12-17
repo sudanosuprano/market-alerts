@@ -6343,3 +6343,5 @@
 2026-12-18 03:08:30 NEW 4 headlines
 2026-12-18 03:11:30 NEW 7 headlines
 2026-12-18 03:11:39 NOTE [7] Amazon CEO Jassy calls NYC delivery bill 'untenable' for doing business in the city | https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmtsLURDVUlHbTRNSmk4WHF1eElNRVV3cllINnhHSDZHOWllekJpVU1HMGFicThuRmVYcmFKd2pGRnBSZlpiNHA5c3lCMDNEdU1PcW9TcmlkdXVfMUlHS185TUZIenhDc2ExamotRllNUk00U3pTQTNNX3RQM3B5aHVmb2x0ZHJKMEg3Y0VzSWNjR1dGQ2c?oc=5 | pub=2026-12-17T13:17:55Z
+2026-12-18 03:14:31 NEW 5 headlines
+2026-12-18 03:14:37 NOTE [7] OIL: Iran attacks at least five tankers in Gulf and Hormuz in a day; oil up 3% | https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html | pub=2026-12-17T16:04:38Z
