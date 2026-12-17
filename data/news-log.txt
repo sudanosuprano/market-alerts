@@ -6357,3 +6357,7 @@
 2026-12-18 03:38:31 NEW 4 headlines
 2026-12-18 03:41:31 NEW 3 headlines
 2026-12-18 03:41:38 ALERT [8] Sen. Andy Kim calls for Lutnick's resignation over Nvidia scandal at Senate hearing | https://www.bloomberg.com/news/videos/2026-12-17/senator-kim-calls-for-lutnick-s-resignation-video | pub=2026-12-17T16:38:06Z
+2026-12-18 03:44:32 NEW 3 headlines
+2026-12-18 03:47:32 NEW 4 headlines
+2026-12-18 03:47:38 NOTE [7] Lutnick defends repealing Biden AI diffusion rule under Senate questioning | https://www.bloomberg.com/news/videos/2026-12-17/lutnick-defends-repeal-of-ai-diffusion-rule-video | pub=2026-12-17T16:38:55Z
+2026-12-18 03:47:38 ALERT [8] Lutnick says Nvidia CEO Jensen Huang should not be indicted; denies holding up Megaspeed listing | https://www.bloomberg.com/news/videos/2026-12-17/secretary-lutnick-says-huang-should-not-be-indicted-video | pub=2026-12-17T16:40:44Z

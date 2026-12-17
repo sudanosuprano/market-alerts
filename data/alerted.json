@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-14T21:51:27",
-    "score": 8,
-    "headline": "Jensen Huang pulls out of Trump's G20 gathering, skipping the Mar-a-Lago dinner"
-  },
-  {
     "time": "2026-12-14T23:15:27",
     "score": 8,
     "headline": "White House aides helped Trump reassure Nvidia about CEO Huang (NYT)"
@@ -248,5 +243,10 @@
     "time": "2026-12-17T16:41:39",
     "score": 8,
     "headline": "Sen. Andy Kim calls for Lutnick's resignation over Nvidia scandal at Senate hearing"
+  },
+  {
+    "time": "2026-12-17T16:47:38",
+    "score": 8,
+    "headline": "Lutnick says Nvidia CEO Jensen Huang should not be indicted; denies holding up Megaspeed listing"
   }
 ]
