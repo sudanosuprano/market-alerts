@@ -18,7 +18,7 @@
     "name": "HDFC Bank Limited",
     "marketCap": "$148,084,195,000",
     "fiscalQuarterEnding": "Dec/2026",
-    "epsForecast": "$0.41",
+    "epsForecast": "$0.42",
     "noOfEsts": "2"
   },
   {
@@ -29,7 +29,7 @@
     "name": "ICICI Bank Limited",
     "marketCap": "$132,462,084,000",
     "fiscalQuarterEnding": "Dec/2026",
-    "epsForecast": "$0.43",
+    "epsForecast": "$0.44",
     "noOfEsts": "2"
   },
   {
@@ -57,7 +57,7 @@
   {
     "lastYearRptDt": "1/16/2026",
     "lastYearEPS": "$2.97",
-    "time": "time-not-supplied",
+    "time": "time-pre-market",
     "symbol": "STT",
     "name": "State Street Corporation",
     "marketCap": "$40,599,486,000",
@@ -75,6 +75,17 @@
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$5",
     "noOfEsts": "8"
+  },
+  {
+    "lastYearRptDt": "1/21/2026",
+    "lastYearEPS": "$1.13",
+    "time": "time-pre-market",
+    "symbol": "CFG",
+    "name": "Citizens Financial Group, Inc.",
+    "marketCap": "$22,116,728,800",
+    "fiscalQuarterEnding": "Dec/2026",
+    "epsForecast": "$1.48",
+    "noOfEsts": "9"
   },
   {
     "lastYearRptDt": "1/16/2026",
@@ -101,7 +112,7 @@
   {
     "lastYearRptDt": "1/16/2026",
     "lastYearEPS": "$2.48",
-    "time": "time-not-supplied",
+    "time": "time-after-hours",
     "symbol": "BOKF",
     "name": "BOK Financial Corporation",
     "marketCap": "$6,477,492,700",
