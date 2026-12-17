@@ -6005,3 +6005,12 @@
 2026-12-17 11:48:33 NEW 4 headlines
 2026-12-17 11:49:32 NEW 5 headlines
 2026-12-17 11:50:35 NEW 5 headlines
+2026-12-17 11:53:33 NEW 5 headlines
+2026-12-17 11:56:34 NEW 4 headlines
+2026-12-17 11:59:32 NEW 5 headlines
+2026-12-17 12:02:31 NEW 4 headlines
+2026-12-17 12:05:32 NEW 7 headlines
+2026-12-17 12:08:31 NEW 7 headlines
+2026-12-17 12:11:31 NEW 4 headlines
+2026-12-17 12:14:31 NEW 4 headlines
+2026-12-17 12:14:36 ALERT [8] Documents show Google staff feared the 'hardcore' push of Gemini to kids and safeguards were sidelined | https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show | pub=2026-12-17T01:10:17Z
