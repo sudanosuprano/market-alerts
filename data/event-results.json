@@ -64,5 +64,11 @@
     "verdict": "beat",
     "src": "headlines",
     "t": "2026-12-17T00:50:45.0091397+00:00"
+  },
+  "1797508800|GBP": {
+    "text": "Bank Rate held at 4.00% vs 4.25% expected",
+    "verdict": "hold",
+    "src": "headlines",
+    "t": "2026-12-17T12:05:19.0028113+00:00"
   }
 }
