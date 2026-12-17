@@ -6460,3 +6460,5 @@
 2026-12-18 08:20:55 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
 2026-12-18 08:20:55 NEW 2 headlines
 2026-12-18 08:21:00 ALERT [8] Lutnick says Nvidia risks significant penalties if it failed to vet chip customers; Huang affair merits probe | https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-nvidia-risks-penalties-huang-affair-merits-probe | pub=2026-12-17T21:16:46Z
+2026-12-18 08:23:56 NEW 1 headlines
+2026-12-18 08:24:01 ALERT [8] NYC Council passes bill targeting Amazon's package network; Amazon threatens $5 surcharge and exit | https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html | pub=2026-12-17T21:23:28Z
