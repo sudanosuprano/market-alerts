@@ -6286,3 +6286,12 @@
 2026-12-18 01:05:09 NEW 11 headlines
 2026-12-18 01:08:08 NEW 10 headlines
 2026-12-18 01:08:15 ALERT [8] Lutnick defends Nvidia chip handling at Senate hearing, touting 'much stronger' rules | https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories | pub=2026-12-17T14:03:00Z
+2026-12-18 01:11:08 NEW 9 headlines
+2026-12-18 01:14:07 NEW 10 headlines
+2026-12-18 01:17:08 NEW 9 headlines
+2026-12-18 01:20:07 NEW 9 headlines
+2026-12-18 01:23:08 NEW 8 headlines
+2026-12-18 01:26:08 NEW 9 headlines
+2026-12-18 01:29:08 NEW 11 headlines
+2026-12-18 01:32:08 NEW 12 headlines
+2026-12-18 01:32:13 ALERT [8] Lutnick tells Senate ex-Megaspeed exec Alice Huang will be indicted 'very soon' in Nvidia scandal | https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate | pub=2026-12-17T14:28:41Z
