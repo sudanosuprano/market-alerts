@@ -6317,3 +6317,4 @@
 2026-12-18 02:11:17 NOTE [7] BOE holds rates at 4% in surprise 5-4 vote; economists had expected a hike | https://www.bloomberg.com/news/videos/2026-12-17/boe-keeps-rates-on-hold-in-surprise-5-4-decision-video | pub=2026-12-17T12:29:00Z
 2026-12-18 02:14:09 NEW 13 headlines
 2026-12-18 02:14:16 NOTE [7] BoE surprise hold at 4% on a 5-4 vote; economists had expected a hike | https://www.bloomberg.com/news/videos/2026-12-17/boe-keeps-rates-on-hold-in-surprise-5-4-decision-video | pub=2026-12-17T12:29:00Z
+2026-12-18 02:17:09 NEW 10 headlines
