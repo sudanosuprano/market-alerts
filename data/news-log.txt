@@ -6184,3 +6184,12 @@
 2026-12-17 21:36:12 NEW 2 headlines
 2026-12-17 21:39:12 NEW 3 headlines
 2026-12-17 21:42:12 NEW 1 headlines
+2026-12-17 21:45:12 NEW 3 headlines
+2026-12-17 21:48:13 NEW 2 headlines
+2026-12-17 21:51:12 NEW 1 headlines
+2026-12-17 21:54:11 NEW 2 headlines
+2026-12-17 21:57:11 NEW 2 headlines
+2026-12-17 22:00:12 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-17 22:00:12 NEW 1 headlines
+2026-12-17 22:03:11 NEW 7 headlines
+2026-12-17 22:03:23 ALERT [8] NYC Council votes on delivery bill Amazon fought; Amazon threatened to leave city | https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html | pub=2026-12-17T11:00:01Z
