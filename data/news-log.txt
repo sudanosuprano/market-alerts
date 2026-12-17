@@ -6149,3 +6149,12 @@
 2026-12-17 20:05:57 NEW 2 headlines
 2026-12-17 20:08:53 NEW 4 headlines
 2026-12-17 20:08:58 NOTE [7] Taiwan hikes rates for first time since March 2024 amid record stock selloff over AI trade | https://www.bloomberg.com/news/articles/2026-12-17/taiwan-delivers-first-rate-hike-since-2024-despite-stock-selloff | pub=2026-12-17T08:51:25Z
+2026-12-17 20:11:53 NEW 3 headlines
+2026-12-17 20:14:54 NEW 4 headlines
+2026-12-17 20:17:54 NEW 5 headlines
+2026-12-17 20:20:54 NEW 4 headlines
+2026-12-17 20:23:54 NEW 5 headlines
+2026-12-17 20:26:59 NEW 4 headlines
+2026-12-17 20:29:54 NEW 5 headlines
+2026-12-17 20:32:54 NEW 3 headlines
+2026-12-17 20:35:54 NEW 4 headlines
