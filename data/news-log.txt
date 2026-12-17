@@ -6193,3 +6193,14 @@
 2026-12-17 22:00:12 NEW 1 headlines
 2026-12-17 22:03:11 NEW 7 headlines
 2026-12-17 22:03:23 ALERT [8] NYC Council votes on delivery bill Amazon fought; Amazon threatened to leave city | https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html | pub=2026-12-17T11:00:01Z
+2026-12-17 22:06:11 NEW 3 headlines
+2026-12-17 22:09:11 NEW 2 headlines
+2026-12-17 22:12:11 NEW 1 headlines
+2026-12-17 22:15:11 NEW 3 headlines
+2026-12-17 22:18:12 NEW 2 headlines
+2026-12-17 22:21:11 NEW 5 headlines
+2026-12-17 22:24:11 NEW 2 headlines
+2026-12-17 22:27:11 NEW 3 headlines
+2026-12-17 22:30:11 NEW 4 headlines
+2026-12-17 22:33:12 NEW 1 headlines
+2026-12-17 22:36:11 NEW 3 headlines
