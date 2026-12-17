@@ -6226,3 +6226,9 @@
 2026-12-17 23:05:11 NEW 4 headlines
 2026-12-17 23:08:11 NEW 6 headlines
 2026-12-17 23:08:17 ALERT [8] Lutnick enters Senate hearing on Nvidia scandal; lawmakers skeptical, may push him out | https://www.bloomberg.com/news/newsletters/2026-12-17/howard-lutnick-skeptical-lawmakers-meet-for-senate-brawl | pub=2026-12-17T12:05:35Z
+2026-12-17 23:11:10 NEW 4 headlines
+2026-12-17 23:14:11 NEW 7 headlines
+2026-12-17 23:17:11 NEW 7 headlines
+2026-12-17 23:20:11 NEW 7 headlines
+2026-12-17 23:23:11 NEW 7 headlines
+2026-12-17 23:23:17 NOTE [7] NYC Council votes on delivery bill Amazon fought for months; Amazon warned of exit | https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzM4c0ZpX0lJSS1Bd2tOeDBwTTRNNTVoZGx1TGtIN0wzUGlfRVJ2anhlYlRwLVBrTjRNODVfVl9NMGI0RTVKaElYc2lNRDQ2UkVvaExFUE52UGh5dldBX2dVUUNMLTFhSF81TEdPNG9Va25CV0Y5cHEtZHZFVF9fS0dfMEo3blnSAYwBQVVfeXFMTlJSbWsyZHNnY0JManBzN1VWTXdiU09jZ2RsdmM3UjFvWnBpZk5PUnBJbHRydENNUVhPS0twd2w3U29hdVozaW1wUTEzZDhIdVRudDRLM0tXT1FuRHRhY3pPc012Y0YtbTBzc1ZpNGhmV09YRDhNZ1RDVmxEWlQ2b25YY2pKbTBkZzZmbXg?oc=5 | pub=2026-12-17T11:00:01Z
