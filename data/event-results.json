@@ -76,5 +76,11 @@
     "verdict": "hike",
     "src": "headlines",
     "t": "2026-12-17T13:16:20.3913555+00:00"
+  },
+  "1797515100|EUR": {
+    "text": "ECB raised interest rates, its third hike this year; no forecast given",
+    "verdict": "hike",
+    "src": "headlines",
+    "t": "2026-12-17T13:47:14.6765507+00:00"
   }
 }
