@@ -6336,3 +6336,5 @@
 2026-12-18 02:50:30 NEW 4 headlines
 2026-12-18 02:53:30 NEW 7 headlines
 2026-12-18 02:56:35 NEW 4 headlines
+2026-12-18 02:59:30 NEW 6 headlines
+2026-12-18 02:59:35 NOTE [7] Tillis presses Lutnick at Senate Banking on H200 China export license approvals | https://www.bloomberg.com/news/videos/2026-12-17/sen-tillis-presses-lutnick-on-h200-license-approvals-video | pub=2026-12-17T15:51:05Z
