@@ -6022,3 +6022,14 @@
 2026-12-17 12:32:31 NEW 2 headlines
 2026-12-17 12:35:31 NEW 5 headlines
 2026-12-17 12:35:37 NOTE [7] US official: chip export policy, Taiwan stance unchanged despite China's Trump-Xi account | https://www.bloomberg.com/news/articles/2026-12-17/us-policy-on-chip-exports-taiwan-unchanged-official-says | pub=2026-12-17T00:54:40Z
+2026-12-17 12:38:31 NEW 3 headlines
+2026-12-17 12:41:31 NEW 2 headlines
+2026-12-17 12:44:31 NEW 5 headlines
+2026-12-17 12:47:31 NEW 3 headlines
+2026-12-17 12:50:31 NEW 2 headlines
+2026-12-17 12:53:31 NEW 3 headlines
+2026-12-17 12:56:31 NEW 3 headlines
+2026-12-17 12:59:32 NEW 3 headlines
+2026-12-17 13:02:31 NEW 2 headlines
+2026-12-17 13:05:31 NEW 2 headlines
+2026-12-17 13:08:31 NEW 1 headlines
