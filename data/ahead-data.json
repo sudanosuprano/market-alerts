@@ -28,7 +28,7 @@
       "source": "Kalshi/Polymarket prediction markets; CME FedWatch not found"
     }
   },
-  "generated": "2026-12-16T23:41:53.2067814+00:00",
+  "generated": "2026-12-17T01:06:39.5417934+00:00",
   "eventsUpdated": "2026-12-13",
   "weeks": [
     "2026-12-21",
@@ -131,7 +131,7 @@
       "day": "2027-01-12",
       "symbol": "BNY",
       "name": "The Bank Of New York Mellon Corporation ",
-      "capB": 92.0,
+      "capB": 89.0,
       "tag": "",
       "time": "TBC"
     },
@@ -139,7 +139,7 @@
       "day": "2027-01-12",
       "symbol": "DAL",
       "name": "Delta Air Lines, Inc.",
-      "capB": 54.0,
+      "capB": 53.0,
       "tag": "",
       "time": "TBC"
     },
@@ -155,7 +155,7 @@
       "day": "2027-01-14",
       "symbol": "JPM",
       "name": "J P Morgan Chase & Co",
-      "capB": 781.0,
+      "capB": 771.0,
       "tag": "",
       "time": "BMO"
     },
@@ -163,7 +163,7 @@
       "day": "2027-01-14",
       "symbol": "WFC",
       "name": "Wells Fargo & Company",
-      "capB": 222.0,
+      "capB": 220.0,
       "tag": "",
       "time": "BMO"
     },
@@ -171,7 +171,7 @@
       "day": "2027-01-14",
       "symbol": "C",
       "name": "Citigroup Inc.",
-      "capB": 176.0,
+      "capB": 173.0,
       "tag": "",
       "time": "BMO"
     },
@@ -187,7 +187,7 @@
       "day": "2027-01-15",
       "symbol": "HDB",
       "name": "HDFC Bank Limited",
-      "capB": 147.0,
+      "capB": 148.0,
       "tag": "",
       "time": "TBC"
     },
@@ -195,7 +195,7 @@
       "day": "2027-01-15",
       "symbol": "IBN",
       "name": "ICICI Bank Limited",
-      "capB": 133.0,
+      "capB": 132.0,
       "tag": "",
       "time": "TBC"
     },
@@ -203,7 +203,7 @@
       "day": "2027-01-15",
       "symbol": "USB",
       "name": "U.S. Bancorp",
-      "capB": 80.0,
+      "capB": 79.0,
       "tag": "",
       "time": "BMO"
     },
@@ -211,7 +211,7 @@
       "day": "2027-01-15",
       "symbol": "PNC",
       "name": "PNC Financial Services Group, Inc. (The)",
-      "capB": 77.0,
+      "capB": 76.0,
       "tag": "",
       "time": "BMO"
     }

@@ -5,7 +5,7 @@
     "time": "time-pre-market",
     "symbol": "JPM",
     "name": "J P Morgan Chase & Co",
-    "marketCap": "$780,988,190,000",
+    "marketCap": "$771,215,590,000",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$5.91",
     "noOfEsts": "6"
@@ -16,7 +16,7 @@
     "time": "time-pre-market",
     "symbol": "WFC",
     "name": "Wells Fargo & Company",
-    "marketCap": "$221,956,817,000",
+    "marketCap": "$219,825,504,000",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$1.85",
     "noOfEsts": "8"
@@ -27,7 +27,7 @@
     "time": "time-pre-market",
     "symbol": "C",
     "name": "Citigroup Inc.",
-    "marketCap": "$175,980,872,000",
+    "marketCap": "$172,620,808,000",
     "fiscalQuarterEnding": "Dec/2026",
     "epsForecast": "$2.39",
     "noOfEsts": "8"
@@ -38,7 +38,7 @@
     "time": "time-not-supplied",
     "symbol": "SNX",
     "name": "TD SYNNEX Corporation",
-    "marketCap": "$17,386,711,000",
+    "marketCap": "$17,335,652,400",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$5.64",
     "noOfEsts": "5"
@@ -49,7 +49,7 @@
     "time": "time-not-supplied",
     "symbol": "NEOG",
     "name": "Neogen Corporation",
-    "marketCap": "$2,233,270,780",
+    "marketCap": "$2,228,904,700",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.05",
     "noOfEsts": "3"
@@ -60,7 +60,7 @@
     "time": "time-not-supplied",
     "symbol": "SMPL",
     "name": "The Simply Good Foods Company",
-    "marketCap": "$1,139,725,700",
+    "marketCap": "$1,101,444,860",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.24",
     "noOfEsts": "3"
@@ -71,7 +71,7 @@
     "time": "time-not-supplied",
     "symbol": "GBX",
     "name": "Greenbrier Companies, Inc. (The)",
-    "marketCap": "$993,815,100",
+    "marketCap": "$982,035,580",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.38",
     "noOfEsts": "1"
@@ -82,7 +82,7 @@
     "time": "time-not-supplied",
     "symbol": "LNN",
     "name": "Lindsay Corporation",
-    "marketCap": "$942,660,480",
+    "marketCap": "$915,049,020",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.04",
     "noOfEsts": "2"
@@ -93,7 +93,7 @@
     "time": "time-not-supplied",
     "symbol": "HELE",
     "name": "Helen of Troy Limited",
-    "marketCap": "$783,820,160",
+    "marketCap": "$764,873,790",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$1.82",
     "noOfEsts": "3"
@@ -104,7 +104,7 @@
     "time": "time-not-supplied",
     "symbol": "TLRY",
     "name": "Tilray Brands, Inc.",
-    "marketCap": "$272,475,104",
+    "marketCap": "$264,337,136",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "($0.15)",
     "noOfEsts": "3"
@@ -115,7 +115,7 @@
     "time": "time-not-supplied",
     "symbol": "NTIC",
     "name": "Northern Technologies International Corporation",
-    "marketCap": "$66,559,064",
+    "marketCap": "$66,077,448",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "$0.06",
     "noOfEsts": "1"
@@ -126,7 +126,7 @@
     "time": "time-not-supplied",
     "symbol": "RYDE",
     "name": "Ryde Group Ltd.",
-    "marketCap": "$33,029,510",
+    "marketCap": "$38,448,320",
     "fiscalQuarterEnding": "Sep/2026",
     "epsForecast": "",
     "noOfEsts": "3"
@@ -137,7 +137,7 @@
     "time": "time-not-supplied",
     "symbol": "AXIL",
     "name": "AXIL Brands, Inc.",
-    "marketCap": "$27,222,496",
+    "marketCap": "$25,721,508",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "",
     "noOfEsts": "3"
@@ -148,7 +148,7 @@
     "time": "time-after-hours",
     "symbol": "EDUC",
     "name": "Educational Development Corporation",
-    "marketCap": "$6,223,224",
+    "marketCap": "$6,242,831",
     "fiscalQuarterEnding": "Nov/2026",
     "epsForecast": "",
     "noOfEsts": "3"
