@@ -6232,3 +6232,9 @@
 2026-12-17 23:20:11 NEW 7 headlines
 2026-12-17 23:23:11 NEW 7 headlines
 2026-12-17 23:23:17 NOTE [7] NYC Council votes on delivery bill Amazon fought for months; Amazon warned of exit | https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzM4c0ZpX0lJSS1Bd2tOeDBwTTRNNTVoZGx1TGtIN0wzUGlfRVJ2anhlYlRwLVBrTjRNODVfVl9NMGI0RTVKaElYc2lNRDQ2UkVvaExFUE52UGh5dldBX2dVUUNMLTFhSF81TEdPNG9Va25CV0Y5cHEtZHZFVF9fS0dfMEo3blnSAYwBQVVfeXFMTlJSbWsyZHNnY0JManBzN1VWTXdiU09jZ2RsdmM3UjFvWnBpZk5PUnBJbHRydENNUVhPS0twd2w3U29hdVozaW1wUTEzZDhIdVRudDRLM0tXT1FuRHRhY3pPc012Y0YtbTBzc1ZpNGhmV09YRDhNZ1RDVmxEWlQ2b25YY2pKbTBkZzZmbXg?oc=5 | pub=2026-12-17T11:00:01Z
+2026-12-17 23:26:11 NEW 6 headlines
+2026-12-17 23:29:11 NEW 7 headlines
+2026-12-17 23:32:12 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-17 23:32:12 NEW 6 headlines
+2026-12-17 23:35:11 NEW 8 headlines
+2026-12-17 23:35:16 NOTE [7] BOE holds rates at 4% in surprise 5-4 vote; economists had expected a hike | https://www.bloomberg.com/news/videos/2026-12-17/boe-keeps-rates-on-hold-in-surprise-5-4-decision-video | pub=2026-12-17T12:29:00Z
