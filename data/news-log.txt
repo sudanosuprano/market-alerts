@@ -6450,3 +6450,7 @@
 2026-12-18 07:53:35 NEW 12 headlines
 2026-12-18 07:56:34 NEW 9 headlines
 2026-12-18 07:59:34 NEW 12 headlines
+2026-12-18 08:02:55 NEW 12 headlines
+2026-12-18 08:05:53 NEW 3 headlines
+2026-12-18 08:08:53 NEW 2 headlines
+2026-12-18 08:09:01 NOTE [7] GOP overrides Trump's Epstein bill veto; Republicans grill Lutnick on Nvidia scandal | https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html | pub=2026-12-17T20:51:26Z
