@@ -6295,3 +6295,12 @@
 2026-12-18 01:29:08 NEW 11 headlines
 2026-12-18 01:32:08 NEW 12 headlines
 2026-12-18 01:32:13 ALERT [8] Lutnick tells Senate ex-Megaspeed exec Alice Huang will be indicted 'very soon' in Nvidia scandal | https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate | pub=2026-12-17T14:28:41Z
+2026-12-18 01:35:10 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-18 01:35:10 NEW 9 headlines
+2026-12-18 01:38:09 NEW 12 headlines
+2026-12-18 01:41:09 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-18 01:41:09 NEW 17 headlines
+2026-12-18 01:44:09 NEW 9 headlines
+2026-12-18 01:47:11 NEW 10 headlines
+2026-12-18 01:50:09 NEW 9 headlines
+2026-12-18 01:50:14 ALERT [9] PRICE: ES +0.54% in 15 min (7,150.00)
