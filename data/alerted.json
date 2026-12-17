@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-14T23:39:32",
-    "score": 8,
-    "headline": "Oracle beats earnings and guidance; cloud revenue jumps 80%"
-  },
-  {
     "time": "2026-12-15T06:56:16",
     "score": 8,
     "headline": "Alibaba exec's firm was a big client of alleged Nvidia smuggler's affiliates"
@@ -248,5 +243,10 @@
     "time": "2026-12-17T17:20:38",
     "score": 8,
     "headline": "Senators summon Nvidia board members and GC Tim Teter to public hearing in 6 weeks"
+  },
+  {
+    "time": "2026-12-17T18:02:38",
+    "score": 8,
+    "headline": "Warren wants testimony from Bessent and Rubio on the Nvidia chip scandal"
   }
 ]

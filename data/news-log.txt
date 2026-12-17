@@ -6384,3 +6384,7 @@
 2026-12-18 04:47:32 NEW 2 headlines
 2026-12-18 04:50:31 NEW 3 headlines
 2026-12-18 04:53:32 NEW 3 headlines
+2026-12-18 04:56:32 NEW 6 headlines
+2026-12-18 04:59:32 NEW 8 headlines
+2026-12-18 05:02:33 NEW 5 headlines
+2026-12-18 05:02:38 ALERT [8] Warren wants testimony from Bessent and Rubio on the Nvidia chip scandal | https://www.bloomberg.com/news/videos/2026-12-17/want-to-hear-from-bessent-rubio-on-nvidia-sen-warren-video | pub=2026-12-17T17:55:11Z
