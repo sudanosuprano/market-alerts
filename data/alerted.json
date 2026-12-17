@@ -1,15 +1,5 @@
 [
   {
-    "time": "2026-12-14T02:27:34",
-    "score": 8,
-    "headline": "Reports of a second romantic scandal involving Nvidia's Huang, alongside the new probe news"
-  },
-  {
-    "time": "2026-12-14T03:12:33",
-    "score": 8,
-    "headline": "Trump says US could go on 'offensive' against Iran as war enters tenth month"
-  },
-  {
     "time": "2026-12-14T12:34:02",
     "score": 8,
     "headline": "Politico: Meta's Project Vellum trained AI on millions of books without paying authors"
@@ -248,5 +238,15 @@
     "time": "2026-12-17T14:32:14",
     "score": 8,
     "headline": "Lutnick tells Senate ex-Megaspeed exec Alice Huang will be indicted 'very soon' in Nvidia scandal"
+  },
+  {
+    "time": "2026-12-17T15:08:26",
+    "score": 8,
+    "headline": "Lutnick says Megaspeed smuggled Nvidia chips into China; Alice Huang should be indicted"
+  },
+  {
+    "time": "2026-12-17T15:08:26",
+    "score": 8,
+    "headline": "NYT probe: Nvidia's secretive, high-pressure influence campaign reshaped US AI rules"
   }
 ]
