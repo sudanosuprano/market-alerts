@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-15T10:15:10",
-    "score": 8,
-    "headline": "Meta fined €275M by French watchdog for abusing dominance in local ad market"
-  },
-  {
     "time": "2026-12-15T16:32:32",
     "score": 8,
     "headline": "Core wholesale prices rose 0.4% in November, hotter than expected, keeping a January Fed hike in play"
@@ -248,5 +243,10 @@
     "time": "2026-12-17T20:17:42",
     "score": 8,
     "headline": "Lutnick tells Senate Nvidia chips 'unlikely' went directly to China; tech adds $1.5T"
+  },
+  {
+    "time": "2026-12-17T21:21:00",
+    "score": 8,
+    "headline": "Lutnick says Nvidia risks significant penalties if it failed to vet chip customers; Huang affair merits probe"
   }
 ]

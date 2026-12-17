@@ -6454,3 +6454,9 @@
 2026-12-18 08:05:53 NEW 3 headlines
 2026-12-18 08:08:53 NEW 2 headlines
 2026-12-18 08:09:01 NOTE [7] GOP overrides Trump's Epstein bill veto; Republicans grill Lutnick on Nvidia scandal | https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html | pub=2026-12-17T20:51:26Z
+2026-12-18 08:11:54 NEW 2 headlines
+2026-12-18 08:14:55 NEW 1 headlines
+2026-12-18 08:17:54 NEW 1 headlines
+2026-12-18 08:20:55 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-18 08:20:55 NEW 2 headlines
+2026-12-18 08:21:00 ALERT [8] Lutnick says Nvidia risks significant penalties if it failed to vet chip customers; Huang affair merits probe | https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-nvidia-risks-penalties-huang-affair-merits-probe | pub=2026-12-17T21:16:46Z
