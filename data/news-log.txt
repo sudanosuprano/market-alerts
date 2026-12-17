@@ -6087,3 +6087,11 @@
 2026-12-17 16:44:51 NEW 1 headlines
 2026-12-17 16:47:51 NEW 2 headlines
 2026-12-17 17:05:52 NEW 1 headlines
+2026-12-17 17:08:51 NEW 1 headlines
+2026-12-17 17:14:51 NEW 1 headlines
+2026-12-17 17:20:51 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-17 17:23:51 NEW 1 headlines
+2026-12-17 17:29:50 NEW 1 headlines
+2026-12-17 17:32:50 NEW 1 headlines
+2026-12-17 17:35:51 NEW 3 headlines
+2026-12-17 17:38:50 NEW 1 headlines
