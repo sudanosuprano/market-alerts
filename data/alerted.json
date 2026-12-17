@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-12T14:09:52",
-    "score": 8,
-    "headline": "OIL: Iran expands attacks to throttle Gulf exports; ships struck off Fujairah"
-  },
-  {
     "time": "2026-12-13T13:44:27",
     "score": 8,
     "headline": "OIL: Iran says three tankers hit mines and caught fire in Hormuz despite US escorts"
@@ -248,5 +243,10 @@
     "time": "2026-12-17T12:04:18",
     "score": 8,
     "headline": "Hon Hai fires all staff at unit linked to alleged sale of stolen Nvidia chips to China"
+  },
+  {
+    "time": "2026-12-17T12:08:17",
+    "score": 8,
+    "headline": "Lutnick enters Senate hearing on Nvidia scandal; lawmakers skeptical, may push him out"
   }
 ]
