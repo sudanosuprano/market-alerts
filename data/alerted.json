@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-12T10:18:50",
-    "score": 9,
-    "headline": "Fed unanimously raises rates, signals more hikes likely in 2027 as inflation persists"
-  },
-  {
     "time": "2026-12-12T14:09:52",
     "score": 8,
     "headline": "OIL: Iran expands attacks to throttle Gulf exports; ships struck off Fujairah"
@@ -248,5 +243,10 @@
     "time": "2026-12-17T12:00:18",
     "score": 8,
     "headline": "Lutnick took a softer line on Nvidia as calls for tougher chip controls grew"
+  },
+  {
+    "time": "2026-12-17T12:04:18",
+    "score": 8,
+    "headline": "Hon Hai fires all staff at unit linked to alleged sale of stolen Nvidia chips to China"
   }
 ]
