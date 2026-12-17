@@ -5972,3 +5972,18 @@
 2026-12-17 10:58:32 NEW 8 headlines
 2026-12-17 11:01:33 NEW 6 headlines
 2026-12-17 11:01:39 NOTE [7] Sen. Welch says Commerce Sec. Lutnick should lose his job over China chip export handling | https://www.bloomberg.com/news/videos/2026-12-16/sen-welch-says-lutnick-should-lose-his-job-video | pub=2026-12-16T23:56:14Z
+2026-12-17 11:04:32 NEW 4 headlines
+2026-12-17 11:07:32 NEW 5 headlines
+2026-12-17 11:10:32 NEW 6 headlines
+2026-12-17 11:13:32 NEW 5 headlines
+2026-12-17 11:16:32 NEW 5 headlines
+2026-12-17 11:19:32 NEW 5 headlines
+2026-12-17 11:22:32 NEW 5 headlines
+2026-12-17 11:25:32 NEW 6 headlines
+2026-12-17 11:26:33 NEW 4 headlines
+2026-12-17 11:27:32 NEW 3 headlines
+2026-12-17 11:28:32 NEW 3 headlines
+2026-12-17 11:29:32 NEW 4 headlines
+2026-12-17 11:30:31 NEW 3 headlines
+2026-12-17 11:31:32 NEW 4 headlines
+2026-12-17 11:32:32 NEW 3 headlines
