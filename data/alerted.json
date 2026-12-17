@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-14T23:15:27",
-    "score": 8,
-    "headline": "White House aides helped Trump reassure Nvidia about CEO Huang (NYT)"
-  },
-  {
     "time": "2026-12-14T23:39:32",
     "score": 8,
     "headline": "Oracle beats earnings and guidance; cloud revenue jumps 80%"
@@ -248,5 +243,10 @@
     "time": "2026-12-17T16:47:38",
     "score": 8,
     "headline": "Lutnick says Nvidia CEO Jensen Huang should not be indicted; denies holding up Megaspeed listing"
+  },
+  {
+    "time": "2026-12-17T17:20:38",
+    "score": 8,
+    "headline": "Senators summon Nvidia board members and GC Tim Teter to public hearing in 6 weeks"
   }
 ]

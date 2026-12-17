@@ -6370,3 +6370,6 @@
 2026-12-18 04:11:32 NEW 3 headlines
 2026-12-18 04:14:32 NEW 4 headlines
 2026-12-18 04:14:38 NOTE [7] BoE holds rates, but 4 of 9 MPC members vote for an immediate hike | https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-s-next-move-hangs-on-whether-inflation-hits-home | pub=2026-12-17T17:04:23Z
+2026-12-18 04:17:32 NEW 4 headlines
+2026-12-18 04:20:31 NEW 3 headlines
+2026-12-18 04:20:37 ALERT [8] Senators summon Nvidia board members and GC Tim Teter to public hearing in 6 weeks | https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify | pub=2026-12-17T17:11:42Z
