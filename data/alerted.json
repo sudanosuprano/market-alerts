@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-14T19:39:29",
-    "score": 8,
-    "headline": "Four bipartisan senators push for immediate halt of Nvidia AI chip sales to China and Southeast Asia"
-  },
-  {
     "time": "2026-12-14T21:51:27",
     "score": 8,
     "headline": "Jensen Huang pulls out of Trump's G20 gathering, skipping the Mar-a-Lago dinner"
@@ -248,5 +243,10 @@
     "time": "2026-12-17T16:29:39",
     "score": 8,
     "headline": "Lutnick: Commerce wanted many firms blacklisted, trade team waited; Van Hollen presses"
+  },
+  {
+    "time": "2026-12-17T16:41:39",
+    "score": 8,
+    "headline": "Sen. Andy Kim calls for Lutnick's resignation over Nvidia scandal at Senate hearing"
   }
 ]
