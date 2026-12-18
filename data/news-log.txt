@@ -7007,3 +7007,5 @@
 2026-12-19 07:35:56 NEW 3 headlines
 2026-12-19 07:38:56 NEW 2 headlines
 2026-12-19 07:41:56 NEW 4 headlines
+2026-12-19 07:44:56 NEW 3 headlines
+2026-12-19 07:45:02 ALERT [8] Senate panel demands intelligence reports on chip diversion to China (Nvidia probe) | https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html | pub=2026-12-18T20:41:04Z
