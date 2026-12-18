@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-16T03:57:21",
-    "score": 8,
-    "headline": "NY Attorney General opens probe into Nvidia over Huang's affairs and Megaspeed dealings"
-  },
-  {
     "time": "2026-12-16T04:57:21",
     "score": 8,
     "headline": "China's state media says Trump vowed to 'cooperate' on chips at Xi dinner"
@@ -248,5 +243,10 @@
     "time": "2026-12-18T16:59:33",
     "score": 8,
     "headline": "Nvidia board tells Congress it had to bring back CEO Jensen Huang"
+  },
+  {
+    "time": "2026-12-18T17:59:37",
+    "score": 8,
+    "headline": "Commerce blacklists Megaspeed Indonesia and dozens more entities after Lutnick hearing"
   }
 ]

@@ -6941,3 +6941,13 @@
 2026-12-19 04:26:29 NEW 3 headlines
 2026-12-19 04:29:30 NEW 6 headlines
 2026-12-19 04:32:30 NEW 6 headlines
+2026-12-19 04:35:29 NEW 6 headlines
+2026-12-19 04:38:30 NEW 5 headlines
+2026-12-19 04:41:30 NEW 4 headlines
+2026-12-19 04:44:30 NEW 5 headlines
+2026-12-19 04:47:30 NEW 7 headlines
+2026-12-19 04:50:30 NEW 4 headlines
+2026-12-19 04:53:29 NEW 4 headlines
+2026-12-19 04:56:29 NEW 4 headlines
+2026-12-19 04:59:30 NEW 6 headlines
+2026-12-19 04:59:37 ALERT [8] Commerce blacklists Megaspeed Indonesia and dozens more entities after Lutnick hearing | https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html | pub=2026-12-18T17:58:55Z
