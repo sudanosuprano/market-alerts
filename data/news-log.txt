@@ -6873,3 +6873,14 @@
 2026-12-19 01:11:34 ALERT [8] Fed's Williams: rates likely have to climb further as booming demand fuels inflation | https://www.bloomberg.com/news/articles/2026-12-18/fed-s-williams-says-interest-rates-likely-have-to-move-higher | pub=2026-12-18T13:51:03Z
 2026-12-19 01:14:26 NEW 3 headlines
 2026-12-19 01:14:31 ALERT [8] Lutnick blames Nvidia for chip smuggling to China, says company needed to do more | https://www.bloomberg.com/news/newsletters/2026-12-18/lutnick-shifts-blame-on-nvidia-chip-smuggling | pub=2026-12-18T12:02:02Z
+2026-12-19 01:17:26 NEW 6 headlines
+2026-12-19 01:20:26 NEW 5 headlines
+2026-12-19 01:23:27 NEW 5 headlines
+2026-12-19 01:26:26 NEW 3 headlines
+2026-12-19 01:29:27 NEW 5 headlines
+2026-12-19 01:32:27 NEW 5 headlines
+2026-12-19 01:35:26 NEW 4 headlines
+2026-12-19 01:38:27 NEW 6 headlines
+2026-12-19 01:41:27 NEW 5 headlines
+2026-12-19 01:44:28 NEW 5 headlines
+2026-12-19 01:47:28 NEW 5 headlines
