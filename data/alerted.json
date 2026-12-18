@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-16T07:13:41",
-    "score": 8,
-    "headline": "Trump tells Xi US is willing to export more AI chips to China, per Xinhua"
-  },
-  {
     "time": "2026-12-16T12:40:54",
     "score": 8,
     "headline": "Four states sue Anthropic, OpenAI, Meta, SpaceX over AI safety; seek mandatory oversight"
@@ -248,5 +243,10 @@
     "time": "2026-12-18T20:45:02",
     "score": 8,
     "headline": "Senate panel demands intelligence reports on chip diversion to China (Nvidia probe)"
+  },
+  {
+    "time": "2026-12-18T21:54:02",
+    "score": 8,
+    "headline": "Bessent spoke to Nvidia board while it weighed reinstating Huang as CEO, letter says"
   }
 ]
