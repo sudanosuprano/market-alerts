@@ -7058,3 +7058,8 @@
 2026-12-19 09:50:55 NEW 2 headlines
 2026-12-19 09:53:56 NEW 5 headlines
 2026-12-19 09:56:55 NEW 3 headlines
+2026-12-19 09:59:56 NEW 2 headlines
+2026-12-19 10:02:56 NEW 4 headlines
+2026-12-19 10:05:56 NEW 2 headlines
+2026-12-19 10:08:56 NEW 4 headlines
+2026-12-19 10:09:00 ALERT [8] Trump threatens to pull US troops from South Korea unless trade deficit deal is reached | https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit | pub=2026-12-18T22:57:06Z
