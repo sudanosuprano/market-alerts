@@ -6771,3 +6771,10 @@
 2026-12-18 20:47:00 NEW 4 headlines
 2026-12-18 20:50:01 NEW 4 headlines
 2026-12-18 20:50:07 NOTE [7] Micron's cautious outlook sparks fears the AI memory boom is peaking; futures slip | https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?mod=rss_markets_main | pub=2026-12-18T09:45:00Z
+2026-12-18 20:53:01 NEW 4 headlines
+2026-12-18 20:56:01 NEW 3 headlines
+2026-12-18 20:59:01 NEW 4 headlines
+2026-12-18 21:02:01 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-18 21:02:01 NEW 7 headlines
+2026-12-18 21:02:08 NOTE [7] Micron guidance disappoints, reviving fears the AI boom may be peaking | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main | pub=2026-12-18T09:49:04Z
+2026-12-18 21:02:08 ALERT [8] OIL: Iran tanker attacks spread beyond Hormuz; Brent near $90, up over 5% this week | https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html | pub=2026-12-18T09:54:53Z
