@@ -6918,3 +6918,15 @@
 2026-12-19 03:20:29 NEW 4 headlines
 2026-12-19 03:23:29 NEW 3 headlines
 2026-12-19 03:26:28 NEW 4 headlines
+2026-12-19 03:29:29 NEW 5 headlines
+2026-12-19 03:32:29 NEW 4 headlines
+2026-12-19 03:35:29 NEW 4 headlines
+2026-12-19 03:38:29 NEW 5 headlines
+2026-12-19 03:41:29 NEW 6 headlines
+2026-12-19 03:44:30 NEW 4 headlines
+2026-12-19 03:47:30 NEW 3 headlines
+2026-12-19 03:50:29 NEW 4 headlines
+2026-12-19 03:53:29 NEW 4 headlines
+2026-12-19 03:56:29 NEW 5 headlines
+2026-12-19 03:59:29 NEW 4 headlines
+2026-12-19 03:59:33 ALERT [8] Nvidia board tells Congress it had to bring back CEO Jensen Huang | https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html | pub=2026-12-18T16:52:28Z
