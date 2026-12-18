@@ -6851,3 +6851,7 @@
 2026-12-19 00:17:00 NEW 9 headlines
 2026-12-19 00:20:00 NEW 12 headlines
 2026-12-19 00:20:06 NOTE [7] Micron's cautious outlook pulls Nasdaq futures lower on fears the AI memory boom is peaking | https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?mod=rss_markets_main | pub=2026-12-18T13:15:00Z
+2026-12-19 00:23:00 NEW 9 headlines
+2026-12-19 00:26:00 NEW 10 headlines
+2026-12-19 00:29:01 NEW 10 headlines
+2026-12-19 00:29:08 ALERT [8] Nvidia asks AI cloud providers to report suspected export-control violations by their customers | https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html | pub=2026-12-18T13:21:41Z
