@@ -6564,3 +6564,17 @@
 2026-12-18 12:35:57 NEW 5 headlines
 2026-12-18 12:38:57 NEW 5 headlines
 2026-12-18 12:41:56 NEW 4 headlines
+2026-12-18 12:44:57 NEW 4 headlines
+2026-12-18 12:47:56 NEW 4 headlines
+2026-12-18 12:50:56 NEW 6 headlines
+2026-12-18 12:53:56 NEW 3 headlines
+2026-12-18 12:56:57 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-18 12:56:57 NEW 3 headlines
+2026-12-18 12:59:57 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-18 12:59:57 NEW 3 headlines
+2026-12-18 13:02:57 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-18 13:02:57 NEW 4 headlines
+2026-12-18 13:05:56 NEW 6 headlines
+2026-12-18 13:08:56 NEW 3 headlines
+2026-12-18 13:11:56 NEW 4 headlines
+2026-12-18 13:14:57 NEW 2 headlines
