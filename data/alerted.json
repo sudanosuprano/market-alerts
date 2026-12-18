@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-16T04:57:21",
-    "score": 8,
-    "headline": "China's state media says Trump vowed to 'cooperate' on chips at Xi dinner"
-  },
-  {
     "time": "2026-12-16T07:10:39",
     "score": 8,
     "headline": "Trump calls Nvidia CEO Huang a 'genius with a chip' but jabs 'maybe not with other things' at G20"
@@ -248,5 +243,10 @@
     "time": "2026-12-18T17:59:37",
     "score": 8,
     "headline": "Commerce blacklists Megaspeed Indonesia and dozens more entities after Lutnick hearing"
+  },
+  {
+    "time": "2026-12-18T20:09:00",
+    "score": 8,
+    "headline": "OIL: IRGC declares 'new phase' of managing Strait of Hormuz after tanker attacks spread"
   }
 ]
