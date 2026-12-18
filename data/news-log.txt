@@ -6778,3 +6778,14 @@
 2026-12-18 21:02:01 NEW 7 headlines
 2026-12-18 21:02:08 NOTE [7] Micron guidance disappoints, reviving fears the AI boom may be peaking | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main | pub=2026-12-18T09:49:04Z
 2026-12-18 21:02:08 ALERT [8] OIL: Iran tanker attacks spread beyond Hormuz; Brent near $90, up over 5% this week | https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html | pub=2026-12-18T09:54:53Z
+2026-12-18 21:05:01 NEW 11 headlines
+2026-12-18 21:08:01 NEW 5 headlines
+2026-12-18 21:11:01 NEW 8 headlines
+2026-12-18 21:14:01 NEW 5 headlines
+2026-12-18 21:17:01 NEW 3 headlines
+2026-12-18 21:20:01 NEW 4 headlines
+2026-12-18 21:23:00 NEW 4 headlines
+2026-12-18 21:26:00 NEW 6 headlines
+2026-12-18 21:29:01 NEW 4 headlines
+2026-12-18 21:32:00 NEW 5 headlines
+2026-12-18 21:35:00 NEW 6 headlines
