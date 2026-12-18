@@ -6647,3 +6647,14 @@
 2026-12-18 16:56:40 NEW 1 headlines
 2026-12-18 16:59:39 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
 2026-12-18 16:59:39 NEW 1 headlines
+2026-12-18 17:02:39 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 17:02:39 NEW 3 headlines
+2026-12-18 17:05:39 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 17:05:39 NEW 3 headlines
+2026-12-18 17:08:41 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 17:08:41 NEW 3 headlines
+2026-12-18 17:11:41 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 17:11:41 NEW 4 headlines
+2026-12-18 17:14:39 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 17:14:39 NEW 3 headlines
+2026-12-18 17:14:43 NOTE [7] Bank of Japan raises rates to 31-year high as inflation accelerates | https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1 | pub=2026-12-18T04:19:52Z
