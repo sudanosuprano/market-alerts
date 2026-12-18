@@ -7063,3 +7063,11 @@
 2026-12-19 10:05:56 NEW 2 headlines
 2026-12-19 10:08:56 NEW 4 headlines
 2026-12-19 10:09:00 ALERT [8] Trump threatens to pull US troops from South Korea unless trade deficit deal is reached | https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit | pub=2026-12-18T22:57:06Z
+2026-12-19 10:11:57 NEW 4 headlines
+2026-12-19 10:14:57 NEW 4 headlines
+2026-12-19 10:17:57 NEW 5 headlines
+2026-12-19 10:20:57 NEW 5 headlines
+2026-12-19 10:23:57 NEW 4 headlines
+2026-12-19 10:26:58 NEW 4 headlines
+2026-12-19 10:29:57 NEW 7 headlines
+2026-12-19 10:30:06 ALERT [8] Trump renews push to fire Fed Governor Lisa Cook; White House decision due soon | https://www.bloomberg.com/news/articles/2026-12-18/trump-renews-wish-to-fire-fed-s-lisa-cook-with-report-due-soon | pub=2026-12-18T23:25:07Z

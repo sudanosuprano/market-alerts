@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-16T13:04:55",
-    "score": 8,
-    "headline": "Senate grills Commerce Sec. Lutnick over Nvidia tomorrow; he may be pushed out"
-  },
-  {
     "time": "2026-12-16T14:08:54",
     "score": 8,
     "headline": "Trump: 'I don't want to preside over a depression' while defending Nvidia CEO Huang"
@@ -248,5 +243,10 @@
     "time": "2026-12-18T23:09:00",
     "score": 8,
     "headline": "Trump threatens to pull US troops from South Korea unless trade deficit deal is reached"
+  },
+  {
+    "time": "2026-12-18T23:30:06",
+    "score": 8,
+    "headline": "Trump renews push to fire Fed Governor Lisa Cook; White House decision due soon"
   }
 ]
