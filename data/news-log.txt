@@ -6962,3 +6962,13 @@
 2026-12-19 05:26:30 NEW 3 headlines
 2026-12-19 05:29:29 NEW 3 headlines
 2026-12-19 05:32:30 NEW 3 headlines
+2026-12-19 05:35:30 NEW 2 headlines
+2026-12-19 05:38:30 NEW 5 headlines
+2026-12-19 05:41:30 NEW 3 headlines
+2026-12-19 05:44:30 NEW 3 headlines
+2026-12-19 05:47:29 NEW 2 headlines
+2026-12-19 05:50:29 NEW 4 headlines
+2026-12-19 05:53:29 NEW 2 headlines
+2026-12-19 05:56:30 NEW 3 headlines
+2026-12-19 05:59:30 NEW 6 headlines
+2026-12-19 05:59:37 NOTE [7] Micron outlook derails Wall Street rally as Nvidia deepens cabinet divisions | https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-open-interest-12-18-2026-video | pub=2026-12-18T18:16:29Z
