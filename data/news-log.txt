@@ -6687,3 +6687,25 @@
 2026-12-18 17:33:45 NEW 2 headlines
 2026-12-18 17:34:50 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
 2026-12-18 17:34:50 NEW 2 headlines
+2026-12-18 17:37:40 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 17:37:40 NEW 3 headlines
+2026-12-18 17:40:40 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 17:40:40 NEW 3 headlines
+2026-12-18 17:43:40 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 17:43:40 NEW 4 headlines
+2026-12-18 17:46:40 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 17:46:40 NEW 2 headlines
+2026-12-18 17:49:40 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 17:49:40 NEW 2 headlines
+2026-12-18 17:52:39 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 17:52:39 NEW 4 headlines
+2026-12-18 17:55:40 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 17:55:40 NEW 2 headlines
+2026-12-18 17:58:41 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 17:58:41 NEW 2 headlines
+2026-12-18 18:01:42 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 18:01:42 NEW 4 headlines
+2026-12-18 18:04:38 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 18:04:38 NEW 2 headlines
+2026-12-18 18:07:38 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 18:07:38 NEW 2 headlines
