@@ -6525,3 +6525,7 @@
 2026-12-18 11:05:59 NEW 8 headlines
 2026-12-18 11:08:58 NEW 7 headlines
 2026-12-18 11:11:58 NEW 8 headlines
+2026-12-18 11:14:58 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-18 11:14:58 NEW 8 headlines
+2026-12-18 11:17:57 NEW 6 headlines
+2026-12-18 11:18:03 NOTE [7] Sen. Ricketts seeks more testimony on Megaspeed timeline in Nvidia chip scandal | https://www.bloomberg.com/news/videos/2026-12-18/sen-ricketts-seeks-more-testimony-on-megaspeed-timeline-video | pub=2026-12-18T00:12:34Z
