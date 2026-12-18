@@ -7031,3 +7031,5 @@
 2026-12-19 08:41:56 NEW 5 headlines
 2026-12-19 08:44:56 NEW 5 headlines
 2026-12-19 08:47:56 NEW 7 headlines
+2026-12-19 08:50:56 NEW 3 headlines
+2026-12-19 08:51:02 NOTE [7] Prosecutors: two Citi staffers led bank into $1B loan scheme tied to Russian state lender | https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=rss_markets_main | pub=2026-12-18T21:32:00Z
