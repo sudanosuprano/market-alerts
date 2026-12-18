@@ -94,5 +94,11 @@
     "verdict": "hike",
     "src": "headlines",
     "t": "2026-12-18T06:34:56.2484932+00:00"
+  },
+  "1797606000|USD": {
+    "text": "Consumer sentiment rose to 10-month high, exceeded forecasts; exact figure not in headlines",
+    "verdict": "beat",
+    "src": "headlines",
+    "t": "2026-12-18T15:05:37.3756618+00:00"
   }
 }
