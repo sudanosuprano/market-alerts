@@ -6709,3 +6709,23 @@
 2026-12-18 18:04:38 NEW 2 headlines
 2026-12-18 18:07:38 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
 2026-12-18 18:07:38 NEW 2 headlines
+2026-12-18 18:10:42 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 18:10:42 NEW 3 headlines
+2026-12-18 18:13:41 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 18:13:41 NEW 4 headlines
+2026-12-18 18:16:42 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 18:16:42 NEW 2 headlines
+2026-12-18 18:19:43 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 18:19:43 NEW 4 headlines
+2026-12-18 18:22:43 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 18:22:43 NEW 2 headlines
+2026-12-18 18:25:43 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 18:25:43 NEW 2 headlines
+2026-12-18 18:28:39 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 18:28:39 NEW 2 headlines
+2026-12-18 18:31:33 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-18 18:31:33 NEW 1 headlines
+2026-12-18 18:34:41 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 18:34:41 NEW 1 headlines
+2026-12-18 18:37:40 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 18:37:40 NEW 3 headlines
