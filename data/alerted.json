@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-16T01:21:22",
-    "score": 8,
-    "headline": "Trump: Huang 'ten years ahead' of rivals; mistreating him could push him to China"
-  },
-  {
     "time": "2026-12-16T01:30:21",
     "score": 8,
     "headline": "Trump says he raised Huang allegations with Xi, blames the row for hurting the US economy"
@@ -248,5 +243,10 @@
     "time": "2026-12-18T14:11:34",
     "score": 8,
     "headline": "Fed's Williams: rates likely have to climb further as booming demand fuels inflation"
+  },
+  {
+    "time": "2026-12-18T14:14:31",
+    "score": 8,
+    "headline": "Lutnick blames Nvidia for chip smuggling to China, says company needed to do more"
   }
 ]
