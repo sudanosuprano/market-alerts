@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-15T19:53:59",
-    "score": 8,
-    "headline": "NY Fed's Williams points to more rate hikes, citing AI's impact on inflation"
-  },
-  {
     "time": "2026-12-15T23:14:56",
     "score": 9,
     "headline": "Trump says Nvidia board was right to rehire CEO Huang after affair-linked resignation"
@@ -248,5 +243,10 @@
     "time": "2026-12-18T01:09:03",
     "score": 8,
     "headline": "Sen. Gallego calls Lutnick's Nvidia/Megaspeed testimony a 'cover-up'"
+  },
+  {
+    "time": "2026-12-18T06:27:47",
+    "score": 8,
+    "headline": "Bank of Japan raises rates to 31-year high as Japanese inflation accelerates"
   }
 ]
