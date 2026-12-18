@@ -7071,3 +7071,6 @@
 2026-12-19 10:26:58 NEW 4 headlines
 2026-12-19 10:29:57 NEW 7 headlines
 2026-12-19 10:30:06 ALERT [8] Trump renews push to fire Fed Governor Lisa Cook; White House decision due soon | https://www.bloomberg.com/news/articles/2026-12-18/trump-renews-wish-to-fire-fed-s-lisa-cook-with-report-due-soon | pub=2026-12-18T23:25:07Z
+2026-12-19 10:32:58 NEW 5 headlines
+2026-12-19 10:35:57 NEW 7 headlines
+2026-12-19 10:36:05 NOTE [7] House's French Hill: Nvidia chip probe not over; lawmakers still lack answers after Huang's classified testimony | https://www.bloomberg.com/news/videos/2026-12-18/hill-says-nvidia-chip-investigation-is-not-over-video | pub=2026-12-18T23:31:41Z
