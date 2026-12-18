@@ -6661,3 +6661,6 @@
 2026-12-18 17:17:41 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
 2026-12-18 17:17:41 NEW 3 headlines
 2026-12-18 17:17:45 NOTE [7] Bank of Japan raises rates to 31-year high as Japan inflation accelerates | https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1 | pub=2026-12-18T04:19:52Z
+2026-12-18 17:20:37 FEED_ERROR Google News Business : Response status code does not indicate success: 503 (Service Unavailable).
+2026-12-18 17:20:37 NEW 3 headlines
+2026-12-18 17:20:41 NOTE [7] Bank of Japan raises rates a quarter point to a 31-year high as inflation accelerates | https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1 | pub=2026-12-18T04:19:52Z
