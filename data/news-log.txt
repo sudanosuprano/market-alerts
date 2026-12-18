@@ -6537,3 +6537,8 @@
 2026-12-18 11:35:58 NEW 6 headlines
 2026-12-18 11:38:58 NEW 5 headlines
 2026-12-18 11:39:05 NOTE [7] Sen. Gallego calls Lutnick's Nvidia/Megaspeed testimony a 'cover-up' | https://www.bloomberg.com/news/videos/2026-12-18/sen-gallego-calls-lutnick-testimony-a-cover-up-video | pub=2026-12-18T00:20:34Z
+2026-12-18 11:41:58 NEW 5 headlines
+2026-12-18 11:44:58 NEW 5 headlines
+2026-12-18 11:48:00 NEW 6 headlines
+2026-12-18 11:51:00 NEW 6 headlines
+2026-12-18 11:51:06 NOTE [7] Sen. Gallego calls Lutnick's Nvidia testimony a 'cover-up' in Senate Banking fight | https://www.bloomberg.com/news/videos/2026-12-18/sen-gallego-calls-lutnick-testimony-a-cover-up-video | pub=2026-12-18T00:20:34Z
