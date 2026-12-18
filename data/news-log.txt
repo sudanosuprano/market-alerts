@@ -6991,3 +6991,5 @@
 2026-12-19 06:44:31 NEW 5 headlines
 2026-12-19 06:47:31 NEW 5 headlines
 2026-12-19 06:50:30 NEW 5 headlines
+2026-12-19 06:53:58 NEW 8 headlines
+2026-12-19 06:54:06 NOTE [7] Romania: three cargo ships hit by aerial drones in Black Sea, serious escalation | https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea | pub=2026-12-18T19:36:58Z
