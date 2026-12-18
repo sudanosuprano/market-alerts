@@ -6996,3 +6996,14 @@
 2026-12-19 07:02:56 NEW 2 headlines
 2026-12-19 07:08:55 NEW 1 headlines
 2026-12-19 07:09:00 ALERT [8] OIL: IRGC declares 'new phase' of managing Strait of Hormuz after tanker attacks spread | https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html | pub=2026-12-18T20:06:55Z
+2026-12-19 07:11:55 NEW 2 headlines
+2026-12-19 07:14:55 NEW 1 headlines
+2026-12-19 07:17:56 NEW 3 headlines
+2026-12-19 07:20:56 NEW 1 headlines
+2026-12-19 07:23:56 NEW 4 headlines
+2026-12-19 07:26:56 NEW 1 headlines
+2026-12-19 07:29:56 NEW 3 headlines
+2026-12-19 07:32:56 NEW 3 headlines
+2026-12-19 07:35:56 NEW 3 headlines
+2026-12-19 07:38:56 NEW 2 headlines
+2026-12-19 07:41:56 NEW 4 headlines
