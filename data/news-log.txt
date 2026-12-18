@@ -6762,3 +6762,12 @@
 2026-12-18 20:23:01 NEW 4 headlines
 2026-12-18 20:26:00 NEW 2 headlines
 2026-12-18 20:29:01 NEW 3 headlines
+2026-12-18 20:32:02 FEED_ERROR Google News Business : Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-18 20:32:02 NEW 3 headlines
+2026-12-18 20:35:01 NEW 4 headlines
+2026-12-18 20:38:00 NEW 3 headlines
+2026-12-18 20:41:00 NEW 3 headlines
+2026-12-18 20:44:00 NEW 3 headlines
+2026-12-18 20:47:00 NEW 4 headlines
+2026-12-18 20:50:01 NEW 4 headlines
+2026-12-18 20:50:07 NOTE [7] Micron's cautious outlook sparks fears the AI memory boom is peaking; futures slip | https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?mod=rss_markets_main | pub=2026-12-18T09:45:00Z
