@@ -7116,3 +7116,6 @@
 2026-12-19 12:36:44 NEW 2 headlines
 2026-12-19 12:57:42 NEW 2 headlines
 2026-12-19 12:57:48 ALERT [8] Tesla loses bid to overturn California DMV ruling it misled buyers on Autopilot | https://www.bloomberg.com/news/articles/2026-12-19/tesla-falters-in-california-dmv-fight-over-autopilot-marketing | pub=2026-12-19T01:13:03Z
+2026-12-19 13:03:44 NEW 1 headlines
+2026-12-19 13:06:42 NEW 2 headlines
+2026-12-19 13:06:47 ALERT [8] Nvidia gives new details of White House pressure campaign to reinstate CEO Jensen Huang | https://news.google.com/rss/articles/CBMivwFBVV95cUxOZVdwdG5WNTdnWlRjX0FGQklkM3dlbDRZN3JHU0owOHJidlBNYlhxODFsbU1RU1ZPQTlWZU5YTW8xb3VWX3JwT0hKWnducVpnLW5jaEtTcUhaVWRZZVFUa2dZUExoMUk0SkFvRldzRVBRa1cxdk4xV1ZmYmZRclViZWtmQUFHc0FUNzR0ZjNSaGMxd05ZdzY5MjQ1RVY5ZHhsWkNLamZraGFIaXNGTmh1Z3p2c0FteEI2T2pZVW9fSQ?oc=5 | pub=2026-12-19T00:56:00Z
