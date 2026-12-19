@@ -7113,3 +7113,6 @@
 2026-12-19 12:26:57 NEW 2 headlines
 2026-12-19 12:29:56 NEW 2 headlines
 2026-12-19 12:32:56 NEW 2 headlines
+2026-12-19 12:36:44 NEW 2 headlines
+2026-12-19 12:57:42 NEW 2 headlines
+2026-12-19 12:57:48 ALERT [8] Tesla loses bid to overturn California DMV ruling it misled buyers on Autopilot | https://www.bloomberg.com/news/articles/2026-12-19/tesla-falters-in-california-dmv-fight-over-autopilot-marketing | pub=2026-12-19T01:13:03Z
