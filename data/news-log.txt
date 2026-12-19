@@ -7074,3 +7074,14 @@
 2026-12-19 10:32:58 NEW 5 headlines
 2026-12-19 10:35:57 NEW 7 headlines
 2026-12-19 10:36:05 NOTE [7] House's French Hill: Nvidia chip probe not over; lawmakers still lack answers after Huang's classified testimony | https://www.bloomberg.com/news/videos/2026-12-18/hill-says-nvidia-chip-investigation-is-not-over-video | pub=2026-12-18T23:31:41Z
+2026-12-19 10:38:59 NEW 5 headlines
+2026-12-19 10:41:57 NEW 5 headlines
+2026-12-19 10:44:57 NEW 4 headlines
+2026-12-19 10:47:57 NEW 5 headlines
+2026-12-19 10:50:58 NEW 6 headlines
+2026-12-19 10:53:57 NEW 5 headlines
+2026-12-19 10:56:57 NEW 4 headlines
+2026-12-19 10:59:57 NEW 4 headlines
+2026-12-19 11:02:56 NEW 9 headlines
+2026-12-19 11:05:56 NEW 5 headlines
+2026-12-19 11:08:59 NEW 5 headlines
