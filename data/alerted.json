@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-16T14:50:54",
-    "score": 8,
-    "headline": "Nvidia gives Powell's duties to interim exec as she's on leave over Huang affair"
-  },
-  {
     "time": "2026-12-16T17:03:14",
     "score": 8,
     "headline": "Google settles FTC privacy case: parents and schools can opt out of AI in Search"
@@ -248,5 +243,10 @@
     "time": "2026-12-19T02:06:47",
     "score": 8,
     "headline": "Nvidia gives new details of White House pressure campaign to reinstate CEO Jensen Huang"
+  },
+  {
+    "time": "2026-12-19T09:04:19",
+    "score": 8,
+    "headline": "Taiwan to probe local firms sanctioned by US over AI chip diversion"
   }
 ]
